@@ -13123,4 +13123,121 @@ Video on [最狂輔助職業【話術士】世界最強戰團聽我號令｜Muse
         <tag>zsh</tag>
       </tags>
   </entry>
+  <entry>
+    <title>重新綁緊這條麻繩：jute.im 內部整理紀錄</title>
+    <url>/github/jute-im-maintenance-2026-11/</url>
+    <content><![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p><a href="/">jute.im</a> 的「jute」是黃麻，可以搓成麻繩，取「結繩記事」之意。寫了這麼多年，這條麻繩有些地方鬆了：放在 Flickr 上的圖片陸續失效、文章分類越分越細，讀者想留言也沒有地方。<img src="/pics/github/2026-11-29-jute-im-maintenance-2026-11/jute-im-maintenance-2026-11-01.webp"></p>
+<p>2026 年 感恩節前後，我花了幾天把部落格內部整理一遍，本篇大致紀錄這次整理了哪些地方。</p>
+<h3 id="整理項目"><a href="#整理項目" class="headerlink" title="整理項目"></a>整理項目</h3><h4 id="圖片搬家：從-Flickr-搬回部落格"><a href="#圖片搬家：從-Flickr-搬回部落格" class="headerlink" title="圖片搬家：從 Flickr 搬回部落格"></a>圖片搬家：從 Flickr 搬回部落格</h4><ol>
+<li><p>以前，文章的圖片多半引用自 Flickr，但 Flickr 免費帳號有上傳張數的限制，所以，我決定把圖片搬回部落格本身，跟著網站一起部署到 GitHub。</p>
+</li>
+<li><p>圖片統一轉成 WebP 格式，並且放到 GitHub Pages 裡。</p>
+</li>
+<li><p>Flickr 上已經失效的圖片，就只能放棄了。</p>
+</li>
+<li><p>整理完，<code>source\pics</code> 裡共有 1,746 張 WebP 圖片，目前，文章裡已經沒有引用 Flickr 的圖片。</p>
+</li>
+</ol>
+<h4 id="文章分類重整"><a href="#文章分類重整" class="headerlink" title="文章分類重整"></a>文章分類重整</h4><ol>
+<li><p>以前的分類有 android、bsd、esports、leisurely、unpack 等，其中有些分類只有寥寥幾篇。這次收斂成 8 個分類：boshiamy、linux、apple、windows、google、github、lifestyle 與 reviews。</p>
+</li>
+<li><p>搬動的文章大致如下表。</p>
+</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>原分類</th>
+<th>新分類</th>
+<th>篇數</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>android</td>
+<td>google</td>
+<td>6</td>
+</tr>
+<tr>
+<td>bsd</td>
+<td>boshiamy</td>
+<td>2</td>
+</tr>
+<tr>
+<td>esports</td>
+<td>lifestyle</td>
+<td>4</td>
+</tr>
+<tr>
+<td>leisurely</td>
+<td>lifestyle</td>
+<td>3</td>
+</tr>
+<tr>
+<td>unpack</td>
+<td>lifestyle</td>
+<td>12</td>
+</tr>
+</tbody></table>
+<p>另外，<a href="/boshiamy/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/">在 Linux Lite 6.6 上安裝中文輸入法(含嘸蝦米輸入法) feat. Fcitx5</a> 從 linux 移到 boshiamy；也順手把 <a href="/boshiamy/typingnote-and-boshiamy/">TypingNote 與嘸蝦米</a> 打錯的英文代稱，從 <code>typeingnote-and-boshiamy</code> 修正為 <code>typingnote-and-boshiamy</code>。</p>
+<ol start="3">
+<li>jute.im 的 <code>permalink</code> 設定是 <code>:category/:title/</code>，改分類就等於改網址。為了不讓舊網址變成 404，我安裝 <code>hexo-generator-alias</code>，在 <code>_config.yml</code> 用 <code>alias</code> 把舊網址一一對應到新網址，從舊連結點進來，就會自動轉到新位置。</li>
+</ol>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">alias:</span><br><span class="line">  android/abattery-and-shizuku/index.html: /google/abattery-and-shizuku/</span><br><span class="line">  unpack/apple-ipad-air-5/index.html: /lifestyle/apple-ipad-air-5/</span><br><span class="line">  leisurely/cozzi-market/index.html: /lifestyle/cozzi-market/</span><br></pre></td></tr></table></figure>
+
+<ol start="4">
+<li><p>網址改了之後，新網址還要到 Google Search Console，用「網址審查」要求建立索引，這部分我還在陸續處理，…說真的，如果是點擊量較少的文章，文章即使保留下來，我可能還是會放掉相關的轉址設定。</p>
+</li>
+<li><p>還有，我把之前 15 篇有關 Windows Update 的文章，在這次文章分類重整過程中，直接砍掉也不打算再重新練。</p>
+</li>
+</ol>
+<h4 id="加入留言功能：giscus"><a href="#加入留言功能：giscus" class="headerlink" title="加入留言功能：giscus"></a>加入留言功能：giscus</h4><ol>
+<li><p>jute.im 是靜態網頁，原本沒有留言功能。我曾考慮把部落格搬到主機上、回頭用 WordPress 之類的部落格程式，但最後還是決定留在 Hexo，先從增加一點互動性開始。</p>
+</li>
+<li><p>評估了 2 套留言系統：Twikoo 與 giscus，最後選用 giscus。giscus 會把留言存在 GitHub repo 的 Discussions 裡，讀者需要用 GitHub 帳號登入才能留言。</p>
+</li>
+<li><p>先在 <code>juteim/juteim.github.io</code> 開啟 Discussions、安裝 giscus app，再到 <a href="https://giscus.app/zh-TW">giscus.app</a> 取得 <code>repo_id</code> 與 <code>category_id</code>。</p>
+</li>
+<li><p>安裝 <code>hexo-next-giscus</code>，在 <code>_config.next.yml</code> 寫入以下設定。<br>※<code>repo_id</code> 與 <code>category_id</code> 換成自己的 ID。</p>
+</li>
+</ol>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">giscus:</span><br><span class="line">  enable: true</span><br><span class="line">  repo: juteim/juteim.github.io</span><br><span class="line">  repo_id: R_xxxxxxxxxx</span><br><span class="line">  category: Announcements</span><br><span class="line">  category_id: DIC_xxxxxxxxxxxxxxxxxx</span><br><span class="line">  mapping: pathname</span><br><span class="line">  reactions_enabled: 1</span><br><span class="line">  emit_metadata: 1</span><br><span class="line">  theme: preferred_color_scheme</span><br><span class="line">  lang: zh-TW</span><br><span class="line">  input_position: bottom</span><br><span class="line">  loading: lazy</span><br></pre></td></tr></table></figure>
+
+<ol start="5">
+<li>「關於」、「分類」、「標籤」與「隱私權政策」這幾個頁面不需要留言區，所以，在各頁面的 <code>index.md</code> 加上 <code>comments: false</code>。</li>
+</ol>
+<h4 id="新增「隱私權政策」頁面"><a href="#新增「隱私權政策」頁面" class="headerlink" title="新增「隱私權政策」頁面"></a>新增「隱私權政策」頁面</h4><ol>
+<li><p>部落格用了 Google Analytics、Google AdSense，現在又加上 giscus 留言，所以，我新增一個 <a href="/privacy/">隱私權政策</a> 頁面，說明本站蒐集哪些資料、如何使用 Cookie。</p>
+</li>
+<li><p>在 <code>_config.next.yml</code> 的 <code>menu</code> 加上 <code>privacy: /privacy/ || fa fa-shield-alt</code>，並建立 <code>source\_data\languages.yml</code>，讓選單顯示中文的「隱私權政策」。</p>
+</li>
+</ol>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">zh-TW:</span><br><span class="line">  menu:</span><br><span class="line">    privacy: 隱私權政策</span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li>「<a href="/about/">關於</a>」頁也補上本站使用 Google AdSense 顯示廣告的說明：收益用於支付網域等網站維護費用。</li>
+</ol>
+<h4 id="重新設定-Google-Search-Console-與-Google-Analytics"><a href="#重新設定-Google-Search-Console-與-Google-Analytics" class="headerlink" title="重新設定 Google Search Console 與 Google Analytics"></a>重新設定 Google Search Console 與 Google Analytics</h4><ol>
+<li><p>重新幫 jute.im 設定 Search Console 與 Analytics。</p>
+</li>
+<li><p>Google Analytics 的評估 ID，寫在 <code>_config.next.yml</code> 的 <code>google_analytics</code> 底下的 <code>tracking_id</code>。</p>
+</li>
+</ol>
+<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
+<li><p>這次的整理，時間上碰巧地在 2026 感恩節前後。</p>
+</li>
+<li><p>修改文章前，我會先把原檔備份到 jute.im 資料夾以外的地方，萬一改壞了，還有退路。</p>
+</li>
+<li><p>整理期間，曾經想過另外租主機做鏡像站，但想想覺得徒增成本、意義不大，現階段便打消念頭。</p>
+</li>
+</ol>
+]]></content>
+      <categories>
+        <category>github</category>
+      </categories>
+      <tags>
+        <tag>blogware</tag>
+        <tag>github</tag>
+        <tag>hexo</tag>
+      </tags>
+  </entry>
 </search>
