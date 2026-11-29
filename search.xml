@@ -7052,7 +7052,7 @@ gdb -v
   <entry>
     <title>重新綁緊這條麻繩：jute.im 內部整理紀錄</title>
     <url>/github/jute-im-maintenance-2026-11/</url>
-    <content><![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p><a href="/">jute.im</a> 的「jute」是黃麻，可以搓成麻繩，取「結繩記事」之意。寫了這麼多年，這條麻繩有些地方鬆了：放在 Flickr 上的圖片陸續失效、文章分類與標籤越分越細也顯亂。<img src="/pics/github/2026-11-29-jute-im-maintenance-2026-11/jute-im-maintenance-2026-11-01.webp"></p>
+    <content><![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p><a href="/">jute.im</a> 的「jute」是黃麻，可以搓成麻繩，取「結繩記事」之意。寫了這麼多年，這條麻繩有些地方鬆了：放在 Flickr 上的圖片陸續失效、文章分類與標籤越分越細卻顯亂等等。<img src="/pics/github/2026-11-29-jute-im-maintenance-2026-11/jute-im-maintenance-2026-11-01.webp"></p>
 <p>2026 年 感恩節前後，我花了幾天把部落格內部整理一遍，本篇大致紀錄這次整理了哪些地方。</p>
 <h3 id="整理項目"><a href="#整理項目" class="headerlink" title="整理項目"></a>整理項目</h3><h4 id="新增「隱私權政策」頁面"><a href="#新增「隱私權政策」頁面" class="headerlink" title="新增「隱私權政策」頁面"></a>新增「隱私權政策」頁面</h4><ol>
 <li><p>部落格用了 Google Analytics、Google AdSense，現在又加上 giscus 留言，所以，我新增一個 <a href="/privacy/">隱私權政策</a> 頁面，說明本站蒐集哪些資料、如何使用 Cookie。</p>
