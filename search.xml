@@ -7136,7 +7136,7 @@ gdb -v
 <h4 id="標籤整理"><a href="#標籤整理" class="headerlink" title="標籤整理"></a>標籤整理</h4><ol>
 <li><p>整理前，300 篇文章用了 185 個標籤，其中 104 個標籤只有 1 篇文章，另外還有拼錯字、大小寫不一與意思重複的標籤。整理完，標籤收斂到 100 個。</p>
 </li>
-<li><p>修正拼字與大小寫。<br>(1)拼錯的標籤：elementoryos 改成 elementaryos、iphones16e 改成 iphone16e、mobliedevice 改成 mobiledevice、openvanllia 改成 openvanilla。<br>(2)統一用小寫：privateSpace、appleTvPlus、disneyPlus、fridayVideo、googleAccount、hamiVideo 與 importExportToolsNG，一律改成小寫。<br>(3)contest 改成比較明確的 contestmanagementsystem。</p>
+<li><p>修正拼字與大小寫。<br>(1)拼錯的標籤：elementoryos 改成 elementaryos、openvanllia 改成 openvanilla。<br>(2)統一用小寫：privateSpace、appleTvPlus、disneyPlus、fridayVideo、googleAccount、hamiVideo 與 importExportToolsNG，一律改成小寫。<br>(3)contest 改成比較明確的 contestmanagementsystem。</p>
 </li>
 <li><p>合併意思重複的標籤。<br>(1)有 94 篇文章同時標了 boshiamy 與「嘸蝦米」，所以，拿掉 boshiamy，統一用「嘸蝦米」，也幫 4 篇漏標的文章補上「嘸蝦米」。<br>(2)chewing 併入「新酷音」，也幫 4 篇用到新酷音的文章補上標籤。<br>(3)cartoon 與 anime 重複、controller 與 gamepad 重複，movies 併入 movie，appleComputer 併入 apple。</p>
 </li>
@@ -7182,11 +7182,11 @@ gdb -v
 <td>11</td>
 </tr>
 </tbody></table>
-<p>另外，跟 Windows 有關的文章也補上 windows（從 40 篇補到 60 篇）、windows10 與 windows11 標籤。</p>
+<p>另外，跟 Windows 有關的文章也補上 windows（從 40 篇補到 61 篇）、windows10 與 windows11 標籤。</p>
 <ol start="5">
 <li><p>刪除篇數太少的標籤。<br>(1)第 1 輪刪掉 46 個標籤，其中 40 個只有 1 篇文章，例如 safari、spotify、wordpress、xcode 等。<br>(2)第 2 輪把只有 1 篇文章的標籤全部刪掉（44 個），隨後又加回其中 25 個，例如 gemini、thunderbird、zsh 等，實際刪掉 19 個。<br>(3)品牌與產品名稱的標籤，例如 razer、acer、teco、shopee 等 13 個，改用新增的 hardware、homeappliance、shopping 與 wearable 這 4 個大類標籤取代。</p>
 </li>
-<li><p>刪掉 Windows Update 的文章後，quickrecap 這個標籤也跟著消失，僅存的一篇文章，也移除掉 windowsupdate 這個標籤。</p>
+<li><p>刪掉 Windows Update 的文章後，quickrecap 這個標籤也跟著消失，僅存的一篇文章：<a href="/windows/download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643/">從 Microsoft Update Catalog 下載與完成 Windows Update (feat. KB5012643)</a>，也移除掉 windowsupdate 這個標籤。</p>
 </li>
 <li><p>每篇文章的標籤順序也一併統一：英文標籤依字母排序，中文標籤放在最後。</p>
 </li>
@@ -7251,7 +7251,7 @@ gdb -v
 <h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
 <li><p>這次的整理，其實是老早就想做，卻因為知道處理上很繁雜，而一直沒有做的事。</p>
 </li>
-<li><p>有過 Claude 幫忙的經驗，讓我整個人大膽起來，放手跟 Claude 好好合作，實際上，整個過程比我想像中的順利。</p>
+<li><p>有過 Claude 幫忙的經驗，讓我整個人大膽起來，放手跟 Claude 好好合作，很開心，整個過程比我想像中的順利。</p>
 </li>
 <li><p>修改文章前，我會先把原檔備份到 jute.im 資料夾以外的地方，萬一改壞了，還有退路。</p>
 </li>
