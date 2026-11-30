@@ -7131,7 +7131,7 @@ gdb -v
 </li>
 </ol>
 <h4 id="圖片搬家：從-Flickr-搬回部落格"><a href="#圖片搬家：從-Flickr-搬回部落格" class="headerlink" title="圖片搬家：從 Flickr 搬回部落格"></a>圖片搬家：從 Flickr 搬回部落格</h4><ol>
-<li><p>以前，文章的圖片多半引用自 Flickr，但 Flickr 免費帳號有上傳張數的限制，所以，我決定把圖片搬回部落格本身，跟著網站一起部署到 GitHub。</p>
+<li><p>以前，文章的圖片多半自行上傳至 Flickr 後再引用到網站上，但 Flickr 免費帳號有上傳張數的限制，所以，我決定把圖片搬回部落格本身，跟著網站一起部署到 GitHub。</p>
 </li>
 <li><p>圖片統一轉成 WebP 格式，並且放到 GitHub Pages 裡。</p>
 </li>
