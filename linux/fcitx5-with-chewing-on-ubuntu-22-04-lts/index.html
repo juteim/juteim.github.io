@@ -36,7 +36,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-07.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-01.webp">
 <meta property="article:published_time" content="2022-06-19T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-11-27T05:54:24.096Z">
+<meta property="article:modified_time" content="2026-12-04T07:37:05.321Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="fcitx">
 <meta property="article:tag" content="fcitx5">
@@ -304,11 +304,11 @@
     <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p><img src="/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-01.webp"></p>
 <p>本次紀錄的是在 Ubuntu 22.04 LTS 上的安裝 Fcitx5 搭配「新酷音輸入法」的過程，Arch Linux 及其衍生發行版的安裝方式，可以參考另外一篇貼文：<a href="/linux/fcitx5-with-chewing-on-arch-linux/">在 Arch Linux 衍生發行版上用 Fcitx5 搭配新酷音</a>。</p>
 <h3 id="安裝-Fcitx5-搭配「新酷音輸入法」"><a href="#安裝-Fcitx5-搭配「新酷音輸入法」" class="headerlink" title="安裝 Fcitx5 搭配「新酷音輸入法」"></a>安裝 Fcitx5 搭配「新酷音輸入法」</h3><ol>
-<li><p>我先下一道指令(如下)，確認 fcitx5-chewing 已經在軟體資源庫 (Software Repositories) 裡。</p>
+<li><p>我先下一道指令（如下），確認 fcitx5-chewing 已經在軟體資源庫（Software Repositories）裡。</p>
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo apt search fcitx5-chewing</span><br></pre></td></tr></table></figure>
 <p> <img src="/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-02.webp"></p>
 </li>
-<li><p>想到在 Ubuntu 上，以一道指令就可以搞定 fcitx(4) 與嘸蝦米輸入法，我也依樣畫葫蘆下一道指令(如下)，並且觀察 APT 抓到的相依套件後，發現同樣的方法用在 Fcitx5 是行不通的。</p>
+<li><p>想到在 Ubuntu 上，以一道指令就可以搞定 fcitx（4）與嘸蝦米輸入法，我也依樣畫葫蘆下一道指令（如下），並且觀察 APT 抓到的相依套件後，發現同樣的方法用在 Fcitx5 是行不通的。</p>
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo apt install fcitx5-chewing</span><br></pre></td></tr></table></figure>
 <p> <img src="/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-03.webp"></p>
 </li>
@@ -316,11 +316,11 @@
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo apt install fcitx5 fcitx5-chinese-addons fcitx5-config-qt fcitx5-chewing</span><br></pre></td></tr></table></figure>
 <p> <img src="/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-04.webp"></p>
 </li>
-<li><p>(↓)更換輸入法框架：必須走一趟「設定值」→「地區和語言」→「管理安裝的語言」→跳出「語言支援」視窗後→將「鍵盤輸入法系統」改成【Fcitx 5】，再「重新登入」或「重開機」。<img src="/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-05.webp"></p>
+<li><p>（↓）更換輸入法框架：必須走一趟「設定值」→「地區和語言」→「管理安裝的語言」→跳出「語言支援」視窗後→將「鍵盤輸入法系統」改成【Fcitx 5】，再「重新登入」或「重開機」。<img src="/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-05.webp"></p>
 </li>
-<li><p>(↓)重新進入系統後，可以看到右上角出現一個小鍵盤，點一下就可以看到「新酷音輸入法」。<img src="/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-06.webp"></p>
+<li><p>（↓）重新進入系統後，可以看到右上角出現一個小鍵盤，點一下就可以看到「新酷音輸入法」。<img src="/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-06.webp"></p>
 </li>
-<li><p>(↓)使用 Ctrl+Space 切換到「新酷音輸入法」，耍酷(？)一下。<img src="/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-07.webp"><img src="/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-01.webp"></p>
+<li><p>（↓）使用 Ctrl+Space 切換到「新酷音輸入法」，耍酷（？）一下。<img src="/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-07.webp"><img src="/pics/linux/2022-06-19-fcitx5-with-chewing-on-ubuntu-22-04-lts/fcitx5-with-chewing-on-ubuntu-22-04-lts-01.webp"></p>
 </li>
 </ol>
 <h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><p>對我來說，想要使用嘸蝦米輸入法，只要再另外安裝表格檔，就可以搞定。</p>
@@ -397,7 +397,7 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">205k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">

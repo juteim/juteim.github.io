@@ -20,12 +20,12 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="前言客觀而言，MX Linux 在 DistroWatch 上維持在第 1 名已經好一段時間，顯示這支 Distro 有非常穩定的觀注度；主觀來說，我是從 MX-21.3 (傳說中的 Wildflower) 開始使用的，從那時候起，我個人就對 MX Linux 的印象深刻，而且使用的經驗也多半是愉快的。">
+    <meta name="description" content="前言客觀而言，MX Linux 在 DistroWatch 上維持在第 1 名已經好一段時間，顯示這支 Distro 有非常穩定的觀注度；主觀來說，我是從 MX-21.3（傳說中的 Wildflower）開始使用的，從那時候起，我個人就對 MX Linux 的印象深刻，而且使用的經驗也多半是愉快的。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="來玩 MX Linux MX-23">
 <meta property="og:url" content="https://jute.im/linux/mx-linux-mx-23/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="前言客觀而言，MX Linux 在 DistroWatch 上維持在第 1 名已經好一段時間，顯示這支 Distro 有非常穩定的觀注度；主觀來說，我是從 MX-21.3 (傳說中的 Wildflower) 開始使用的，從那時候起，我個人就對 MX Linux 的印象深刻，而且使用的經驗也多半是愉快的。">
+<meta property="og:description" content="前言客觀而言，MX Linux 在 DistroWatch 上維持在第 1 名已經好一段時間，顯示這支 Distro 有非常穩定的觀注度；主觀來說，我是從 MX-21.3（傳說中的 Wildflower）開始使用的，從那時候起，我個人就對 MX Linux 的印象深刻，而且使用的經驗也多半是愉快的。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-01.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-02.webp">
@@ -40,7 +40,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-11.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-12.webp">
 <meta property="article:published_time" content="2023-08-17T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-11-27T12:06:42.078Z">
+<meta property="article:modified_time" content="2026-12-04T07:37:06.355Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="debian">
 <meta property="article:tag" content="linux">
@@ -179,7 +179,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BF%AB%E9%80%9F%E5%9B%9E%E9%A1%A7%E8%88%87%E6%84%9F%E6%83%B3"><span class="nav-number">2.</span> <span class="nav-text">快速回顧與感想</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%AD%E6%96%87%E8%BC%B8%E5%85%A5%E6%B3%95%E6%A1%86%E6%9E%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E5%BF%83%E5%BE%97"><span class="nav-number">3.</span> <span class="nav-text">中文輸入法框架的使用心得</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D-fcitx-4"><span class="nav-number">4.</span> <span class="nav-text">安裝 fcitx(4)</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">5.</span> <span class="nav-text">後記</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BF%AB%E9%80%9F%E5%9B%9E%E9%A1%A7%E8%88%87%E6%84%9F%E6%83%B3"><span class="nav-number">2.</span> <span class="nav-text">快速回顧與感想</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%AD%E6%96%87%E8%BC%B8%E5%85%A5%E6%B3%95%E6%A1%86%E6%9E%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E5%BF%83%E5%BE%97"><span class="nav-number">3.</span> <span class="nav-text">中文輸入法框架的使用心得</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D-fcitx%EF%BC%884%EF%BC%89"><span class="nav-number">4.</span> <span class="nav-text">安裝 fcitx（4）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">5.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -304,31 +304,31 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>客觀而言，MX Linux 在 DistroWatch 上維持在第 1 名已經好一段時間，顯示這支 Distro 有非常穩定的觀注度；主觀來說，我是從 MX-21.3 (傳說中的 Wildflower) 開始使用的，從那時候起，我個人就對 MX Linux 的印象深刻，而且使用的經驗也多半是愉快的。<img src="/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-01.webp"></p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>客觀而言，MX Linux 在 DistroWatch 上維持在第 1 名已經好一段時間，顯示這支 Distro 有非常穩定的觀注度；主觀來說，我是從 MX-21.3（傳說中的 Wildflower）開始使用的，從那時候起，我個人就對 MX Linux 的印象深刻，而且使用的經驗也多半是愉快的。<img src="/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-01.webp"></p>
 <h3 id="快速回顧與感想"><a href="#快速回顧與感想" class="headerlink" title="快速回顧與感想"></a>快速回顧與感想</h3><ol>
-<li><p>穩定順暢：我是從狂野花朵 (Wildflower) 開始接觸 MX Linux 的，期間經歷過幾次系統更新，然而，系統所展現的效能就是既穩定又順暢。</p>
+<li><p>穩定順暢：我是從狂野花朵（Wildflower）開始接觸 MX Linux 的，期間經歷過幾次系統更新，然而，系統所展現的效能就是既穩定又順暢。</p>
 </li>
 <li><p>Repository：我不敢說 MX Linux 的軟體庫已經達到包山包海的地步，但，我需要的軟體，基本上都可以透過「MX 軟體安裝工具」挖出來。以我而言，實在挑不太到什麼骨頭。</p>
 </li>
 <li><p>新舊硬體的支援度：依據官網說明，這是 MX Linux 的特點。以我而言，最近都是在 HP ProDesk 600 上面試玩 Linux，MX Linux 的硬體支援確實沒有什麼問題，只是，我想再多用一段時間看看，看看 MX Linux 駕御小電腦的能力。</p>
 </li>
-<li><p>MX 工具組：為了調整螢幕解析的設定，讓我花一點時間去找出設定是「藏」在哪裡。(答案是「MX 調校」)<img src="/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-02.webp"></p>
+<li><p>MX 工具組：為了調整螢幕解析的設定，讓我花一點時間去找出設定是「藏」在哪裡。（答案是「MX 調校」）<img src="/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-02.webp"></p>
 </li>
 </ol>
 <h3 id="中文輸入法框架的使用心得"><a href="#中文輸入法框架的使用心得" class="headerlink" title="中文輸入法框架的使用心得"></a>中文輸入法框架的使用心得</h3><ol>
-<li><p>推薦的輸入法框架：MX Linux 的話，我個人非常建議使用 fcitx(4)。</p>
+<li><p>推薦的輸入法框架：MX Linux 的話，我個人非常建議使用 fcitx（4）。</p>
 </li>
 <li><p>承上，無論是新酷音輸入法或是嘸蝦米輸入法，雖然都要費點功夫，但也不難處理，我會把處理程序放在下文。</p>
 </li>
 </ol>
-<h3 id="安裝-fcitx-4"><a href="#安裝-fcitx-4" class="headerlink" title="安裝 fcitx(4)"></a>安裝 fcitx(4)</h3><ol>
-<li><p>在 <a href="/boshiamy/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/">安裝 MX Linux MX-21 與嘸蝦米 (feat. fcitx)</a> 這一篇貼文，我所紀錄的是把 CLI 及 GUI 安裝 分開來說。今次，我則是紀錄自己混搭前面 2 種做法的過程。</p>
+<h3 id="安裝-fcitx（4）"><a href="#安裝-fcitx（4）" class="headerlink" title="安裝 fcitx（4）"></a>安裝 fcitx（4）</h3><ol>
+<li><p>在 <a href="/boshiamy/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/">安裝 MX Linux MX-21 與嘸蝦米 feat. fcitx</a> 這一篇貼文，我所紀錄的是把 CLI 及 GUI 安裝 分開來說。今次，我則是紀錄自己混搭前面 2 種做法的過程。</p>
 </li>
 <li><p>先把「MX 軟體安裝工具」呼喚出來，並且在搜尋列下關鍵字：fcitx，再勾選「Chinese_Input_fcitx」，後點下「安裝」按鈕。<img src="/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-03.webp"></p>
 </li>
-<li><p>安裝完成後，記得一定要把「MX 軟體安裝工具」關閉，再開啟 CLI。(不這麼做的話，待會兒就會讓 CLI 狂丟錯誤訊息→解決方式：把「MX 軟體安裝工具」關掉)<img src="/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-04.webp"></p>
+<li><p>安裝完成後，記得一定要把「MX 軟體安裝工具」關閉，再開啟 CLI。（不這麼做的話，待會兒就會讓 CLI 狂丟錯誤訊息→解決方式：把「MX 軟體安裝工具」關掉）<img src="/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-04.webp"></p>
 </li>
-<li><p>餵 CLI 以下幾道指令(下指令前，請確認一下所在的路徑是不是「家目錄」)。</p>
+<li><p>餵 CLI 以下幾道指令（下指令前，請確認一下所在的路徑是不是「家目錄」）。</p>
 </li>
 </ol>
   <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">cp /usr/share/applications/fcitx.desktop .config/autostart/</span><br><span class="line">sudo apt update &amp;&amp; sudo apt install fcitx-table-boshiamy</span><br><span class="line">sudo reboot</span><br></pre></td></tr></table></figure>
@@ -342,13 +342,13 @@
 <h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
 <li><p>從 Wildflower 開始，MX Linux 便是少數我還沒有在 VirtualBox 上體驗，就決定安裝在實機上的 Distro，而今亦同。我很喜歡這支 Distro，近期也會以這支 Distro 為主力。<img src="/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-12.webp"></p>
 </li>
-<li><p><a href="/boshiamy/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/">安裝 MX Linux MX-21 與嘸蝦米 (feat. fcitx)</a>   </p>
+<li><p><a href="/boshiamy/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/">安裝 MX Linux MX-21 與嘸蝦米 feat. fcitx</a>   </p>
 </li>
 <li><p><a target="_blank" rel="noopener" href="https://mxlinux.org/">MX Linux – Midweight Simple Stable Desktop OS</a></p>
 </li>
 <li><p><a target="_blank" rel="noopener" href="https://boshiamy.com/">行易有限公司 :: 嘸蝦米輸入法</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://fcitx-im.org/wiki/Fcitx/zh-hans">小企鹅输入法 (Fcitx) - Fcitx</a></p>
+<li><p><a target="_blank" rel="noopener" href="https://fcitx-im.org/wiki/Fcitx/zh-hans">小企鹅输入法（Fcitx） - Fcitx</a></p>
 </li>
 </ol>
 
@@ -360,8 +360,8 @@
 
     <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/linux/" rel="tag"># linux</a>
+              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/virtualbox/" rel="tag"># virtualbox</a>
               <a href="/tags/mxlinux/" rel="tag"># mxlinux</a>
               <a href="/tags/debian/" rel="tag"># debian</a>
@@ -416,7 +416,7 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">205k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">

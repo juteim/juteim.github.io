@@ -20,12 +20,12 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="前言Ubuntu 22.04 LTS 已經釋出近一個月，如果只是單純地想要把嘸蝦米裝到系統裡面去，fcitx(4) 搭配嘸蝦米是最快速的服用方式。">
+    <meta name="description" content="前言Ubuntu 22.04 LTS 已經釋出近一個月，如果只是單純地想要把嘸蝦米裝到系統裡面去，fcitx（4）搭配嘸蝦米是最快速的服用方式。">
 <meta property="og:type" content="article">
-<meta property="og:title" content="在 Ubuntu 22.04 LTS 上輕鬆安裝嘸蝦米 (2023 年 9 月 15 日更新)">
+<meta property="og:title" content="在 Ubuntu 22.04 LTS 上輕鬆安裝嘸蝦米（更新日期：2023-09-15）">
 <meta property="og:url" content="https://jute.im/boshiamy/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="前言Ubuntu 22.04 LTS 已經釋出近一個月，如果只是單純地想要把嘸蝦米裝到系統裡面去，fcitx(4) 搭配嘸蝦米是最快速的服用方式。">
+<meta property="og:description" content="前言Ubuntu 22.04 LTS 已經釋出近一個月，如果只是單純地想要把嘸蝦米裝到系統裡面去，fcitx（4）搭配嘸蝦米是最快速的服用方式。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2022-05-24-installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts-01.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2022-05-24-installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts-02.webp">
@@ -34,7 +34,7 @@
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2022-05-24-installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts-05.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2022-05-24-installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts-06.webp">
 <meta property="article:published_time" content="2022-05-24T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-11-27T05:53:41.047Z">
+<meta property="article:modified_time" content="2026-12-04T07:37:05.732Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="fcitx">
 <meta property="article:tag" content="fcitx-table-boshiamy">
@@ -48,10 +48,10 @@
 <link rel="canonical" href="https://jute.im/boshiamy/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/">
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/boshiamy/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/","path":"boshiamy/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/","title":"在 Ubuntu 22.04 LTS 上輕鬆安裝嘸蝦米 (2023 年 9 月 15 日更新)"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/boshiamy/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/","path":"boshiamy/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/","title":"在 Ubuntu 22.04 LTS 上輕鬆安裝嘸蝦米（更新日期：2023-09-15）"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
-<title>在 Ubuntu 22.04 LTS 上輕鬆安裝嘸蝦米 (2023 年 9 月 15 日更新) | 存記</title>
+<title>在 Ubuntu 22.04 LTS 上輕鬆安裝嘸蝦米（更新日期：2023-09-15） | 存記</title>
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-288D1TV94T"></script>
   <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"G-288D1TV94T","only_pageview":false,"measure_protocol_api_secret":null}</script>
@@ -246,12 +246,12 @@
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="在 Ubuntu 22.04 LTS 上輕鬆安裝嘸蝦米 (2023 年 9 月 15 日更新) | 存記">
+      <meta itemprop="name" content="在 Ubuntu 22.04 LTS 上輕鬆安裝嘸蝦米（更新日期：2023-09-15） | 存記">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
         <h1 class="post-title" itemprop="name headline">
-          在 Ubuntu 22.04 LTS 上輕鬆安裝嘸蝦米 (2023 年 9 月 15 日更新)
+          在 Ubuntu 22.04 LTS 上輕鬆安裝嘸蝦米（更新日期：2023-09-15）
         </h1>
 
         <div class="post-meta-container">
@@ -298,9 +298,9 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Ubuntu 22.04 LTS 已經釋出近一個月，如果只是單純地想要把嘸蝦米裝到系統裡面去，fcitx(4) 搭配嘸蝦米是最快速的服用方式。<img src="/pics/boshiamy/2022-05-24-installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts-01.webp"></p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Ubuntu 22.04 LTS 已經釋出近一個月，如果只是單純地想要把嘸蝦米裝到系統裡面去，fcitx（4）搭配嘸蝦米是最快速的服用方式。<img src="/pics/boshiamy/2022-05-24-installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts-01.webp"></p>
 <h3 id="安裝過程"><a href="#安裝過程" class="headerlink" title="安裝過程"></a>安裝過程</h3><ol>
-<li><p>一道指令就可以搞定 fcitx(4) 與嘸蝦米的表格檔。 </p>
+<li><p>一道指令就可以搞定 fcitx（4）與嘸蝦米的表格檔。 </p>
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo apt install fcitx-table-boshiamy</span><br></pre></td></tr></table></figure>
 </li>
 <li><p>接著，從「設定值」進入系統的「地區和語言」。<img src="/pics/boshiamy/2022-05-24-installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts-02.webp"></p>
@@ -311,15 +311,15 @@
 </li>
 <li><p>順利的話，重新進入系統，就會看到工作列上面，多出了一個鍵盤，而且已經把嘸蝦米安裝進來。<img src="/pics/boshiamy/2022-05-24-installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts-05.webp"></p>
 </li>
-<li><p>使用 Ctrl+空白鍵(Space)，切換到嘸蝦米時，畫面上會跳出被框框包圍住的藍色嘸蝦米，同時，在右上角工作列那邊，原本的「鍵盤」圖示，也變成紅色的「嘸」。<img src="/pics/boshiamy/2022-05-24-installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts-06.webp"></p>
+<li><p>使用 Ctrl+空白鍵（Space），切換到嘸蝦米時，畫面上會跳出被框框包圍住的藍色嘸蝦米，同時，在右上角工作列那邊，原本的「鍵盤」圖示，也變成紅色的「嘸」。<img src="/pics/boshiamy/2022-05-24-installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts-06.webp"></p>
 </li>
 </ol>
 <h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
-<li><p>之前的文章，我是用 fcitx 與 Fcitx5 去做版本上的區隔，也就是說，在沒有特別寫上版本號時，指的就是 fcitx(4)。</p>
+<li><p>之前的文章，我是用 fcitx 與 Fcitx5 去做版本上的區隔，也就是說，在沒有特別寫上版本號時，指的就是 fcitx（4）。</p>
 </li>
 <li><p><a target="_blank" rel="noopener" href="https://discourse.ubuntu.com/t/jammy-jellyfish-release-notes/24668?_ga=2.177410981.1055729154.1653392938-2057367448.1653392938">Jammy Jellyfish Release Notes - Release - Ubuntu Community Hub</a></p>
 </li>
-<li><p><a href="/boshiamy/my-review-of-installing-fcitx-with-boshiamy-table-on-linux/">Linux 與嘸蝦米(feat. Fcitx)</a></p>
+<li><p><a href="/boshiamy/my-review-of-installing-fcitx-with-boshiamy-table-on-linux/">Linux 與嘸蝦米 feat. Fcitx</a></p>
 </li>
 </ol>
 
@@ -331,8 +331,8 @@
 
     <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/linux/" rel="tag"># linux</a>
+              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/ubuntu/" rel="tag"># ubuntu</a>
               <a href="/tags/fcitx/" rel="tag"># fcitx</a>
               <a href="/tags/fcitx-table-boshiamy/" rel="tag"># fcitx-table-boshiamy</a>
@@ -387,7 +387,7 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">205k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">

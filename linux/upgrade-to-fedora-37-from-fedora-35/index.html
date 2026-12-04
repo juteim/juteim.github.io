@@ -20,12 +20,12 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="前言Fedora 37 終於在 2022 年 11 月 15 日釋出。早在釋出之前，我就設想著要在 CLI(Terminal) 裡面，透過指令把虛擬機器裡面的 Fedora 35、Fedora 36 升級到 Fedora 37。">
+    <meta name="description" content="前言Fedora 37 終於在 2022-11-15 釋出。早在釋出之前，我就設想著要在 CLI（Terminal）裡面，透過指令把虛擬機器裡面的 Fedora 35、Fedora 36 升級到 Fedora 37。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="從 Fedora 35 升級到 Fedora 37">
 <meta property="og:url" content="https://jute.im/linux/upgrade-to-fedora-37-from-fedora-35/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="前言Fedora 37 終於在 2022 年 11 月 15 日釋出。早在釋出之前，我就設想著要在 CLI(Terminal) 裡面，透過指令把虛擬機器裡面的 Fedora 35、Fedora 36 升級到 Fedora 37。">
+<meta property="og:description" content="前言Fedora 37 終於在 2022-11-15 釋出。早在釋出之前，我就設想著要在 CLI（Terminal）裡面，透過指令把虛擬機器裡面的 Fedora 35、Fedora 36 升級到 Fedora 37。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-01.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-02.webp">
@@ -39,7 +39,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-10.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-11.webp">
 <meta property="article:published_time" content="2022-12-03T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-11-27T14:00:14.278Z">
+<meta property="article:modified_time" content="2026-12-04T07:37:06.934Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="fedora">
 <meta property="article:tag" content="linux">
@@ -284,7 +284,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>234</span>
+      <span>231</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -301,16 +301,16 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Fedora 37 終於在 2022 年 11 月 15 日釋出。早在釋出之前，我就設想著要在 CLI(Terminal) 裡面，透過指令把虛擬機器裡面的 Fedora 35、Fedora 36 升級到 Fedora 37。<img src="/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-01.webp"></p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Fedora 37 終於在 2022-11-15 釋出。早在釋出之前，我就設想著要在 CLI（Terminal）裡面，透過指令把虛擬機器裡面的 Fedora 35、Fedora 36 升級到 Fedora 37。<img src="/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-01.webp"></p>
 <h3 id="升級流程"><a href="#升級流程" class="headerlink" title="升級流程"></a>升級流程</h3><ol>
-<li><p>我想，先把幾個指令直接寫下來(如下)。</p>
+<li><p>我想，先把幾個指令直接寫下來（如下）。</p>
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">sudo dnf update</span><br><span class="line">sudo dnf upgrade --refresh</span><br><span class="line">sudo dnf install dnf-plugin-system-upgrade</span><br><span class="line">sudo dnf --refresh upgrade</span><br><span class="line">sudo dnf system-upgrade download --releasever=37</span><br><span class="line">sudo dnf system-upgrade reboot</span><br></pre></td></tr></table></figure>
 </li>
 <li><p>以下是過程中的截圖，供大家參考。<img src="/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-02.webp"><img src="/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-03.webp"><img src="/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-04.webp"><img src="/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-05.webp"><img src="/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-06.webp"><img src="/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-07.webp"><img src="/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-08.webp"><img src="/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-09.webp"><img src="/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-10.webp"><img src="/pics/linux/2022-12-03-upgrade-to-fedora-37-from-fedora-35/upgrade-to-fedora-37-from-fedora-35-11.webp"></p>
 </li>
 </ol>
 <h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
-<li><p>這次，我是一邊更新，一邊玩一些遊戲，並不是全神貫注在這次的更新上面。我有試著錄影，但，中途一度想睡覺，擺著到隔天，才把所有的指令下完(錄影還忘了關 XD)。當我想先睡再說的時候，就決定事後再試著從錄影檔裡面，去截圖供大家參考。</p>
+<li><p>這次，我是一邊更新，一邊玩一些遊戲，並不是全神貫注在這次的更新上面。我有試著錄影，但，中途一度想睡覺，擺著到隔天，才把所有的指令下完（錄影還忘了關 XD）。當我想先睡再說的時候，就決定事後再試著從錄影檔裡面，去截圖供大家參考。</p>
 </li>
 <li><p>更新系統參考資料網址：<a target="_blank" rel="noopener" href="https://docs.fedoraproject.org/en-US/quick-docs/dnf-system-upgrade/">DNF System Upgrade :: Fedora Docs</a></p>
 </li>
@@ -378,7 +378,7 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">205k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">

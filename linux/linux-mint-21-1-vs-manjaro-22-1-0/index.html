@@ -40,7 +40,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-11.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-12.webp">
 <meta property="article:published_time" content="2023-05-14T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-11-27T14:41:11.897Z">
+<meta property="article:modified_time" content="2026-12-04T07:37:06.189Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="fcitx5">
 <meta property="article:tag" content="linux">
@@ -325,13 +325,13 @@
 </ol>
 <h4 id="Manjaro-22-1-0"><a href="#Manjaro-22-1-0" class="headerlink" title="Manjaro 22.1.0"></a>Manjaro 22.1.0</h4><p><img src="/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-07.webp"></p>
 <ol>
-<li><p>我決定安裝 KDE 版的 Manjaro 到 ProDesk 600 上頭，安裝期間，安裝程式突然閃退過 1 次(據我了解，有伙伴在網路上分享自己安裝 Manjaro KDE 22.0.5 到實體機器的經驗更不順利)，閃退後我沒有重新開機，就再執行一次安裝程式，也就「順利地(?)」把系統 On 上去。</p>
+<li><p>我決定安裝 KDE 版的 Manjaro 到 ProDesk 600 上頭，安裝期間，安裝程式突然閃退過 1 次（據我了解，有伙伴在網路上分享自己安裝 Manjaro KDE 22.0.5 到實體機器的經驗更不順利），閃退後我沒有重新開機，就再執行一次安裝程式，也就「順利地（?）」把系統 On 上去。</p>
 </li>
 <li><p>必須說，系統運行不能算是輕快，但穩定度夠好。只是原本在 VirtualBox 可以輕鬆搞定的 Fcitx5，來到實體機器上，初始安裝完是看不到 Fcitx5 的，需要一步一步慢慢處理，回想起來，在 VirtualBox 與實體機上明顯的差異，就是實體機器上的安裝程式有過一次閃退，我不確定是不是跟這個事件有關。</p>
 </li>
-<li><p>我把 Fcitx5 與新酷音、嘸蝦米等安裝與環境設定簡述如下。<br>(1)先下 <code>sudo pacman -S fcitx5 fcitx5-im fcitx5-chinese-addons fcitx5-configtool fcitx5-chewing fcitx5-table-extra</code><br>(2)<code>sudo nano /etc/enviroment</code>，並將以下資料寫入，存檔後重新登入系統(或重新開機)。</p>
+<li><p>我把 Fcitx5 與新酷音、嘸蝦米等安裝與環境設定簡述如下。<br>（1）先下 <code>sudo pacman -S fcitx5 fcitx5-im fcitx5-chinese-addons fcitx5-configtool fcitx5-chewing fcitx5-table-extra</code><br>（2）<code>sudo nano /etc/enviroment</code>，並將以下資料寫入，存檔後重新登入系統（或重新開機）。</p>
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">GTK_IM_MODULE=fcitx</span><br><span class="line">QT_IM_MODULE=fcitx</span><br><span class="line">XMODIFIERS=@im=fcitx</span><br></pre></td></tr></table></figure>
-<p>(3)用 Fcitx5 的圖形介面，把想要用的輸入法新增進來，原則上就搞定輸入法。</p>
+<p>（3）用 Fcitx5 的圖形介面，把想要用的輸入法新增進來，原則上就搞定輸入法。</p>
 </li>
 <li><p>XFCE 版預設將 gufw 安裝進來，KDE 版的話，一如在 VirtualBox 那般是要自行安裝的。<img src="/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-08.webp"></p>
 </li>
@@ -349,7 +349,7 @@
 </li>
 </ol>
 <h4 id="Line-沒有原生的程式"><a href="#Line-沒有原生的程式" class="headerlink" title="Line 沒有原生的程式"></a>Line 沒有原生的程式</h4><ol>
-<li><p>我不是很清楚大家怎麼處理這個問題，我的話，處理方式是安裝 Google Chrome + Line 的 Extension(傳送門：<a target="_blank" rel="noopener" href="https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc?hl=zh-TW">LINE - Chrome 線上應用程式商店</a>)。</p>
+<li><p>我不是很清楚大家怎麼處理這個問題，我的話，處理方式是安裝 Google Chrome + Line 的 Extension（傳送門：<a target="_blank" rel="noopener" href="https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc?hl=zh-TW">LINE - Chrome 線上應用程式商店</a>）。</p>
 </li>
 <li><p>我認為，上述方式就是應應急，或是當下有需要才會用上。大部分的時間裡，我會直接把手機拿出來，或是切到 macOS、Windows 使用功能完整且原生的 Line 程式。</p>
 </li>
@@ -375,9 +375,9 @@
 
     <footer class="post-footer">
           <div class="post-tags">
+              <a href="/tags/linux/" rel="tag"># linux</a>
               <a href="/tags/windows/" rel="tag"># windows</a>
               <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
-              <a href="/tags/linux/" rel="tag"># linux</a>
               <a href="/tags/virtualbox/" rel="tag"># virtualbox</a>
               <a href="/tags/fcitx5/" rel="tag"># fcitx5</a>
               <a href="/tags/manjaro/" rel="tag"># manjaro</a>
@@ -388,8 +388,8 @@
 
           <div class="post-nav">
             <div class="post-nav-item">
-                <a href="/boshiamy/linux-mint-21-1-and-boshiamy-feat-fcitx5-table-extra/" rel="prev" title="Linux Mint 21.1 與嘸蝦米 (feat. fcitx5-table-extra)">
-                  <i class="fa fa-angle-left"></i> Linux Mint 21.1 與嘸蝦米 (feat. fcitx5-table-extra)
+                <a href="/boshiamy/linux-mint-21-1-and-boshiamy-feat-fcitx5-table-extra/" rel="prev" title="Linux Mint 21.1 與嘸蝦米 feat. fcitx5-table-extra">
+                  <i class="fa fa-angle-left"></i> Linux Mint 21.1 與嘸蝦米 feat. fcitx5-table-extra
                 </a>
             </div>
             <div class="post-nav-item">
@@ -433,7 +433,7 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">205k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">

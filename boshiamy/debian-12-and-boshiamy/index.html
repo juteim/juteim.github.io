@@ -49,7 +49,7 @@
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-19.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-20.webp">
 <meta property="article:published_time" content="2023-08-31T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-11-27T12:07:55.073Z">
+<meta property="article:modified_time" content="2026-12-04T07:37:05.218Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="debian">
 <meta property="article:tag" content="fcitx5">
@@ -317,7 +317,7 @@
     <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Fcitx5 是 Debian 12 預先安裝好的中文輸入法，目前，無法在 Debian 12 上直接透過 <code>apt install fcitx5-table-extra fcitx5-table-other</code> 把其他的中文輸入法安裝進來。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-01.webp"></p>
 <p>我在 pkgs.org 找到 Arch Linux 上已經編譯好的表格與圖示檔，詳可見：<a target="_blank" rel="noopener" href="https://pkgs.org/download/fcitx5-table-extra">Fcitx5-table-extra Download (RPM, TGZ, XBPS, XZ, ZST)</a>，觀察頁面說明的 Files 部分，判定可以直接取回服用。</p>
 <h3 id="服用的紀錄步驟"><a href="#服用的紀錄步驟" class="headerlink" title="服用的紀錄步驟"></a>服用的紀錄步驟</h3><ol>
-<li><p>在 Debian 12 上面，也可以選用 fcitx(4) 來完成嘸蝦米輸入法的安裝，但是，需要把預設安裝的 Fcitx5 先處理掉，我左思右想後，認為直接下載 fcitx5-table-extra 後，將相對應的檔案放到正確的位置，再「重新啟動」Fcitx5 應該是最快的安裝方式。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-02.webp"></p>
+<li><p>在 Debian 12 上面，也可以選用 fcitx（4）來完成嘸蝦米輸入法的安裝，但是，需要把預設安裝的 Fcitx5 先處理掉，我左思右想後，認為直接下載 fcitx5-table-extra 後，將相對應的檔案放到正確的位置，再「重新啟動」Fcitx5 應該是最快的安裝方式。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-02.webp"></p>
 </li>
 <li><p>先在 Terminal 執行 im-config，發現預設的輸入法框架，預設的設定是「auto」。在 GNOME 桌面環境裡，我猜「auto」指的應該就是 iBus。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-03.webp"></p>
 </li>
@@ -333,7 +333,7 @@
 <ol start="6">
 <li><p>開啟「Fcitx 5 設定」，重新啟動 Fcitx5。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-12.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-13.webp"></p>
 </li>
-<li><p>重新啟動 Fcitx5 之後，在同一個視窗介面裡，找到「可用輸入法：」底下的搜尋框，打關鍵字「boshi」找出嘸蝦米，並加入到「目前輸入法：」裡面(通常打到 bosh，嘸蝦米就會現身)。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-14.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-15.webp"></p>
+<li><p>重新啟動 Fcitx5 之後，在同一個視窗介面裡，找到「可用輸入法：」底下的搜尋框，打關鍵字「boshi」找出嘸蝦米，並加入到「目前輸入法：」裡面（通常打到 bosh，嘸蝦米就會現身）。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-14.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-15.webp"></p>
 </li>
 <li><p>開個 LibreOffice Writer，看看能不能順利吃到「蝦」。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-16.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-01.webp"></p>
 </li>
@@ -341,7 +341,7 @@
 <h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
 <li><p>本次安裝使用的 ISO 檔版本是 debian-12.0.0-amd64-netinst。</p>
 </li>
-<li><p>現在主要使用的 iBus，雖然有官方表格檔支持，但是，我目前發現，有幾個常用字在部分的 Linux Distro 的拆解不是很順手，例如：「只」、「致」…等等，即使尾碼加上「v」也無法正確選到字，或是仍然要用選字的方式入字，多少有點美中不足(以下附圖，點擊可放大)。 <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-17.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-17.webp"></a> <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-18.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-18.webp"></a> <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-19.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-19.webp"></a> <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-20.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-20.webp"></a></p>
+<li><p>現在主要使用的 iBus，雖然有官方表格檔支持，但是，我目前發現，有幾個常用字在部分的 Linux Distro 的拆解不是很順手，例如：「只」、「致」…等等，即使尾碼加上「v」也無法正確選到字，或是仍然要用選字的方式入字，多少有點美中不足（以下附圖，點擊可放大）。 <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-17.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-17.webp"></a> <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-18.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-18.webp"></a> <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-19.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-19.webp"></a> <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-20.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-20.webp"></a></p>
 </li>
 </ol>
 
@@ -353,8 +353,8 @@
 
     <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/linux/" rel="tag"># linux</a>
+              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/ibus/" rel="tag"># ibus</a>
               <a href="/tags/fcitx5-table-extra/" rel="tag"># fcitx5-table-extra</a>
               <a href="/tags/fcitx5/" rel="tag"># fcitx5</a>
@@ -410,7 +410,7 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">205k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">

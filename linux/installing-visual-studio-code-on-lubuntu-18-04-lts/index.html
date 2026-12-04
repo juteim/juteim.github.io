@@ -20,12 +20,12 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="前言Visual Studio Code (又稱 VSCode)，在三大平台都能夠使用，今天這一則貼文是紀錄在 Lubuntu 上安裝 VSCode，設定一個可以進行 C++ 程式設計 IDE 的過程。">
+    <meta name="description" content="前言Visual Studio Code（又稱 VSCode），在三大平台都能夠使用，今天這一則貼文是紀錄在 Lubuntu 上安裝 VSCode，設定一個可以進行 C++ 程式設計 IDE 的過程。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="在 Lubuntu 18.04 LTS 上安裝 Visual Studio Code">
 <meta property="og:url" content="https://jute.im/linux/installing-visual-studio-code-on-lubuntu-18-04-lts/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="前言Visual Studio Code (又稱 VSCode)，在三大平台都能夠使用，今天這一則貼文是紀錄在 Lubuntu 上安裝 VSCode，設定一個可以進行 C++ 程式設計 IDE 的過程。">
+<meta property="og:description" content="前言Visual Studio Code（又稱 VSCode），在三大平台都能夠使用，今天這一則貼文是紀錄在 Lubuntu 上安裝 VSCode，設定一個可以進行 C++ 程式設計 IDE 的過程。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/linux/2021-09-02-installing-visual-studio-code-on-lubuntu-18-04-lts/installing-visual-studio-code-on-lubuntu-18-04-lts-01.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2021-09-02-installing-visual-studio-code-on-lubuntu-18-04-lts/installing-visual-studio-code-on-lubuntu-18-04-lts-02.webp">
@@ -37,7 +37,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2021-09-02-installing-visual-studio-code-on-lubuntu-18-04-lts/installing-visual-studio-code-on-lubuntu-18-04-lts-08.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2021-09-02-installing-visual-studio-code-on-lubuntu-18-04-lts/installing-visual-studio-code-on-lubuntu-18-04-lts-09.webp">
 <meta property="article:published_time" content="2021-09-02T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-11-27T05:31:16.811Z">
+<meta property="article:modified_time" content="2026-12-04T07:37:05.921Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="ubuntu">
 <meta property="article:tag" content="vscode">
@@ -298,7 +298,7 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Visual Studio Code (又稱 VSCode)，在三大平台都能夠使用，今天這一則貼文是紀錄在 Lubuntu 上安裝 VSCode，設定一個可以進行 C++ 程式設計 IDE 的過程。</p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Visual Studio Code（又稱 VSCode），在三大平台都能夠使用，今天這一則貼文是紀錄在 Lubuntu 上安裝 VSCode，設定一個可以進行 C++ 程式設計 IDE 的過程。</p>
 <p>我把貼文分成 5 個部分：</p>
 <ol>
 <li><p>安裝 GCC</p>
@@ -319,7 +319,7 @@
 </li>
 </ol>
 <h3 id="安裝-VSCode-主程式"><a href="#安裝-VSCode-主程式" class="headerlink" title="安裝 VSCode 主程式"></a>安裝 VSCode 主程式</h3><ol>
-<li><p>官網的說明，其實非常清楚，基本上有 2 種方式，都透過 APT 處理。 (1) 下載 .deb 檔並安裝。 (2) 安裝 Repository 與 GPG key，再進行 VSCode 主程式安裝。</p>
+<li><p>官網的說明，其實非常清楚，基本上有 2 種方式，都透過 APT 處理。（1）下載 .deb 檔並安裝。（2）安裝 Repository 與 GPG key，再進行 VSCode 主程式安裝。</p>
 </li>
 <li><p>我選後者，安裝的指令，也完全參照官網。</p>
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor &gt; packages.microsoft.gpg</span><br><span class="line">sudo install -o root -g root -m 644 packages.microsoft.gpg /etc/apt/trusted.gpg.d/</span><br><span class="line">sudo sh -c &#x27;echo &quot;deb [arch=amd64,arm64,armhf signed-by=/etc/apt/trusted.gpg.d/packages.microsoft.gpg] https://packages.microsoft.com/repos/code stable main&quot; &gt; /etc/apt/sources.list.d/vscode.list&#x27;</span><br><span class="line">rm -f packages.microsoft.gpg</span><br><span class="line">sudo apt install apt-transport-https</span><br><span class="line">sudo apt update</span><br><span class="line">sudo apt install code</span><br></pre></td></tr></table></figure>
@@ -343,9 +343,9 @@
 </li>
 </ol>
 <h3 id="測試-VSCode"><a href="#測試-VSCode" class="headerlink" title="測試 VSCode"></a>測試 VSCode</h3><ol>
-<li><p>新增檔案，幾個方式可以達成： (1)Ctrl+N。 (2)先在程式介面左邊「檔案總管」，找到一個文件上面有加號的圖示。 (3)「檔案」→「新增檔案」。</p>
+<li><p>新增檔案，幾個方式可以達成：（1）Ctrl+N。（2）先在程式介面左邊「檔案總管」，找到一個文件上面有加號的圖示。（3）「檔案」→「新增檔案」。</p>
 </li>
-<li><p>寫一段程式碼測試看看，這裡我是拿官方給的程式碼，複製貼上，再按「Ctrl+S」，接著再按「F5」，程式會請我們選取環境，我選「C++ (GDB&#x2F;LLDB)」。</p>
+<li><p>寫一段程式碼測試看看，這裡我是拿官方給的程式碼，複製貼上，再按「Ctrl+S」，接著再按「F5」，程式會請我們選取環境，我選「C++ （GDB&#x2F;LLDB）」。</p>
 </li>
 <li><p>再選「g++ -建置…」。<img src="/pics/linux/2021-09-02-installing-visual-studio-code-on-lubuntu-18-04-lts/installing-visual-studio-code-on-lubuntu-18-04-lts-08.webp"></p>
 </li>
@@ -415,7 +415,7 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">205k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">

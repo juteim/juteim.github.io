@@ -38,7 +38,7 @@
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-09.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-10.webp">
 <meta property="article:published_time" content="2022-02-05T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-11-27T14:48:42.676Z">
+<meta property="article:modified_time" content="2026-12-04T07:37:06.550Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="apple">
 <meta property="article:tag" content="mac">
@@ -307,16 +307,16 @@
 <p>這不是第一次 Apple 大動作換掉處理器與硬體架構，從這個時間點回顧的話，蘋果電腦經歷 Motorola 680x0、PowerPC 與 X86，而來到現今的 ARM 架構。</p>
 <p>儘管，Apple 盡力地讓使用者免於這樣的轉換所帶來的不便，但，很多事情都無法完美。</p>
 <p>已經入手 M 處理器蘋果電腦的蝦米族伙伴，我相信，肯定是硬生生地帶來極大的不便；若要是最近要換到 M 處理器的蘋果電腦的伙伴們，也勢必得面對這個問題。</p>
-<p>不少蝦米族提到用 OpenVanilla 短暫(甚至是永久)地取代官方釋出的嘸蝦米，今天，我姑且爬了一下 OpenVanilla 官網，瞭解與實作一下轉換到 OpenVanilla 的方法。</p>
+<p>不少蝦米族提到用 OpenVanilla 短暫（甚至是永久）地取代官方釋出的嘸蝦米，今天，我姑且爬了一下 OpenVanilla 官網，瞭解與實作一下轉換到 OpenVanilla 的方法。</p>
 <h3 id="安裝-OpenVanilla-1-6-2"><a href="#安裝-OpenVanilla-1-6-2" class="headerlink" title="安裝 OpenVanilla 1.6.2"></a>安裝 OpenVanilla 1.6.2</h3><p>下載原始檔，接著點 2 下進行安裝：這個步驟應該是每個人都能夠輕易處理。<img src="/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-02.webp"><img src="/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-03.webp"></p>
 <h3 id="轉換可用於-OpenVanilla-的嘸蝦米表格"><a href="#轉換可用於-OpenVanilla-的嘸蝦米表格" class="headerlink" title="轉換可用於 OpenVanilla 的嘸蝦米表格"></a>轉換可用於 OpenVanilla 的嘸蝦米表格</h3><ol>
-<li><p>我參考 <a target="_blank" rel="noopener" href="https://github.com/openvanilla/openvanilla/blob/master/CinHowTo.markdown">openvanilla&#x2F;CinHowTo.markdown at master · openvanilla&#x2F;openvanilla · GitHub</a>：刪除、修改與設計自己的輸入法。雖然，我手上有 Unix 的 cin 格式表格檔，但是，我發現在目前的 macOS Mojave 上，無法使用 TextEdit.app 開啟，而是跳出錯誤訊息。(下圖)<img src="/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-04.webp"></p>
+<li><p>我參考 <a target="_blank" rel="noopener" href="https://github.com/openvanilla/openvanilla/blob/master/CinHowTo.markdown">openvanilla&#x2F;CinHowTo.markdown at master · openvanilla&#x2F;openvanilla · GitHub</a>：刪除、修改與設計自己的輸入法。雖然，我手上有 Unix 的 cin 格式表格檔，但是，我發現在目前的 macOS Mojave 上，無法使用 TextEdit.app 開啟，而是跳出錯誤訊息。（下圖）<img src="/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-04.webp"></p>
 </li>
-<li><p>VSCode 可以開啟，但顯示出來的樣子並不正常。(下圖)<img src="/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-05.webp"></p>
+<li><p>VSCode 可以開啟，但顯示出來的樣子並不正常。（下圖）<img src="/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-05.webp"></p>
 </li>
-<li><p>因此，我決定用 Notepad++ 來開啟與處理。(下圖)<img src="/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-06.webp"><img src="/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-07.webp"></p>
+<li><p>因此，我決定用 Notepad++ 來開啟與處理。（下圖）<img src="/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-06.webp"><img src="/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-07.webp"></p>
 </li>
-<li><p>經過上面的程序後，再從 TextEdit.app 打開，就可以正常顯示。(下圖)<img src="/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-08.webp"></p>
+<li><p>經過上面的程序後，再從 TextEdit.app 打開，就可以正常顯示。（下圖）<img src="/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-08.webp"></p>
 </li>
 <li><p>有趣的是，我存成 LIU5modifiedutf8.CIN 及 LIU5.CIN 後，再用 OpenVanilla 新增輸入法，雖然 OpenVanilla 跟我說新增成功，但是並沒有真的新增到輸入法裡，最後，我索性到 OpenVanilla 1.6.2 釋出的詳細說明，下載 Source Code，把 LIU5.CIN 的內容複製貼到 Source Code 裡面的 cj.cin，儲存後再另存為 liu5.cin，就能夠順利服用。<img src="/pics/boshiamy/2022-02-05-openvanilla-1-6-2-and-boshiamy-unix-table/openvanilla-1-6-2-and-boshiamy-unix-table-09.webp"></p>
 </li>
@@ -358,8 +358,8 @@
                 </a>
             </div>
             <div class="post-nav-item">
-                <a href="/lifestyle/powersync-TPS344AN0018/" rel="next" title="開箱 PowerSync 四開四插防雷擊抗搖擺延長線-黑色 (產品型號：TPS344AN0018)">
-                  開箱 PowerSync 四開四插防雷擊抗搖擺延長線-黑色 (產品型號：TPS344AN0018) <i class="fa fa-angle-right"></i>
+                <a href="/lifestyle/powersync-TPS344AN0018/" rel="next" title="開箱 PowerSync 四開四插防雷擊抗搖擺延長線-黑色（產品型號：TPS344AN0018）">
+                  開箱 PowerSync 四開四插防雷擊抗搖擺延長線-黑色（產品型號：TPS344AN0018） <i class="fa fa-angle-right"></i>
                 </a>
             </div>
           </div>
@@ -398,7 +398,7 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">205k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">

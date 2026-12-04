@@ -33,7 +33,7 @@
 <meta property="og:image" content="https://jute.im/pics/github/2026-10-03-upgrade-next-version-to-8-29-0-feat-claude/upgrade-next-version-to-8-29-0-feat-claude-04.webp">
 <meta property="og:image" content="https://jute.im/pics/github/2026-10-03-upgrade-next-version-to-8-29-0-feat-claude/upgrade-next-version-to-8-29-0-feat-claude-05.webp">
 <meta property="article:published_time" content="2026-10-03T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-11-27T14:43:29.897Z">
+<meta property="article:modified_time" content="2026-12-04T07:37:06.917Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="blogware">
 <meta property="article:tag" content="github">
@@ -316,7 +316,7 @@
 <ol start="5">
 <li><p>再把上面的錯誤訊息丟給 Claude，Claude 便說：從以上的訊息來看，應該跟 <code>themes\next\scripts\helpers\next-config.js</code>有關，而且問題出在 <code>themes\next\scripts\helpers\next-config.js</code> 的第 14 行。同時，建議我改掉第 14 行的寫法，或是直接更新 NexT。</p>
 </li>
-<li><p>雖然，Claude 的建議中，表示「升級到 NexT 8.x（長期，需要半天到一天）」，但，我考慮之後，最終還是決定更新 NexT。<br>(1)因為，之前雖然像瞎子摸象一樣，亂抓問題，但是，我記得當時曾試著更新過 NexT，更新後錯誤訊息便不存在，只是，更新後我找不到更新的痕跡，也不知道原來從舊版 NexT（7.x 以前）升級到新版 NexT 8.x，算是重大變化，搞不定設定檔與 Google Adsense 後，就決定暫時讓舊版 NexT（7.x 以前）先頂著。<br>(2)重點是 Claude 能夠診斷出問題，大大提升我的信賴感，讓我認為有機會跨過這次的升級門檻。</p>
+<li><p>雖然，Claude 的建議中，表示「升級到 NexT 8.x（長期，需要半天到一天）」，但，我考慮之後，最終還是決定更新 NexT。<br>（1）因為，之前雖然像瞎子摸象一樣，亂抓問題，但是，我記得當時曾試著更新過 NexT，更新後錯誤訊息便不存在，只是，更新後我找不到更新的痕跡，也不知道原來從舊版 NexT（7.x 以前）升級到新版 NexT 8.x，算是重大變化，搞不定設定檔與 Google Adsense 後，就決定暫時讓舊版 NexT（7.x 以前）先頂著。<br>（2）重點是 Claude 能夠診斷出問題，大大提升我的信賴感，讓我認為有機會跨過這次的升級門檻。</p>
 </li>
 </ol>
 <h4 id="更新-NexT"><a href="#更新-NexT" class="headerlink" title="更新 NexT"></a>更新 NexT</h4><blockquote>
@@ -329,7 +329,7 @@
 </li>
 <li><p>將新主題的預設設定檔 <code>node_modules\hexo-theme-next\_config.yml</code> 搬到部落格根目錄，並且命名為 <code>_config.next.yml</code>，Claude 跟我說：「這樣設定跟主題程式分開，升級時不會被覆蓋。」</p>
 </li>
-<li><p>新舊版的設定項目有不少差異，我沒有做到逐項對照調整，主要進行的調整如下。<br>(1)把預設的 <code>scheme: Muse</code> 改成 <code>scheme: Gemini</code>。<br>(2)Menu Settings：取消註解 home、about、tags、categories、archives 與 sitemap，以及讓 <code>badges: true</code>。<br>(3)Sidebar Settings：調整為 <code>position: right</code>。<br>(4)搜尋功能：先確認部落格根目錄裡，<code>hexo-generator-searchdb</code> 這個外掛還在不在：在 PowerShell 下 <code>npm.cmd ls hexo-generator-searchdb</code> 這道指令（如果是在 CMD底下，指令是 <code>npm ls hexo-generator-searchdb</code>），確定不是 <code>(empty)</code>，然後，在 <code>_config.next.yml</code> 搜尋 <code>local_search</code>，調整為 <code>enable: true</code>。</p>
+<li><p>新舊版的設定項目有不少差異，我沒有做到逐項對照調整，主要進行的調整如下。<br>（1）把預設的 <code>scheme: Muse</code> 改成 <code>scheme: Gemini</code>。<br>（2）Menu Settings：取消註解 home、about、tags、categories、archives 與 sitemap，以及讓 <code>badges: true</code>。<br>（3）Sidebar Settings：調整為 <code>position: right</code>。<br>（4）搜尋功能：先確認部落格根目錄裡，<code>hexo-generator-searchdb</code> 這個外掛還在不在：在 PowerShell 下 <code>npm.cmd ls hexo-generator-searchdb</code> 這道指令（如果是在 CMD底下，指令是 <code>npm ls hexo-generator-searchdb</code>），確定不是 <code>(empty)</code>，然後，在 <code>_config.next.yml</code> 搜尋 <code>local_search</code>，調整為 <code>enable: true</code>。</p>
 </li>
 </ol>
 <h4 id="搞定-Google-Adsense"><a href="#搞定-Google-Adsense" class="headerlink" title="搞定 Google Adsense"></a>搞定 Google Adsense</h4><blockquote>
@@ -344,7 +344,7 @@
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">&lt;script async src=&quot;https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234567890123456&quot; crossorigin=&quot;anonymous&quot;&gt;&lt;/script&gt;</span><br></pre></td></tr></table></figure>
 
 <ol start="3">
-<li>建立 <code>source\_data\sidebar.njk</code>，寫入以下內容。<br>(1)<code>data-ad-client</code> 那一行等號右邊的 <code>ca-pub-</code> 後面換成我自己的 ID。<br>(2)<code>data-ad-slot</code> 那一行等號右邊也是填入我自己的號碼。</li>
+<li>建立 <code>source\_data\sidebar.njk</code>，寫入以下內容。<br>（1）<code>data-ad-client</code> 那一行等號右邊的 <code>ca-pub-</code> 後面換成我自己的 ID。<br>（2）<code>data-ad-slot</code> 那一行等號右邊也是填入我自己的號碼。</li>
 </ol>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">&lt;div class=&quot;sidebar-inner&quot; style=&quot;margin-top: 12px;&quot;&gt;</span><br><span class="line">  &lt;ins class=&quot;adsbygoogle&quot;</span><br><span class="line">       style=&quot;display:block&quot;</span><br><span class="line">       data-ad-client=&quot;ca-pub-1234567890123456&quot;</span><br><span class="line">       data-ad-slot=&quot;1234567890&quot;</span><br><span class="line">       data-ad-format=&quot;auto&quot;</span><br><span class="line">       data-full-width-responsive=&quot;true&quot;&gt;&lt;/ins&gt;</span><br><span class="line">  &lt;script data-pjax&gt;(adsbygoogle = window.adsbygoogle || []).push(&#123;&#125;);&lt;/script&gt;</span><br><span class="line">&lt;/div&gt;</span><br></pre></td></tr></table></figure>
 
@@ -388,8 +388,8 @@
                 </a>
             </div>
             <div class="post-nav-item">
-                <a href="/boshiamy/kaiboard-2-0-1-and-boshiamy-feat-ipad-air-11-inch-m2/" rel="next" title="Kaiboard 2.0.1 版與嘸蝦米輸入法 feat. 11 吋 iPad Air (M2)">
-                  Kaiboard 2.0.1 版與嘸蝦米輸入法 feat. 11 吋 iPad Air (M2) <i class="fa fa-angle-right"></i>
+                <a href="/boshiamy/kaiboard-2-0-1-and-boshiamy-feat-ipad-air-11-inch-m2/" rel="next" title="Kaiboard 2.0.1 版與嘸蝦米輸入法 feat. 11 吋 iPad Air（M2）">
+                  Kaiboard 2.0.1 版與嘸蝦米輸入法 feat. 11 吋 iPad Air（M2） <i class="fa fa-angle-right"></i>
                 </a>
             </div>
           </div>
@@ -428,7 +428,7 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">205k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">

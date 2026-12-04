@@ -22,7 +22,7 @@
 
     <meta name="description" content="前言">
 <meta property="og:type" content="article">
-<meta property="og:title" content="gufw Firewall (Linux 上圖形使用者介面的防火牆程式) feat. Manjaro">
+<meta property="og:title" content="gufw Firewall（Linux 上圖形使用者介面的防火牆程式）feat. Manjaro">
 <meta property="og:url" content="https://jute.im/linux/gufw-firewall-feat-manjaro/index.html">
 <meta property="og:site_name" content="存記">
 <meta property="og:description" content="前言">
@@ -45,7 +45,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-15.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-16.webp">
 <meta property="article:published_time" content="2023-05-09T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-11-27T14:59:20.667Z">
+<meta property="article:modified_time" content="2026-12-04T07:37:05.518Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="gufw">
 <meta property="article:tag" content="linux">
@@ -57,10 +57,10 @@
 <link rel="canonical" href="https://jute.im/linux/gufw-firewall-feat-manjaro/">
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/linux/gufw-firewall-feat-manjaro/","path":"linux/gufw-firewall-feat-manjaro/","title":"gufw Firewall (Linux 上圖形使用者介面的防火牆程式) feat. Manjaro"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/linux/gufw-firewall-feat-manjaro/","path":"linux/gufw-firewall-feat-manjaro/","title":"gufw Firewall（Linux 上圖形使用者介面的防火牆程式）feat. Manjaro"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
-<title>gufw Firewall (Linux 上圖形使用者介面的防火牆程式) feat. Manjaro | 存記</title>
+<title>gufw Firewall（Linux 上圖形使用者介面的防火牆程式）feat. Manjaro | 存記</title>
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-288D1TV94T"></script>
   <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"G-288D1TV94T","only_pageview":false,"measure_protocol_api_secret":null}</script>
@@ -255,12 +255,12 @@
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="gufw Firewall (Linux 上圖形使用者介面的防火牆程式) feat. Manjaro | 存記">
+      <meta itemprop="name" content="gufw Firewall（Linux 上圖形使用者介面的防火牆程式）feat. Manjaro | 存記">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
         <h1 class="post-title" itemprop="name headline">
-          gufw Firewall (Linux 上圖形使用者介面的防火牆程式) feat. Manjaro
+          gufw Firewall（Linux 上圖形使用者介面的防火牆程式）feat. Manjaro
         </h1>
 
         <div class="post-meta-container">
@@ -308,7 +308,7 @@
     
     
     <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p><img src="/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-01.webp"></p>
-<p>Linux 上面的防火牆，多數使用者應該會想到「IP 桌子」(iptables)，而 Linux 上大部分的防火牆，也多半就跟 iptables 一樣，要在 Terminal 上做設定，敲敲鍵盤設定，固然是有那麼點帥氣，但，我總覺得以桌面系統而言，經由圖形使用介面(GUI) 來搞定會是另外一個重要的選項。</p>
+<p>Linux 上面的防火牆，多數使用者應該會想到「IP 桌子」（iptables），而 Linux 上大部分的防火牆，也多半就跟 iptables 一樣，要在 Terminal 上做設定，敲敲鍵盤設定，固然是有那麼點帥氣，但，我總覺得以桌面系統而言，經由圖形使用介面（GUI）來搞定會是另外一個重要的選項。</p>
 <p>這一篇貼文，主要就是我多花一點時間，多認識 gufw 這支 App 的過程。</p>
 <h3 id="安裝程式"><a href="#安裝程式" class="headerlink" title="安裝程式"></a>安裝程式</h3><ol>
 <li><p>說到 gufw，我記得在 MX-Linux 上，gufw 是預設安裝就會放進來的防火牆程式，我試著在最近安裝好的 Manjaro 上找尋一番，並沒有找到。這個問題是好解決，直接先下一道指令把程式安裝進來就可以，這道指令是 <code>pamac install gufw</code>。<img src="/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-02.webp"></p>
@@ -325,7 +325,7 @@
 </li>
 <li><p>我回到圖形介面，把「狀態」做個切換，下圖所示，應該就是已經 On 上去。<img src="/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-01.webp"></p>
 </li>
-<li><p>既然「狀態」是 On 上，我想 Home.profile 檔的內容肯定會跟著變動，事實證明也是如此(詳見下圖)。也就是說，如果還是想直接用 Terminal 去做設定，原則上也是可以的。<img src="/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-10.webp"></p>
+<li><p>既然「狀態」是 On 上，我想 Home.profile 檔的內容肯定會跟著變動，事實證明也是如此（詳見下圖）。也就是說，如果還是想直接用 Terminal 去做設定，原則上也是可以的。<img src="/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-10.webp"></p>
 </li>
 <li><p>預設的 profile 檔，總共有 Home、Public 與 Office 三個，如果想要客製化的話，可以透過程式介面，點「+」號按鈕，去做新增「規則」的動作。<img src="/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-11.webp"><img src="/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-12.webp"><img src="/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-13.webp"></p>
 </li>
@@ -335,7 +335,7 @@
 <h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
 <li><p>有興趣的伙伴，可以跑一趟開發者在 GitHub 上的 Project 專頁：<a target="_blank" rel="noopener" href="https://costales.github.io/projects/gufw/">Gufw Firewall • Marcos Costales</a>。</p>
 </li>
-<li><p>因為，截至本篇文章，貼出來之前，gufw 的官網還在維護中(很有可能不會再 On 上來)。<img src="/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-16.webp"></p>
+<li><p>因為，截至本篇文章，貼出來之前，gufw 的官網還在維護中（很有可能不會再 On 上來）。<img src="/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-16.webp"></p>
 </li>
 </ol>
 
@@ -361,8 +361,8 @@
                 </a>
             </div>
             <div class="post-nav-item">
-                <a href="/boshiamy/linux-mint-21-1-and-boshiamy-feat-fcitx5-table-extra/" rel="next" title="Linux Mint 21.1 與嘸蝦米 (feat. fcitx5-table-extra)">
-                  Linux Mint 21.1 與嘸蝦米 (feat. fcitx5-table-extra) <i class="fa fa-angle-right"></i>
+                <a href="/boshiamy/linux-mint-21-1-and-boshiamy-feat-fcitx5-table-extra/" rel="next" title="Linux Mint 21.1 與嘸蝦米 feat. fcitx5-table-extra">
+                  Linux Mint 21.1 與嘸蝦米 feat. fcitx5-table-extra <i class="fa fa-angle-right"></i>
                 </a>
             </div>
           </div>
@@ -401,7 +401,7 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">205k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">

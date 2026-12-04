@@ -22,7 +22,7 @@
 
     <meta name="description" content="前言">
 <meta property="og:type" content="article">
-<meta property="og:title" content="安裝 MX Linux MX-21 與嘸蝦米 (feat. fcitx)">
+<meta property="og:title" content="安裝 MX Linux MX-21 與嘸蝦米 feat. fcitx">
 <meta property="og:url" content="https://jute.im/boshiamy/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/index.html">
 <meta property="og:site_name" content="存記">
 <meta property="og:description" content="前言">
@@ -50,7 +50,7 @@
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-21.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-22.webp">
 <meta property="article:published_time" content="2022-01-25T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-11-27T12:06:42.023Z">
+<meta property="article:modified_time" content="2026-12-04T07:37:05.836Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="debian">
 <meta property="article:tag" content="linux">
@@ -64,10 +64,10 @@
 <link rel="canonical" href="https://jute.im/boshiamy/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/">
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/boshiamy/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/","path":"boshiamy/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/","title":"安裝 MX Linux MX-21 與嘸蝦米 (feat. fcitx)"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/boshiamy/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/","path":"boshiamy/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/","title":"安裝 MX Linux MX-21 與嘸蝦米 feat. fcitx"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
-<title>安裝 MX Linux MX-21 與嘸蝦米 (feat. fcitx) | 存記</title>
+<title>安裝 MX Linux MX-21 與嘸蝦米 feat. fcitx | 存記</title>
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-288D1TV94T"></script>
   <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"G-288D1TV94T","only_pageview":false,"measure_protocol_api_secret":null}</script>
@@ -189,7 +189,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D-MX-Linux-MX-21"><span class="nav-number">2.</span> <span class="nav-text">安裝 MX Linux MX-21</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E5%98%B8%E8%9D%A6%E7%B1%B3"><span class="nav-number">3.</span> <span class="nav-text">安裝嘸蝦米</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#1-%E5%85%88%E8%A8%AD%E5%AE%9A%E5%A5%BD-XMODIFIERS"><span class="nav-number">3.1.</span> <span class="nav-text">1.先設定好 XMODIFIERS</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#2-%E5%AE%89%E8%A3%9D%E8%88%87%E8%A8%AD%E5%AE%9A-fcitx-%E8%88%87%E5%98%B8%E8%9D%A6%E7%B1%B3-1-CLI-%E4%BB%8B%E9%9D%A2%E5%AE%89%E8%A3%9D%E8%A8%AD%E5%AE%9A%E6%B3%95"><span class="nav-number">3.2.</span> <span class="nav-text">2.安裝與設定 fcitx 與嘸蝦米 - (1) CLI 介面安裝設定法</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#2-%E5%AE%89%E8%A3%9D%E8%88%87%E8%A8%AD%E5%AE%9A-fcitx-%E8%88%87%E5%98%B8%E8%9D%A6%E7%B1%B3-2-GUI-%E5%9C%96%E5%9E%8B%E4%BB%8B%E9%9D%A2%E5%AE%89%E8%A3%9D%E8%A8%AD%E5%AE%9A%E6%B3%95"><span class="nav-number">3.3.</span> <span class="nav-text">2.安裝與設定 fcitx 與嘸蝦米 - (2) GUI 圖型介面安裝設定法</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%9C%80%E7%B5%82%E7%A2%BA%E8%AA%8D"><span class="nav-number">3.4.</span> <span class="nav-text">最終確認</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">4.</span> <span class="nav-text">後記</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D-MX-Linux-MX-21"><span class="nav-number">2.</span> <span class="nav-text">安裝 MX Linux MX-21</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E5%98%B8%E8%9D%A6%E7%B1%B3"><span class="nav-number">3.</span> <span class="nav-text">安裝嘸蝦米</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#1-%E5%85%88%E8%A8%AD%E5%AE%9A%E5%A5%BD-XMODIFIERS"><span class="nav-number">3.1.</span> <span class="nav-text">1.先設定好 XMODIFIERS</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#2-%E5%AE%89%E8%A3%9D%E8%88%87%E8%A8%AD%E5%AE%9A-fcitx-%E8%88%87%E5%98%B8%E8%9D%A6%E7%B1%B3-%EF%BC%881%EF%BC%89CLI-%E4%BB%8B%E9%9D%A2%E5%AE%89%E8%A3%9D%E8%A8%AD%E5%AE%9A%E6%B3%95"><span class="nav-number">3.2.</span> <span class="nav-text">2.安裝與設定 fcitx 與嘸蝦米 - （1）CLI 介面安裝設定法</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#2-%E5%AE%89%E8%A3%9D%E8%88%87%E8%A8%AD%E5%AE%9A-fcitx-%E8%88%87%E5%98%B8%E8%9D%A6%E7%B1%B3-%EF%BC%882%EF%BC%89GUI-%E5%9C%96%E5%9E%8B%E4%BB%8B%E9%9D%A2%E5%AE%89%E8%A3%9D%E8%A8%AD%E5%AE%9A%E6%B3%95"><span class="nav-number">3.3.</span> <span class="nav-text">2.安裝與設定 fcitx 與嘸蝦米 - （2）GUI 圖型介面安裝設定法</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%9C%80%E7%B5%82%E7%A2%BA%E8%AA%8D"><span class="nav-number">3.4.</span> <span class="nav-text">最終確認</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">4.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -262,12 +262,12 @@
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="安裝 MX Linux MX-21 與嘸蝦米 (feat. fcitx) | 存記">
+      <meta itemprop="name" content="安裝 MX Linux MX-21 與嘸蝦米 feat. fcitx | 存記">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
         <h1 class="post-title" itemprop="name headline">
-          安裝 MX Linux MX-21 與嘸蝦米 (feat. fcitx)
+          安裝 MX Linux MX-21 與嘸蝦米 feat. fcitx
         </h1>
 
         <div class="post-meta-container">
@@ -297,7 +297,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>968</span>
+      <span>962</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -315,30 +315,30 @@
     
     
     <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p><img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-01.webp"></p>
-<p>在 DistroWatch 可以看「網頁參觀排名」，目前排名第一的是 MX Linux，從 2014 年 3 月 24 日的初始版本至今約莫 7 個年頭，以現今的發行版 (Distro) 百家齊放的世代而言，有這樣的爬升速度肯定有它的原因。</p>
-<p>我尤其對 AHS (Advanced Hardware Support) 版感興趣，索性就拿一部實體機器與 VirtualBox 來安裝體驗一下。</p>
+<p>在 DistroWatch 可以看「網頁參觀排名」，目前排名第一的是 MX Linux，從 2014-03-24 的初始版本至今約莫 7 個年頭，以現今的發行版（Distro）百家齊放的世代而言，有這樣的爬升速度肯定有它的原因。</p>
+<p>我尤其對 AHS（Advanced Hardware Support）版感興趣，索性就拿一部實體機器與 VirtualBox 來安裝體驗一下。</p>
 <h3 id="安裝-MX-Linux-MX-21"><a href="#安裝-MX-Linux-MX-21" class="headerlink" title="安裝 MX Linux MX-21"></a>安裝 MX Linux MX-21</h3><p>下圖是在 VirtualBox 安裝過程的其中一張截圖（很抱歉，原本的完整相簿已失效）。<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-02.webp"></p>
-<h3 id="安裝嘸蝦米"><a href="#安裝嘸蝦米" class="headerlink" title="安裝嘸蝦米"></a>安裝嘸蝦米</h3><p>同樣是在 Linux 上搞定嘸蝦米，MX Linux 應該是我從去年至今，所有接觸到的 Linux 中，相對複雜的一支 Distro，所以，我的因應及處理過程也比較謹慎。(更新日期：2023 年 2 月 2 日)</p>
+<h3 id="安裝嘸蝦米"><a href="#安裝嘸蝦米" class="headerlink" title="安裝嘸蝦米"></a>安裝嘸蝦米</h3><p>同樣是在 Linux 上搞定嘸蝦米，MX Linux 應該是我從去年至今，所有接觸到的 Linux 中，相對複雜的一支 Distro，所以，我的因應及處理過程也比較謹慎。（更新日期：2023-02-02）</p>
 <p>步驟的部分，可以分成 2 大區塊。</p>
 <ol>
 <li><p>先設定好 XMODIFIERS</p>
 </li>
-<li><p>安裝與設定 fcitx 與嘸蝦米：大致可以分為 2 種，這 2 種也可以混搭使用，其實，文章更新前，我所走過的方法就是 2 者混搭服用的。<br>(1) CLI 介面安裝設定法<br>(2) GUI 圖型介面安裝設定法</p>
+<li><p>安裝與設定 fcitx 與嘸蝦米：大致可以分為 2 種，這 2 種也可以混搭使用，其實，文章更新前，我所走過的方法就是 2 者混搭服用的。<br>（1）CLI 介面安裝設定法<br>（2）GUI 圖型介面安裝設定法</p>
 </li>
 </ol>
 <h4 id="1-先設定好-XMODIFIERS"><a href="#1-先設定好-XMODIFIERS" class="headerlink" title="1.先設定好 XMODIFIERS"></a>1.先設定好 XMODIFIERS</h4><ol>
-<li><p>下 <code>sudo vim /etc/enviroment</code> 這道指令。(下圖)<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-03.webp"></p>
+<li><p>下 <code>sudo vim /etc/enviroment</code> 這道指令。（下圖）<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-03.webp"></p>
 </li>
-<li><p>進入 vim 編輯器的畫面後，將下列內容輸入進去後存檔離開。(下圖)</p>
+<li><p>進入 vim 編輯器的畫面後，將下列內容輸入進去後存檔離開。（下圖）</p>
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">GTK_IM_MODULE=fcitx</span><br><span class="line">QT_IM_MODULE=fcitx</span><br><span class="line">XMODIFIERS=@im=fcitx</span><br></pre></td></tr></table></figure>
 <p> <img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-04.webp"></p>
 <p> 「複製貼上法」一直都是王道。<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-05.webp"></p>
 </li>
 </ol>
-<h4 id="2-安裝與設定-fcitx-與嘸蝦米-1-CLI-介面安裝設定法"><a href="#2-安裝與設定-fcitx-與嘸蝦米-1-CLI-介面安裝設定法" class="headerlink" title="2.安裝與設定 fcitx 與嘸蝦米 - (1) CLI 介面安裝設定法"></a>2.安裝與設定 fcitx 與嘸蝦米 - (1) CLI 介面安裝設定法</h4><ol>
-<li><p>先下一道指令：<code>sudo apt search fcitx-table-boshiamy</code>，沒找到套件。<code>sudo apt update</code> 後，再搜尋一次，可以順利找出來。(下圖)<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-06.webp"><img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-07.webp"><img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-08.webp"></p>
+<h4 id="2-安裝與設定-fcitx-與嘸蝦米-（1）CLI-介面安裝設定法"><a href="#2-安裝與設定-fcitx-與嘸蝦米-（1）CLI-介面安裝設定法" class="headerlink" title="2.安裝與設定 fcitx 與嘸蝦米 - （1）CLI 介面安裝設定法"></a>2.安裝與設定 fcitx 與嘸蝦米 - （1）CLI 介面安裝設定法</h4><ol>
+<li><p>先下一道指令：<code>sudo apt search fcitx-table-boshiamy</code>，沒找到套件。<code>sudo apt update</code> 後，再搜尋一次，可以順利找出來。（下圖）<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-06.webp"><img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-07.webp"><img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-08.webp"></p>
 </li>
-<li><p>下一道指令：<code>sudo apt install fcitx-table-boshiamy</code>，發現主程式並沒有經由相依套件一起安裝進來，而是在建議套件裡面。(下圖)<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-09.webp"><img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-10.webp"></p>
+<li><p>下一道指令：<code>sudo apt install fcitx-table-boshiamy</code>，發現主程式並沒有經由相依套件一起安裝進來，而是在建議套件裡面。（下圖）<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-09.webp"><img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-10.webp"></p>
 </li>
 <li><p>再下一次指令把主程式也抓進來，再觀察相依套件後，下列是我最後下的指令。</p>
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo apt install fcitx fcitx-tools fcitx-ui* fcitx-config-* fcitx-module* fcitx-frontend-* fcitx-table-boshiamy fcitx-m17n</span><br></pre></td></tr></table></figure>
@@ -347,14 +347,14 @@
 <li><p>下 <code>cp /usr/share/applications/fcitx.desktop .config/autostart/</code> 這道指令，接著再下 <code>sudo reboot</code> 讓系統重開機。基本上，CLI 介面的安裝設定法，走到這邊就算告一段落。<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-13.webp"></p>
 </li>
 </ol>
-<h4 id="2-安裝與設定-fcitx-與嘸蝦米-2-GUI-圖型介面安裝設定法"><a href="#2-安裝與設定-fcitx-與嘸蝦米-2-GUI-圖型介面安裝設定法" class="headerlink" title="2.安裝與設定 fcitx 與嘸蝦米 - (2) GUI 圖型介面安裝設定法"></a>2.安裝與設定 fcitx 與嘸蝦米 - (2) GUI 圖型介面安裝設定法</h4><ol>
+<h4 id="2-安裝與設定-fcitx-與嘸蝦米-（2）GUI-圖型介面安裝設定法"><a href="#2-安裝與設定-fcitx-與嘸蝦米-（2）GUI-圖型介面安裝設定法" class="headerlink" title="2.安裝與設定 fcitx 與嘸蝦米 - （2）GUI 圖型介面安裝設定法"></a>2.安裝與設定 fcitx 與嘸蝦米 - （2）GUI 圖型介面安裝設定法</h4><ol>
 <li><p>開啟「MX 軟體安裝工具」，並且搜尋關鍵字：<code>fcitx</code>，找到「Chinese_Input_fcitx」 後，勾選並按下右下角的「安裝」。<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-14.webp"><img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-15.webp"></p>
 </li>
-<li><p>接著，繼續在「MX 軟體安裝工具」作業：從「安定倉庫」頁籤進去，搜尋關鍵字：<code>fcitx-table-boshiamy</code>，同樣勾選後進行安裝。(下圖所示是我還沒有完整打完，就可以找到要安裝的套件）<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-16.webp"></p>
+<li><p>接著，繼續在「MX 軟體安裝工具」作業：從「安定倉庫」頁籤進去，搜尋關鍵字：<code>fcitx-table-boshiamy</code>，同樣勾選後進行安裝。（下圖所示是我還沒有完整打完，就可以找到要安裝的套件）<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-16.webp"></p>
 </li>
-<li><p>點出開始功能表，使用關鍵字「start」，找出「工作階段與啟動」這個設定介面。(下圖)<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-17.webp"></p>
+<li><p>點出開始功能表，使用關鍵字「start」，找出「工作階段與啟動」這個設定介面。（下圖）<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-17.webp"></p>
 </li>
-<li><p>在「應用程式自動啟動」新增 fcitx 指令，名稱與敘述我就隨便命名，萬一搞錯的話，想讓自己好找就好。(下圖)<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-18.webp"></p>
+<li><p>在「應用程式自動啟動」新增 fcitx 指令，名稱與敘述我就隨便命名，萬一搞錯的話，想讓自己好找就好。（下圖）<img src="/pics/boshiamy/2022-01-25-installing-mx-linux-mx-21-and-boshiamy-feat-fcitx/installing-mx-linux-mx-21-and-boshiamy-feat-fcitx-18.webp"></p>
 </li>
 </ol>
 <h4 id="最終確認"><a href="#最終確認" class="headerlink" title="最終確認"></a>最終確認</h4><ol>
@@ -372,7 +372,7 @@
 </li>
 <li><p><a target="_blank" rel="noopener" href="https://boshiamy.com/">行易有限公司 :: 嘸蝦米輸入法</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://fcitx-im.org/wiki/Fcitx/zh-hans">小企鹅输入法 (Fcitx) - Fcitx</a></p>
+<li><p><a target="_blank" rel="noopener" href="https://fcitx-im.org/wiki/Fcitx/zh-hans">小企鹅输入法（Fcitx） - Fcitx</a></p>
 </li>
 </ol>
 
@@ -384,8 +384,8 @@
 
     <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/linux/" rel="tag"># linux</a>
+              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/virtualbox/" rel="tag"># virtualbox</a>
               <a href="/tags/mxlinux/" rel="tag"># mxlinux</a>
               <a href="/tags/debian/" rel="tag"># debian</a>
@@ -400,8 +400,8 @@
                 </a>
             </div>
             <div class="post-nav-item">
-                <a href="/boshiamy/installing-linux-mint-20-3-cinnamon-and-boshiamy-feat-fcitx/" rel="next" title="安裝 Linux Mint 20.3 Cinnamon 與嘸蝦米 (feat. fcitx)">
-                  安裝 Linux Mint 20.3 Cinnamon 與嘸蝦米 (feat. fcitx) <i class="fa fa-angle-right"></i>
+                <a href="/boshiamy/installing-linux-mint-20-3-cinnamon-and-boshiamy-feat-fcitx/" rel="next" title="安裝 Linux Mint 20.3 Cinnamon 與嘸蝦米 feat. fcitx">
+                  安裝 Linux Mint 20.3 Cinnamon 與嘸蝦米 feat. fcitx <i class="fa fa-angle-right"></i>
                 </a>
             </div>
           </div>
@@ -440,7 +440,7 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">205k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">

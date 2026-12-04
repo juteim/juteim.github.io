@@ -28,7 +28,7 @@
 <meta property="og:description" content="如果大家跟著前面幾篇的分享實做，很順利開門，看到黃狗背對著你，那麼，你已經進入圖形化的安裝畫面，稍等個幾秒，Welcome to Yellow Dog Linux幾個字樣就活生生地出現在左上角，請按右下角的Next，進入下一個畫面，接下來的部分多半不會很難，我大致說明一下。 1.Language Selection：選「繁體中文」吧，想練英文，或者英文、其他外語程度好的人想怎樣就怎樣吧！這個不會對">
 <meta property="og:locale" content="zh_TW">
 <meta property="article:published_time" content="2005-07-18T00:00:00.000Z">
-<meta property="article:modified_time" content="2025-02-01T13:57:12.000Z">
+<meta property="article:modified_time" content="2026-12-04T07:37:05.992Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="apple">
 <meta property="article:tag" content="linux">
@@ -292,7 +292,7 @@
 <p>2.鍵盤設定（Keyboard Configuration）：一般而言，選U.S. English，其他的請找一下，大部分都找得到→對不起，這應該算是廢言。</p>
 <p>3.滑鼠設定：大致上，使用蘋果原廠單鍵鼠（Apple Desktop Bus Mouse II）的人，請直接按下一步，其他使用USB擴充卡等再接上滑鼠的人，YDL也多半抓得到。</p>
 <p>4.安裝類型：此時，YDL要我們選擇安裝後，這一部電腦的用途，共有四個選項：個人桌面、工作站、伺服器以及自訂安裝，由於我是要使用伺服器，所以就直接選擇該項目。※要注意的是其他的套件在後續的步驟會再請我們選擇，所以在這裡，主要就是選擇該系統未來運作時的用途。</p>
-<p>5.選擇磁碟分割方式：共有三個選項：自動分割硬碟、使用 Disk Druid 分割硬碟與Manually partition with pdisk (experts only)，建議選取「使用 Disk Druid 分割硬碟」進入下一步：磁碟設定。</p>
+<p>5.選擇磁碟分割方式：共有三個選項：自動分割硬碟、使用 Disk Druid 分割硬碟與Manually partition with pdisk（experts only），建議選取「使用 Disk Druid 分割硬碟」進入下一步：磁碟設定。</p>
 <p>6.磁碟設定：設定分割區這個部分很重要，我多花點筆墨闡述一下。我的情形是二顆硬碟，第一顆原則上不用動到它，第二顆早先是分割於Mac OS所使用的硬碟，在此，就必需將裡面的分割區一一刪除。在我的硬碟列表中，YDL列出sda、sdb二個硬碟，sda不動，sdb內還分為&#x2F;dev&#x2F;sdb1～&#x2F;dev&#x2F;sdb5以及剩餘空間，基本上除了&#x2F;dev&#x2F;sdb1的類型為Apple這一塊無法被刪除，即使想刪也不會在這邊被刪掉外，其餘的，請都給它刪掉吧！刪掉後，就是一堆剩餘空間。緊接著，用新增的方式分配這些整理出來的剩餘空間，在YDL 2.3當中，我記得要劃出10MB的BootLoader、256MB（建議值）的Linux Swap，其餘的可以分為ext2…等初使用硬碟分配方式，在YDL 3.0.1，初使用或者對LInux還不甚了解的人，建議劃分為256MB（建議值）的Swap與以及檔案系統掛載點為”&#x2F;“的ext3二個部分就可以，順序上先劃Swap，其次ext3，而我的分配方式是512MB的Swap，其餘的都給ext3（用「填滿分割區至可獲得的最大值」→個人覺得這句話的翻譯超爛）。</p>
 <p>7.開機管理程式設定：這裡，即使用繁體中文的安裝說明語言，它還是一段英文字，不仔細看就給它跳過去的初使用者，在安裝完就會出狀況，YDL 2.3也有類似的訊息，但是2.3是在安裝最後才出現。到底，它是要做什麼呢？大家都還記得BootX吧！OldWorld的機器，得藉由它進入Linux，而這裡，就是告訴我們，待會兒安裝完，必須設定的系統載入點。以我的情形而言，在上一個步驟中，以ext3的分割區&#x2F;dev&#x2F;sdb3就是安裝完必須設定的載點。這一個步驟非常重要，對於初使用者而言，也是最容易忽略的地方。</p>
 <p>8.防火牆設定：初使用者，請選「中安全性」的系統安全等級，以及使用預設的防火牆設定吧！</p>
@@ -314,8 +314,8 @@
 
     <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/apple/" rel="tag"># apple</a>
               <a href="/tags/linux/" rel="tag"># linux</a>
+              <a href="/tags/apple/" rel="tag"># apple</a>
           </div>
 
         
@@ -367,7 +367,7 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">205k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
