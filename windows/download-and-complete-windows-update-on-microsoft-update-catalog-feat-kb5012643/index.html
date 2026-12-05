@@ -20,12 +20,12 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="前言其實，寫在 [版本更新] 快速回顧 微軟發布 KB5012643（Windows 11 作業系統組建 22000.652） 的不久前，我也給自己每天都會用到的機器，升級到 Windows 11。">
+    <meta name="description" content="前言不久之前，微軟發布 KB5012643（Windows 11 作業系統組建 22000.652，我也給自己每天都會用到的機器，升級到 Windows 11。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="從 Microsoft Update Catalog 下載與完成 Windows Update feat. KB5012643">
 <meta property="og:url" content="https://jute.im/windows/download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="前言其實，寫在 [版本更新] 快速回顧 微軟發布 KB5012643（Windows 11 作業系統組建 22000.652） 的不久前，我也給自己每天都會用到的機器，升級到 Windows 11。">
+<meta property="og:description" content="前言不久之前，微軟發布 KB5012643（Windows 11 作業系統組建 22000.652，我也給自己每天都會用到的機器，升級到 Windows 11。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/windows/2022-05-03-download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643/download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643-01.webp">
 <meta property="og:image" content="https://jute.im/pics/windows/2022-05-03-download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643/download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643-02.webp">
@@ -39,7 +39,7 @@
 <meta property="og:image" content="https://jute.im/pics/windows/2022-05-03-download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643/download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643-10.webp">
 <meta property="og:image" content="https://jute.im/pics/windows/2022-05-03-download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643/download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643-11.webp">
 <meta property="article:published_time" content="2022-05-03T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-04T07:37:05.243Z">
+<meta property="article:modified_time" content="2026-12-05T00:51:46.741Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="windows">
 <meta property="article:tag" content="windows11">
@@ -283,7 +283,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>636</span>
+      <span>624</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -300,7 +300,7 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>其實，寫在 <a target="_blank" rel="noopener" href="http://addsalt.fr/windows/quickrecap-of-kb5012643-windows-11-os-build-22000-652/">[版本更新] 快速回顧 微軟發布 KB5012643（Windows 11 作業系統組建 22000.652）</a> 的不久前，我也給自己每天都會用到的機器，升級到 Windows 11。</p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>不久之前，微軟發布 KB5012643（Windows 11 作業系統組建 22000.652，我也給自己每天都會用到的機器，升級到 Windows 11。</p>
 <p>這部機器應該還不到更新推送的時間點上，因此，一早我跑系統內建的 Windows Update 時，顯示的是並不是目前最新的更新。（詳見下圖）<img src="/pics/windows/2022-05-03-download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643/download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643-01.webp"></p>
 <p>我另外在 CMD 下一道指令，確認目前機器上運作的 Windows 11 版本與 OS 組建。<img src="/pics/windows/2022-05-03-download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643/download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643-02.webp"></p>
 <p>由於是工作要用的機器，使用的頻率與時間佔比相當高，我會認為，再怎麼樣都得硬著頭皮更新（這麼說來，更不更新確實是讓人感到矛盾的一件事）。</p>
@@ -374,14 +374,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">207k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:36</span>
+    <span title="所需總閱讀時間">8:37</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

@@ -28,7 +28,7 @@
 <meta property="og:description" content="是的，我目前有一部機器，上面跑雙系統，有件事，我有想到，也有注意到，更有被困擾到，就是切換系統時，我總得要重新更新一下系統上面的時間。 系統時間不對，若有不慎，有時會造成一些困擾的，因此，我有兩個選擇，一個就是砍掉其中一個系統，讓機器的運轉單純一點，只是這樣反而會造成其他的麻煩。">
 <meta property="og:locale" content="zh_TW">
 <meta property="article:published_time" content="2021-04-11T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-04T07:37:05.436Z">
+<meta property="article:modified_time" content="2026-12-05T01:40:59.866Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="ubuntu">
 <meta property="article:tag" content="windows">
@@ -271,7 +271,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>261</span>
+      <span>276</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -291,8 +291,8 @@
     <div class="post-body" itemprop="articleBody"><p>是的，我目前有一部機器，上面跑雙系統，有件事，我有想到，也有注意到，更有被困擾到，就是切換系統時，我總得要重新更新一下系統上面的時間。</p>
 <p>系統時間不對，若有不慎，有時會造成一些困擾的，因此，我有兩個選擇，一個就是砍掉其中一個系統，讓機器的運轉單純一點，只是這樣反而會造成其他的麻煩。</p>
 <p>另外一個做法，其實就是讓 2 個系統在系統時間上不打架（…這個好像才是比較正常的做法吧！）。</p>
-<p>為什麼雙系統會產生這樣的亂象，下面有幾篇文章可以參考：<br>1.<a target="_blank" rel="noopener" href="https://www.mdeditor.tw/pl/p5VT/zh-tw">Windows 10 改為使用 UTC 時間_chipo - MdEditor</a><br>2.<a target="_blank" rel="noopener" href="https://ubuntuhandbook.org/index.php/2016/05/time-differences-Ubuntu-1604-windows-10/">How to Fix Time Differences in Ubuntu 16.04 &amp; Windows 10 Dual Boot | UbuntuHandbook</a><br>3.<a target="_blank" rel="noopener" href="https://tdlin00009.pixnet.net/blog/post/310933040-%E5%90%8C%E6%AD%A5-%E9%9B%99%E7%B3%BB%E7%B5%B1-Ubuntu-%E8%88%87-windows%E6%99%82%E9%96%93">[雙系統]同步 Ubuntu 與 Windows時間 @ 蟲匯聚之所 :: 痞客邦 ::</a></p>
-<p>最後，我選擇從 Ubuntu 這邊下手，使用以下指令解決：  </p>
+<p>為什麼雙系統會產生這樣的亂象，下面有幾篇文章可以參考：<br>1.<a target="_blank" rel="noopener" href="https://www.mdeditor.tw/pl/p5VT/zh-tw">Windows 10 改為使用 UTC 時間_chipo - MdEditor</a>（此為站外連結，若連結失效，敬請見諒）<br>2.<a target="_blank" rel="noopener" href="https://ubuntuhandbook.org/index.php/2016/05/time-differences-Ubuntu-1604-windows-10/">How to Fix Time Differences in Ubuntu 16.04 &amp; Windows 10 Dual Boot | UbuntuHandbook</a><br>3.<a target="_blank" rel="noopener" href="https://tdlin00009.pixnet.net/blog/post/310933040-%E5%90%8C%E6%AD%A5-%E9%9B%99%E7%B3%BB%E7%B5%B1-Ubuntu-%E8%88%87-windows%E6%99%82%E9%96%93">[雙系統]同步 Ubuntu 與 Windows時間 @ 蟲匯聚之所 :: 痞客邦 ::</a></p>
+<p>最後，我選擇從 Ubuntu 這邊下手，使用以下指令解決：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">sudo apt-get install ntpdate</span><br><span class="line">sudo ntpdate time.windows.com</span><br><span class="line">sudo hwclock --localtime --systohc</span><br></pre></td></tr></table></figure>
 
     </div>
@@ -357,14 +357,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">207k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:36</span>
+    <span title="所需總閱讀時間">8:37</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

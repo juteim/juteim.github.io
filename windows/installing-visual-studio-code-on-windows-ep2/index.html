@@ -40,7 +40,7 @@
 <meta property="og:image" content="https://jute.im/pics/windows/2021-08-29-installing-visual-studio-code-on-windows-ep2/installing-visual-studio-code-on-windows-ep2-11.webp">
 <meta property="og:image" content="https://jute.im/pics/windows/2021-08-29-installing-visual-studio-code-on-windows-ep2/installing-visual-studio-code-on-windows-ep2-12.webp">
 <meta property="article:published_time" content="2021-08-29T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-04T07:37:05.948Z">
+<meta property="article:modified_time" content="2026-12-05T00:01:52.869Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="vscode">
 <meta property="article:tag" content="windows">
@@ -311,7 +311,7 @@
 </li>
 <li><p>下 3 道命令，把 MinGW 裝起來。<br>（1）<code>pacman -Syu</code>：這個指令是為了更新系統的核心套件，更新完會關掉視窗，請至開始功能表找到並開啟 MSYS2 MSYS。<img src="/pics/windows/2021-08-29-installing-visual-studio-code-on-windows-ep2/installing-visual-studio-code-on-windows-ep2-03.webp"><br>（2）<code>pacman -Su</code>：更新其他基礎套件。<br>（3）<code>pacman -S --needed base-devel mingw-w64-x86_64-toolchain</code>：安裝 mingw-w64 GCC 與相關工具套件。</p>
 </li>
-<li><p>接著，有二種走法。<br>（1）快速進入「系統內容」，就是開 Windows 的 Terminal（CMD）或是按住「Win+R」，執行 <code>systempropertiesadvanced</code>。使用這個方法，就可以在執行完之後，直接走到下列步驟：第 5 點的第（5）項【也就是說，可以跳過 第 5 點的第（1）項至第（4）項這些步驟】。<img src="/pics/windows/2021-08-29-installing-visual-studio-code-on-windows-ep2/installing-visual-studio-code-on-windows-ep2-04.webp"><br>（2）對 Terminal（CMD）或是按住「Win+R」不習慣的伙伴，可以從下列步驟：第 5 點的第（1）項開始按步驟操課服用，也行得通。</p>
+<li><p>接著，有二種走法。<br>（1）快速進入「系統內容」，就是開 Windows 的 Terminal（CMD）或是按住「Win+R」，執行 <code>systempropertiesadvanced</code>。使用這個方法，就可以在執行完之後，直接走到下列步驟：第 5 點的第（5）項【也就是說，可以跳過第 5 點的第（1）項至第（4）項這些步驟】。<img src="/pics/windows/2021-08-29-installing-visual-studio-code-on-windows-ep2/installing-visual-studio-code-on-windows-ep2-04.webp"><br>（2）對 Terminal（CMD）或是按住「Win+R」不習慣的伙伴，可以從下列步驟：第 5 點的第（1）項開始按步驟操課服用，也行得通。</p>
 </li>
 <li><p>如果不想影響 Windows 的 PATH 環境變數，可以使用 MinGW 終端機，但，我想把相對應的路徑加入 PATH 環境變數，這個部分，我不常設定，其實也找了一下，這次就筆記下來，方便以後好找、好設定。<br>（1）「開始功能表」→「設定」（齒輪圖示）→「Windows 設定」，再點一下「系統」。<img src="/pics/windows/2021-08-29-installing-visual-studio-code-on-windows-ep2/installing-visual-studio-code-on-windows-ep2-05.webp"><br>（2）點「關於」。<img src="/pics/windows/2021-08-29-installing-visual-studio-code-on-windows-ep2/installing-visual-studio-code-on-windows-ep2-06.webp"><br>（3）點「系統資訊」。<img src="/pics/windows/2021-08-29-installing-visual-studio-code-on-windows-ep2/installing-visual-studio-code-on-windows-ep2-07.webp"><br>（4）進入「系統內容」後，點「進階系統設定」。<img src="/pics/windows/2021-08-29-installing-visual-studio-code-on-windows-ep2/installing-visual-studio-code-on-windows-ep2-08.webp"><br>（5）點「環境變數」。<img src="/pics/windows/2021-08-29-installing-visual-studio-code-on-windows-ep2/installing-visual-studio-code-on-windows-ep2-09.webp"><br>（6）從「系統變數」欄位中，找到「Path」，點選後，再點「編輯」。<img src="/pics/windows/2021-08-29-installing-visual-studio-code-on-windows-ep2/installing-visual-studio-code-on-windows-ep2-10.webp"><br>（7）把「C:\msys64\mingw64\bin」這個路徑，新增進去吧！<img src="/pics/windows/2021-08-29-installing-visual-studio-code-on-windows-ep2/installing-visual-studio-code-on-windows-ep2-11.webp"></p>
 </li>
@@ -386,14 +386,14 @@ gdb -v
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">207k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:36</span>
+    <span title="所需總閱讀時間">8:37</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

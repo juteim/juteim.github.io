@@ -28,7 +28,7 @@
 <meta property="og:description" content="安裝Linux，現在似乎比以前容易得多，記得以前剛開始學Linux，書本上建議先去看一下原本安裝的Windows所呈現出來的裝置列表，屆時遇到問題可以解決。以Fedora Core為學習的出發點者，一進到光碟開機後的畫面，不妨先點一下[F2]，讀一下Installer Boot Options，不必死記，大概知道一下即可。如果企業需要多部Linux，包括Server、Workstation與Des">
 <meta property="og:locale" content="zh_TW">
 <meta property="article:published_time" content="2006-10-18T00:00:00.000Z">
-<meta property="article:modified_time" content="2025-02-01T06:33:20.000Z">
+<meta property="article:modified_time" content="2026-12-05T00:01:52.816Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="fedora">
 <meta property="article:tag" content="linux">
@@ -288,8 +288,8 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><p>安裝Linux，現在似乎比以前容易得多，記得以前剛開始學Linux，書本上建議先去看一下原本安裝的Windows所呈現出來的裝置列表，屆時遇到問題可以解決。以Fedora Core為學習的出發點者，一進到光碟開機後的畫面，不妨先點一下[F2]，讀一下Installer Boot Options，不必死記，大概知道一下即可。如果企業需要多部Linux，包括Server、Workstation與Desktop，那麼實務上應該不會用光碟安裝，尤其DVD還沒有普遍時，試想換片的情形有多麻煩。  </p>
-<p>裝起來不難，重要的是安裝時的規劃，機器未來的功用是什麼，學習的話，當然會將所有的伺服器套件裝進來，但是實際規畫時就不一定這麼搞，硬碟的分割，我花了點時間學習，有時候我會把&#x2F;boot、&#x2F;home、&#x2F;var與&#x2F;獨立分割出來，另外，我還是記了一下只能割出4個主要分割的原因。  </p>
+    <div class="post-body" itemprop="articleBody"><p>安裝Linux，現在似乎比以前容易得多，記得以前剛開始學Linux，書本上建議先去看一下原本安裝的Windows所呈現出來的裝置列表，屆時遇到問題可以解決。以Fedora Core為學習的出發點者，一進到光碟開機後的畫面，不妨先點一下[F2]，讀一下Installer Boot Options，不必死記，大概知道一下即可。如果企業需要多部Linux，包括Server、Workstation與Desktop，那麼實務上應該不會用光碟安裝，尤其DVD還沒有普遍時，試想換片的情形有多麻煩。</p>
+<p>裝起來不難，重要的是安裝時的規劃，機器未來的功用是什麼，學習的話，當然會將所有的伺服器套件裝進來，但是實際規畫時就不一定這麼搞，硬碟的分割，我花了點時間學習，有時候我會把&#x2F;boot、&#x2F;home、&#x2F;var與&#x2F;獨立分割出來，另外，我還是記了一下只能割出4個主要分割的原因。</p>
 <p>安裝的整體規畫方向大致為：<br>1.機器用途或種類：Server與Laptop的安裝應該不會一樣。<br>2.分割區的規劃：ext2、ext3與LVM…的不同，&#x2F;、Swap、&#x2F;boot、&#x2F;home…獨立分割區的規劃。<br>3.設定Boot Loader：現在都以GRUB為主，但是也要記一下關於LILO的重要訊息。<br>4.網路設定：Ethernet、Wireless Network，Static IP or DHCP。<br>5.設定Root與User帳號：我只設定root的密碼，直接跳過新增User的部分。<br>6.選擇套件：承接第1點，依初始的規劃做選擇。<br>7.設定X：很重要，因為考試會考，記得Fedora Core 與 SUSE的設定檔好像不一樣，現在大部分使用初始設定都起得來，顏色不需要調得很高，只要人類的眼睛可以看就可以。<br>8.其他：Firewall與SELinux的功能就先關閉，學會之後再掛上去不遲。</p>
 
     </div>
@@ -354,14 +354,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">207k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:36</span>
+    <span title="所需總閱讀時間">8:37</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

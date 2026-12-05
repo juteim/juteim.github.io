@@ -20,15 +20,15 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="Linux所有的目錄都包在unified filesystem，沒有所謂的A槽、C槽等玩意兒。   用Google搜一下關鍵字：fhs，找到Filesystem Hierarchy Standard，了解到Linux底下的目錄結構是有標準可依循的，即使各家Distribution略有不同，但是相去不遠。所以，得動腦記一下&#x2F;bin、&#x2F;sbin、&#x2F;boot、&#x2F;d">
+    <meta name="description" content="Linux所有的目錄都包在unified filesystem，沒有所謂的A槽、C槽等玩意兒。 用Google搜一下關鍵字：fhs，找到Filesystem Hierarchy Standard，了解到Linux底下的目錄結構是有標準可依循的，即使各家Distribution略有不同，但是相去不遠。所以，得動腦記一下&#x2F;bin、&#x2F;sbin、&#x2F;boot、&#x2F;dev">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Linux 檔案系統">
 <meta property="og:url" content="https://jute.im/linux/linux-file-system/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="Linux所有的目錄都包在unified filesystem，沒有所謂的A槽、C槽等玩意兒。   用Google搜一下關鍵字：fhs，找到Filesystem Hierarchy Standard，了解到Linux底下的目錄結構是有標準可依循的，即使各家Distribution略有不同，但是相去不遠。所以，得動腦記一下&#x2F;bin、&#x2F;sbin、&#x2F;boot、&#x2F;d">
+<meta property="og:description" content="Linux所有的目錄都包在unified filesystem，沒有所謂的A槽、C槽等玩意兒。 用Google搜一下關鍵字：fhs，找到Filesystem Hierarchy Standard，了解到Linux底下的目錄結構是有標準可依循的，即使各家Distribution略有不同，但是相去不遠。所以，得動腦記一下&#x2F;bin、&#x2F;sbin、&#x2F;boot、&#x2F;dev">
 <meta property="og:locale" content="zh_TW">
 <meta property="article:published_time" content="2006-10-20T00:00:00.000Z">
-<meta property="article:modified_time" content="2025-02-01T06:33:20.000Z">
+<meta property="article:modified_time" content="2026-12-05T00:01:52.933Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="linux">
 <meta name="twitter:card" content="summary">
@@ -286,8 +286,8 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><p>Linux所有的目錄都包在unified filesystem，沒有所謂的A槽、C槽等玩意兒。  </p>
-<p>用Google搜一下關鍵字：fhs，找到Filesystem Hierarchy Standard，了解到Linux底下的目錄結構是有標準可依循的，即使各家Distribution略有不同，但是相去不遠。所以，得動腦記一下&#x2F;bin、&#x2F;sbin、&#x2F;boot、&#x2F;dev、&#x2F;etc、&#x2F;home、&#x2F;mnt、&#x2F;proc、&#x2F;root、&#x2F;tmp、&#x2F;var與&#x2F;usr等目錄的意義，談到這裡，使用Mac OS X，絕大部分都不必去記這些東東，但是如果有心要Hack（not Crack） Mac OS X，仍有規則可依循，也當然有部分的差異，例如：家目錄的路徑就長得不太一樣。<br>再記一下mount、umount指令，指令有一些進化，以往得給它掛載上去的東東是什麼樣的檔案格式，現在可以省略。mount &#x2F;media&#x2F;cdrom較mount &#x2F;dev&#x2F;cdrom &#x2F;mnt&#x2F;cdrom被普遍使用，mount &#x2F;media&#x2F;cdrom來自SUSE Linux，另外，觀察一下以root跟一般使用者的身份，將光碟放進機器裡，root不會自動掛載，這是因為root要學比較多（自己亂說的）。</p>
+    <div class="post-body" itemprop="articleBody"><p>Linux所有的目錄都包在unified filesystem，沒有所謂的A槽、C槽等玩意兒。</p>
+<p>用Google搜一下關鍵字：fhs，找到Filesystem Hierarchy Standard，了解到Linux底下的目錄結構是有標準可依循的，即使各家Distribution略有不同，但是相去不遠。所以，得動腦記一下&#x2F;bin、&#x2F;sbin、&#x2F;boot、&#x2F;dev、&#x2F;etc、&#x2F;home、&#x2F;mnt、&#x2F;proc、&#x2F;root、&#x2F;tmp、&#x2F;var與&#x2F;usr等目錄的意義，談到這裡，使用Mac OS X，絕大部分都不必去記這些東東，但是如果有心要Hack（not Crack）Mac OS X，仍有規則可依循，也當然有部分的差異，例如：家目錄的路徑就長得不太一樣。<br>再記一下mount、umount指令，指令有一些進化，以往得給它掛載上去的東東是什麼樣的檔案格式，現在可以省略。mount &#x2F;media&#x2F;cdrom較mount &#x2F;dev&#x2F;cdrom &#x2F;mnt&#x2F;cdrom被普遍使用，mount &#x2F;media&#x2F;cdrom來自SUSE Linux，另外，觀察一下以root跟一般使用者的身份，將光碟放進機器裡，root不會自動掛載，這是因為root要學比較多（自己亂說的）。</p>
 
     </div>
 
@@ -349,14 +349,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">206k</span>
+    <span title="總字數">207k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:36</span>
+    <span title="所需總閱讀時間">8:37</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動
