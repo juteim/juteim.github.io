@@ -7494,6 +7494,24 @@ gdb -v
 <ol start="5">
 <li>執行 <code>hexo cl &amp;&amp; hexo g &amp;&amp; hexo d</code> 之後，打開任何一個不存在的網址，例如 <a href="https://jute.im/abc123/">https://jute.im/abc123/</a>，搜尋 <code>adsbygoogle</code>，找不到就代表成功，其他頁面的廣告則照常顯示。以後如果還有其他頁面不想放廣告，在該頁的 front-matter 加上 <code>noads: true</code> 就可以了。</li>
 </ol>
+<h4 id="統一日期寫法"><a href="#統一日期寫法" class="headerlink" title="統一日期寫法"></a>統一日期寫法</h4><ol>
+<li><p>先檢查全站 293 個 Markdown 檔（288 篇文章加 5 個頁面）內文的日期寫法。最常見的是 <code>2026 年 11 月 12 日</code> 這種寫法，共 53 處，但也夾雜 <code>2021-08-18</code> 這種 ISO 格式；「更新／補充」標註的括號和用語也不一致。</p>
+</li>
+<li><p>這次把完整的日期（年月日）統一改成 ISO 格式，月日補零；日期後面直接接中文時，中間空一格，例如：</p>
+</li>
+</ol>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">官方在 2026 年 11 月 12 日釋出</span><br><span class="line">（2026 年 9 月 28 日加入）</span><br><span class="line">※2026 年 9 月 12 日補充「…」</span><br></pre></td></tr></table></figure>
+<p>改成：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">官方在 2026-11-12 釋出</span><br><span class="line">（2026-09-28 加入）</span><br><span class="line">※2026-09-12 補充「…」</span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li><p>依序處理以下幾類。<br>（1）文章標題裡的更新日期：6 篇的標題原本寫成 <code>(2025 年 1 月 11 日更新)</code>，統一改成 <code>（更新日期：2025-01-11）</code>，括號前不留空格，結尾多的空格也刪掉；照抄舊標題的連結文字也一起改。<br>（2）「更新／補充」標註：28 處、18 個檔案（含隱私權政策頁的「最後更新」），只改日期，括號和前面的標籤不動，例如 <code>（更新日期：2022 年 2 月 10 日）</code> 改成 <code>（更新日期：2022-02-10）</code>。<br>（3）一般敘述裡的完整日期：17 處、13 篇，例如「正式版釋出的時間是 2022 年 5 月 10 日。」改成「正式版釋出的時間是 2022-05-10。」<br>※（1）、（2）的括號當時有些是半形，後來在下一段的「括號整理」統一改成全形。</p>
+</li>
+<li><p>以下先不動，或不適合改。<br>（1）只有月日（例如「3 月 10 日」「今年 10 月 8 日」）或只有年月（例如「2022 年 6 月」）的寫法，先維持原樣。<br>（2）引用的原文或名稱，例如小說原著的文字、openSUSE Tumbleweed 的「2022 年 9 月 5 日快照版」、Archcraft 2023.01.01 這類版本名稱，以及 GitHub 介面上的英文日期。</p>
+</li>
+<li><p>也順手統一「Mac mini 2014 年末」的寫法。原本有 <code>Mac mini (2014 年末)</code>、<code>Mac Mini（2014 年末）</code>、<code>Mac mini(2014 年末版)</code>、<code>Mac mini (Late 2014)</code> 等寫法，一律改成 <code>Mac mini（2014 年末）</code>，共改了 16 處、8 篇，其中 2 處是標題，「）」後面多出來的空格也一併拿掉。加上原本就是這個寫法的 2 處，現在全站 18 處都一致；只有一句「我的 Mac mini 是 2014 年末版」是完整的句子，保留原文。</p>
+</li>
+</ol>
 <h4 id="括號整理：半形改全形、feat-去括號"><a href="#括號整理：半形改全形、feat-去括號" class="headerlink" title="括號整理：半形改全形、feat. 去括號"></a>括號整理：半形改全形、feat. 去括號</h4><ol>
 <li><p>早期的文章，括號有半形也有全形，前後還常多一個空格。這次統一改成全形，標題裡的 feat. 也一併整理。</p>
 </li>
