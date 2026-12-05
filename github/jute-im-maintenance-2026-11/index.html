@@ -20,16 +20,16 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="前言jute.im 的「jute」是黃麻，可以搓成麻繩，取「結繩記事」之意。寫了這麼多年，這條麻繩有些地方鬆了：放在 Flickr 上的圖片陸續失效、文章分類與標籤越分越細卻顯亂等等。">
+    <meta name="description" content="前言jute.im 的「jute」是黃麻，可以搓成麻繩，取「結繩記事」之意，今年也正式把網站定名為「存記」。寫了這麼多年，這條麻繩有些地方鬆了：放在 Flickr 上的圖片陸續失效、文章分類與標籤越分越細卻顯亂，連 Ubuntu 的標籤頁都點出 404 等等。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="重新綁緊這條麻繩：jute.im 內部整理紀錄">
 <meta property="og:url" content="https://jute.im/github/jute-im-maintenance-2026-11/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="前言jute.im 的「jute」是黃麻，可以搓成麻繩，取「結繩記事」之意。寫了這麼多年，這條麻繩有些地方鬆了：放在 Flickr 上的圖片陸續失效、文章分類與標籤越分越細卻顯亂等等。">
+<meta property="og:description" content="前言jute.im 的「jute」是黃麻，可以搓成麻繩，取「結繩記事」之意，今年也正式把網站定名為「存記」。寫了這麼多年，這條麻繩有些地方鬆了：放在 Flickr 上的圖片陸續失效、文章分類與標籤越分越細卻顯亂，連 Ubuntu 的標籤頁都點出 404 等等。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/github/2026-11-29-jute-im-maintenance-2026-11/jute-im-maintenance-2026-11-01.webp">
 <meta property="article:published_time" content="2026-12-05T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-05T07:47:53.120Z">
+<meta property="article:modified_time" content="2026-12-05T11:55:19.197Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="blogware">
 <meta property="article:tag" content="github">
@@ -166,7 +166,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%95%B4%E7%90%86%E9%A0%85%E7%9B%AE"><span class="nav-number">2.</span> <span class="nav-text">整理項目</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%96%B0%E5%A2%9E%E3%80%8C%E9%9A%B1%E7%A7%81%E6%AC%8A%E6%94%BF%E7%AD%96%E3%80%8D%E9%A0%81%E9%9D%A2"><span class="nav-number">2.1.</span> <span class="nav-text">新增「隱私權政策」頁面</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E9%87%8D%E6%96%B0%E8%A8%AD%E5%AE%9A-Google-Search-Console-%E8%88%87-Google-Analytics"><span class="nav-number">2.2.</span> <span class="nav-text">重新設定 Google Search Console 與 Google Analytics</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%9C%96%E7%89%87%E6%90%AC%E5%AE%B6%EF%BC%9A%E5%BE%9E-Flickr-%E6%90%AC%E5%9B%9E%E9%83%A8%E8%90%BD%E6%A0%BC"><span class="nav-number">2.3.</span> <span class="nav-text">圖片搬家：從 Flickr 搬回部落格</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%96%87%E7%AB%A0%E5%88%86%E9%A1%9E%E9%87%8D%E6%95%B4"><span class="nav-number">2.4.</span> <span class="nav-text">文章分類重整</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%A8%99%E7%B1%A4%E6%95%B4%E7%90%86"><span class="nav-number">2.5.</span> <span class="nav-text">標籤整理</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%8A%A0%E5%85%A5%E7%95%99%E8%A8%80%E5%8A%9F%E8%83%BD%EF%BC%9Agiscus"><span class="nav-number">2.6.</span> <span class="nav-text">加入留言功能：giscus</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#404-%E9%A0%81%E9%9D%A2%E6%95%B4%E7%90%86"><span class="nav-number">2.7.</span> <span class="nav-text">404 頁面整理</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%B5%B1%E4%B8%80%E6%97%A5%E6%9C%9F%E5%AF%AB%E6%B3%95"><span class="nav-number">2.8.</span> <span class="nav-text">統一日期寫法</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%8B%AC%E8%99%9F%E6%95%B4%E7%90%86%EF%BC%9A%E5%8D%8A%E5%BD%A2%E6%94%B9%E5%85%A8%E5%BD%A2%E3%80%81feat-%E5%8E%BB%E6%8B%AC%E8%99%9F"><span class="nav-number">2.9.</span> <span class="nav-text">括號整理：半形改全形、feat. 去括號</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E8%88%8A%E8%A8%BB%E8%85%B3%E6%94%B9%E6%88%90-Markdown-%E8%A8%BB%E8%85%B3"><span class="nav-number">2.10.</span> <span class="nav-text">舊註腳改成 Markdown 註腳</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%88%AA%E9%99%A4%E5%A4%9A%E9%A4%98%E7%9A%84%E7%A9%BA%E6%A0%BC"><span class="nav-number">2.11.</span> <span class="nav-text">刪除多餘的空格</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BF%AE%E6%AD%A3%E7%AB%99%E5%85%A7%E9%80%A3%E7%B5%90"><span class="nav-number">2.12.</span> <span class="nav-text">修正站內連結</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%AB%99%E5%A4%96%E5%A4%B1%E6%95%88%E9%80%A3%E7%B5%90%E5%8A%A0%E8%A8%BB"><span class="nav-number">2.13.</span> <span class="nav-text">站外失效連結加註</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#Fcitx-%E7%89%88%E6%9C%AC%E5%AF%AB%E6%B3%95%E7%B5%B1%E4%B8%80"><span class="nav-number">2.14.</span> <span class="nav-text">Fcitx 版本寫法統一</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">3.</span> <span class="nav-text">後記</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%95%B4%E7%90%86%E9%A0%85%E7%9B%AE"><span class="nav-number">2.</span> <span class="nav-text">整理項目</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%96%B0%E5%A2%9E%E3%80%8C%E9%9A%B1%E7%A7%81%E6%AC%8A%E6%94%BF%E7%AD%96%E3%80%8D%E9%A0%81%E9%9D%A2"><span class="nav-number">2.1.</span> <span class="nav-text">新增「隱私權政策」頁面</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E9%87%8D%E6%96%B0%E8%A8%AD%E5%AE%9A-Google-Search-Console-%E8%88%87-Google-Analytics"><span class="nav-number">2.2.</span> <span class="nav-text">重新設定 Google Search Console 與 Google Analytics</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%9C%96%E7%89%87%E6%90%AC%E5%AE%B6%EF%BC%9A%E5%BE%9E-Flickr-%E6%90%AC%E5%9B%9E%E9%83%A8%E8%90%BD%E6%A0%BC"><span class="nav-number">2.3.</span> <span class="nav-text">圖片搬家：從 Flickr 搬回部落格</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%96%87%E7%AB%A0%E5%88%86%E9%A1%9E%E9%87%8D%E6%95%B4"><span class="nav-number">2.4.</span> <span class="nav-text">文章分類重整</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%A8%99%E7%B1%A4%E6%95%B4%E7%90%86"><span class="nav-number">2.5.</span> <span class="nav-text">標籤整理</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%96%87%E7%AB%A0%E6%A0%BC%E5%BC%8F%E6%95%B4%E7%90%86"><span class="nav-number">2.6.</span> <span class="nav-text">文章格式整理</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%8A%A0%E5%85%A5%E7%95%99%E8%A8%80%E5%8A%9F%E8%83%BD%EF%BC%9Agiscus"><span class="nav-number">2.7.</span> <span class="nav-text">加入留言功能：giscus</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%A5%97%E4%BB%B6%E6%95%B4%E7%90%86"><span class="nav-number">2.8.</span> <span class="nav-text">套件整理</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#404-%E9%A0%81%E9%9D%A2%E6%95%B4%E7%90%86"><span class="nav-number">2.9.</span> <span class="nav-text">404 頁面整理</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%B5%B1%E4%B8%80%E6%97%A5%E6%9C%9F%E5%AF%AB%E6%B3%95"><span class="nav-number">2.10.</span> <span class="nav-text">統一日期寫法</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%8B%AC%E8%99%9F%E6%95%B4%E7%90%86%EF%BC%9A%E5%8D%8A%E5%BD%A2%E6%94%B9%E5%85%A8%E5%BD%A2%E3%80%81feat-%E5%8E%BB%E6%8B%AC%E8%99%9F"><span class="nav-number">2.11.</span> <span class="nav-text">括號整理：半形改全形、feat. 去括號</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E8%88%8A%E8%A8%BB%E8%85%B3%E6%94%B9%E6%88%90-Markdown-%E8%A8%BB%E8%85%B3"><span class="nav-number">2.12.</span> <span class="nav-text">舊註腳改成 Markdown 註腳</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%88%AA%E9%99%A4%E5%A4%9A%E9%A4%98%E7%9A%84%E7%A9%BA%E6%A0%BC"><span class="nav-number">2.13.</span> <span class="nav-text">刪除多餘的空格</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#Fcitx-%E7%89%88%E6%9C%AC%E5%AF%AB%E6%B3%95%E7%B5%B1%E4%B8%80"><span class="nav-number">2.14.</span> <span class="nav-text">Fcitx 版本寫法統一</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BF%AE%E6%AD%A3%E7%AB%99%E5%85%A7%E9%80%A3%E7%B5%90"><span class="nav-number">2.15.</span> <span class="nav-text">修正站內連結</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%AB%99%E5%A4%96%E5%A4%B1%E6%95%88%E9%80%A3%E7%B5%90%E5%8A%A0%E8%A8%BB"><span class="nav-number">2.16.</span> <span class="nav-text">站外失效連結加註</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">3.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -274,14 +274,14 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>5.7k</span>
+      <span>6.6k</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
         <i class="far fa-clock"></i>
       </span>
       <span class="post-meta-item-text">所需閱讀時間 &asymp;</span>
-      <span>14 分鐘</span>
+      <span>16 分鐘</span>
     </span>
 </div>
 
@@ -291,7 +291,7 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p><a href="/">jute.im</a> 的「jute」是黃麻，可以搓成麻繩，取「結繩記事」之意。寫了這麼多年，這條麻繩有些地方鬆了：放在 Flickr 上的圖片陸續失效、文章分類與標籤越分越細卻顯亂等等。<img src="/pics/github/2026-11-29-jute-im-maintenance-2026-11/jute-im-maintenance-2026-11-01.webp"></p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p><a href="/">jute.im</a> 的「jute」是黃麻，可以搓成麻繩，取「結繩記事」之意，今年也正式把網站定名為「存記」。寫了這麼多年，這條麻繩有些地方鬆了：放在 Flickr 上的圖片陸續失效、文章分類與標籤越分越細卻顯亂，連 Ubuntu 的標籤頁都點出 404 等等。<img src="/pics/github/2026-11-29-jute-im-maintenance-2026-11/jute-im-maintenance-2026-11-01.webp"></p>
 <p>2026 年的感恩節前後，我花了幾天把部落格內部整理一遍，本篇大致紀錄這次整理了哪些地方。</p>
 <h3 id="整理項目"><a href="#整理項目" class="headerlink" title="整理項目"></a>整理項目</h3><h4 id="新增「隱私權政策」頁面"><a href="#新增「隱私權政策」頁面" class="headerlink" title="新增「隱私權政策」頁面"></a>新增「隱私權政策」頁面</h4><ol>
 <li><p>部落格用了 Google Analytics、Google AdSense，現在又加上 giscus 留言，所以，我新增一個 <a href="/privacy/">隱私權政策</a> 頁面，說明本站蒐集哪些資料、如何使用 Cookie。</p>
@@ -309,13 +309,19 @@
 </li>
 <li><p>Google Analytics 的評估 ID，寫在 <code>_config.next.yml</code> 的 <code>google_analytics</code> 底下的 <code>tracking_id</code>。</p>
 </li>
+<li><p>在 GA4 建立一份「探索」報表，找出讀者是從哪個頁面點到 404：維度用「網頁標題與畫面類別」、「網頁位置」與「網頁參照網址」，指標用「瀏覽次數」，再用篩選器只留下 404 頁的標題「找不到符合條件的頁面」。GitHub Pages 的 404 頁不會轉址，網址列保留原本的網址，所以，GA 記錄到的就是出錯的網址。</p>
+</li>
 </ol>
 <h4 id="圖片搬家：從-Flickr-搬回部落格"><a href="#圖片搬家：從-Flickr-搬回部落格" class="headerlink" title="圖片搬家：從 Flickr 搬回部落格"></a>圖片搬家：從 Flickr 搬回部落格</h4><ol>
 <li><p>以前，文章的圖片多半自行上傳至 Flickr 後再引用到網站上，但 Flickr 免費帳號有上傳張數的限制，所以，我決定把圖片搬回部落格本身，跟著網站一起部署到 GitHub。</p>
 </li>
 <li><p>圖片統一轉成 WebP 格式，並且放到 GitHub Pages 裡。</p>
 </li>
-<li><p>Flickr 上已經失效的圖片，就只能放棄了。</p>
+<li><p>文章裡的圖片語法也一起整理：先清掉圖片的 <code>alt</code> 屬性（188 篇），再把原本 Flickr 嵌入用的 HTML <code>&lt;img&gt;</code> 改成 Markdown 的 <code>![]()</code>。</p>
+</li>
+<li><p>Flickr 上已經失效的圖片，就只能放棄了。提到 Flickr 的 38 篇文章，也逐篇處理。<br>（1）相簿已經失效的，在文中註明「（很抱歉，原本的完整相簿已失效）」，共 9 篇；只剩 1 張照片的，註明「（很抱歉，原本的完整相簿已失效，僅保留 1 張）」，共 4 篇。<br>（2）重複出現的封面圖刪掉，共 8 篇。<br>（3）標記失效圖片的註解，也一併移除，共 9 篇。</p>
+</li>
+<li><p><a href="/linux/upgrade-to-fedora-37-from-fedora-35/">從 Fedora 35 升級到 Fedora 37</a> 這篇，當初只留下封面，這次從還在的 Flickr 相簿補回 10 張照片。</p>
 </li>
 <li><p>整理完，<code>source\pics</code> 裡共有 1,763 張 WebP 圖片，目前，文章裡已經沒有引用 Flickr 的圖片。</p>
 </li>
@@ -360,9 +366,9 @@
 <td>12</td>
 </tr>
 </tbody></table>
-<p>另外，<a href="/boshiamy/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/">在 Linux Lite 6.6 上安裝中文輸入法（含嘸蝦米輸入法）feat. Fcitx 5</a> 從 linux 移到 boshiamy；也順手把 <a href="/boshiamy/typingnote-and-boshiamy/">TypingNote 與嘸蝦米</a> 打錯的英文代稱，從 <code>typeingnote-and-boshiamy</code> 修正為 <code>typingnote-and-boshiamy</code>。</p>
+<p>另外，<a href="/boshiamy/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/">在 Linux Lite 6.6 上安裝中文輸入法（含嘸蝦米輸入法）feat. Fcitx 5</a> 從 linux 移到 boshiamy；也順手把 <a href="/boshiamy/typingnote-and-boshiamy/">TypingNote 與嘸蝦米</a> 打錯的英文代稱，從 <code>typeingnote-and-boshiamy</code> 修正為 <code>typingnote-and-boshiamy</code>。<a href="/boshiamy/urkeyboard-ios-version-2-4-4-2/">UrKeyboard 2.4.4（2）iOS 版</a> 的英文代稱前後改過 2 次，最後定為 <code>urkeyboard-ios-version-2-4-4-2</code>。</p>
 <ol start="3">
-<li>jute.im 的 <code>permalink</code> 設定是 <code>:category/:title/</code>，改分類就等於改網址。為了不讓舊網址變成 404，我安裝 <code>hexo-generator-alias</code>，在 <code>_config.yml</code> 用 <code>alias</code> 把舊網址一一對應到新網址，從舊連結點進來，就會自動轉到新位置。</li>
+<li>jute.im 的 <code>permalink</code> 設定是 <code>:category/:title/</code>，改分類就等於改網址。為了不讓舊網址變成 404，我安裝 <code>hexo-generator-alias</code>，在 <code>_config.yml</code> 用 <code>alias</code> 把舊網址一一對應到新網址，從舊連結點進來，就會自動轉到新位置。UrKeyboard 那篇改名前的 2 個舊網址，也都加上轉址。</li>
 </ol>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">alias:</span><br><span class="line">  android/abattery-and-shizuku/index.html: /google/abattery-and-shizuku/</span><br><span class="line">  unpack/apple-ipad-air-5/index.html: /lifestyle/apple-ipad-air-5/</span><br><span class="line">  leisurely/cozzi-market/index.html: /lifestyle/cozzi-market/</span><br></pre></td></tr></table></figure>
 
@@ -373,6 +379,8 @@
 </li>
 </ol>
 <h4 id="標籤整理"><a href="#標籤整理" class="headerlink" title="標籤整理"></a>標籤整理</h4><ol>
+<li><p>整理標籤的起點，是發現網站上的 <code>/tags/Ubuntu/</code> 點進去會是 404：同一個標籤有大寫的 Ubuntu 與小寫的 ubuntu 兩種寫法。所以，先把 28 篇文章的 Ubuntu 統一成小寫，現在 61 篇都用 ubuntu 這個標籤。</p>
+</li>
 <li><p>整理前，300 篇文章用了超過 185 個標籤，其中 104 個標籤只有 1 篇文章，另外還有拼錯字、大小寫不一與意思重複的標籤。整理完，標籤收斂到 100 個。</p>
 </li>
 <li><p>修正拼字與大小寫。<br>（1）拼錯的標籤：elementoryos 改成 elementaryos、openvanllia 改成 openvanilla。<br>（2）統一用小寫：privateSpace、appleTvPlus、disneyPlus、fridayVideo、googleAccount、hamiVideo 與 importExportToolsNG，一律改成小寫。<br>（3）contest 改成比較明確的 contestmanagementsystem。</p>
@@ -422,7 +430,7 @@
 </tr>
 </tbody></table>
 <p>另外，跟 Windows 有關的文章也補上 windows（從 40 篇補到 62 篇）、windows10 與 windows11 標籤。</p>
-<ol start="5">
+<ol start="6">
 <li><p>刪除篇數太少的標籤。<br>（1）第 1 輪刪掉 46 個標籤，其中 40 個只有 1 篇文章，例如 safari、spotify、wordpress、xcode 等。<br>（2）第 2 輪把只有 1 篇文章的標籤全部刪掉（44 個），隨後又加回其中 25 個，例如 gemini、thunderbird、zsh 等，實際刪掉 19 個。<br>（3）品牌與產品名稱的標籤，例如 razer、acer、teco、shopee 等 13 個，改用新增的 hardware、homeappliance、shopping 與 wearable 這 4 個大類標籤取代。</p>
 </li>
 <li><p>刪掉 Windows Update 的文章後，quickrecap 這個標籤也跟著消失，僅存的兩篇文章：<a href="/windows/kb4023057-update-for-windows-update-service-components/">微軟發布 KB4023057（更新 Windows Update 服務元件）</a> 與 <a href="/windows/download-and-complete-windows-update-on-microsoft-update-catalog-feat-kb5012643/">從 Microsoft Update Catalog 下載與完成 Windows Update feat. KB5012643</a>，也一併移除 quickrecap 與 windowsupdate 這 2 個標籤。</p>
@@ -472,6 +480,24 @@
 <td>100</td>
 </tr>
 </tbody></table>
+<h4 id="文章格式整理"><a href="#文章格式整理" class="headerlink" title="文章格式整理"></a>文章格式整理</h4><ol>
+<li><p>文章裡有不少格式不一致的地方，這次一併整理。</p>
+</li>
+<li><p>刪除水平線：43 篇文章用 <code>* * *</code> 分段，連同前後的空白列一起刪掉。</p>
+</li>
+<li><p>刪除圖片前面的空格：161 篇的 <code>![</code> 前面多了空格，比對產生的網頁，刪掉之後畫面沒有差別。</p>
+</li>
+<li><p>修正跳號的編號清單：10 篇，例如 <code>1.</code>、<code>3.</code>、<code>5.</code>、<code>7.</code> 改成 <code>1.</code>、<code>2.</code>、<code>3.</code>、<code>4.</code>。</p>
+</li>
+<li><p>編號項目之間統一空一行：86 篇，<a href="/boshiamy/ios-and-boshiamy/">iOS 與嘸蝦米</a> 與 <a href="/boshiamy/android-and-boshiamy/">Android 與嘸蝦米</a> 這 2 篇除外。</p>
+</li>
+<li><p>相鄰的圖片接在一起：41 篇，拿掉圖片之間的換行與空白列，寫成 <code>![](a)![](b)</code>。</p>
+</li>
+<li><p>換行字元統一成 LF：有 1 篇用的是 Windows 的 CRLF，改成跟其他文章一樣的 LF。</p>
+</li>
+<li><p>內文有 3 處小寫的 ubuntu，改成 Ubuntu；檔名與程式碼裡的小寫不動。</p>
+</li>
+</ol>
 <h4 id="加入留言功能：giscus"><a href="#加入留言功能：giscus" class="headerlink" title="加入留言功能：giscus"></a>加入留言功能：giscus</h4><ol>
 <li><p>jute.im 是靜態網頁，原本沒有留言功能。我曾考慮把部落格搬到主機上，回頭用 WordPress 之類的部落格程式，但最後還是決定留在 Hexo，先從增加一點互動性開始。</p>
 </li>
@@ -486,6 +512,17 @@
 
 <ol start="5">
 <li>「關於」、「分類」、「標籤」與「隱私權政策」這幾個頁面不需要留言區，所以，在各頁面的 <code>index.md</code> 加上 <code>comments: false</code>。</li>
+</ol>
+<h4 id="套件整理"><a href="#套件整理" class="headerlink" title="套件整理"></a>套件整理</h4><ol>
+<li><p>安裝 <code>hexo-generator-alias</code> 時，npm 回報了幾個安全性漏洞。執行 <code>npm audit fix</code> 之後，還剩 3 筆跟 <code>js-yaml</code> 有關，是透過 <code>hexo-next-giscus</code> → <code>@next-theme/utils</code> 引入的。</p>
+</li>
+<li><p>jute.im 是靜態網站，部署出去的是 HTML，讀者不會用到 <code>node_modules</code>，實際風險很低。不過，還是在 <code>package.json</code> 加上 <code>overrides</code>，讓 <code>@next-theme/utils</code> 改用修補過的版本。</p>
+</li>
+</ol>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">&quot;overrides&quot;: &#123;</span><br><span class="line">  &quot;@next-theme/utils&quot;: &#123;</span><br><span class="line">    &quot;js-yaml&quot;: &quot;^4.3.2&quot;</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li><code>hexo-filter-mathjax</code> 這個外掛，沒有任何文章開啟 <code>mathjax: true</code>，設定也沒有開啟 <code>every_page</code>，等於完全沒有作用，所以移除，<code>_config.yml</code> 裡對應的舊設定也一併刪掉。</li>
 </ol>
 <h4 id="404-頁面整理"><a href="#404-頁面整理" class="headerlink" title="404 頁面整理"></a>404 頁面整理</h4><ol>
 <li><p>我檢查了一下 jute.im 的 404 頁面，整體沒什麼大問題：GitHub Pages 會回傳真正的 404 狀態碼，版面跟全站一致，選單與搜尋都在；改分類後的舊網址也已經用 <code>alias</code> 轉址，不會掉進 404。所以，我沒有重新設計，只處理以下幾個地方。</p>
@@ -641,34 +678,6 @@
 <li><p>其他零星的：中文字中間多打的空格（例如「24 吋 新款 iMac」改成「24 吋新款 iMac」）、行首多出來的空格，以及編號後面的兩個空格（<code>1.  線材</code> 改成 <code>1. 線材</code>）。</p>
 </li>
 </ol>
-<h4 id="修正站內連結"><a href="#修正站內連結" class="headerlink" title="修正站內連結"></a>修正站內連結</h4><ol>
-<li><p>改分類、改網址與刪文章之後，有些文章裡的站內連結還指向舊網址；更早期的文章，也還有連到本站舊網域的連結。這次修了 27 篇文章裡的 30 多個連結。</p>
-</li>
-<li><p>修正的類型大致如下。<br>（1）舊網域：連到 addsalt.fr、camellia.day 等網域的連結（9 個），改成站內的相對路徑，例如 <code>https://camellia.day/unbox/unboxing-ringke-fusion-ipad-air-5-case/</code> 改成 <code>/lifestyle/ringke-fusion-ipad-air-5-10-9/</code>。<br>（2）舊分類：還指向舊分類的連結，雖然 <code>alias</code> 會轉址，還是直接改成新網址，例如 <code>/linux/installing-arch-linux-and-boshiamy/</code> 改成 <code>/boshiamy/installing-arch-linux-and-boshiamy/</code>。<br>（3）大小寫：本站文章的網址都是小寫，但有些連結寫成 <code>/boshiamy/Ubuntu-24-04-lts-and-boshiamy/</code>，一律改成小寫。<br>（4）改名或刪除的文章：「快速回顧」系列改名後，舊的 <code>quickrecap-of-…</code> 網址改成新網址，連結文字也改成現在的標題，拿掉「[版本更新] 快速回顧」；連到已刪除文章的連結，則拿掉連結、改寫句子。<br>（5）打錯的網址：例如 <code>unistall-grub-…</code> 改成 <code>remove-grub-…</code>、少了開頭斜線的 <code>linux/linux-lite-6-2/</code> 補上 <code>/</code>；錨點裡的 <code>_</code> 改成 <code>-</code>，跟 Hexo 現在產生的標題 id 一致。<br>（6）格式壞掉的連結：應該是早年搬家時留下的，網址被拆成好幾段，或是網址欄位填的是文字，例如：</p>
-</li>
-</ol>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">開啟 Web Browser，在網址列打 [](http://[CMS)[http://\[CMS](http://[CMS) Server 的 IP\]:8889 進入 Admin 頁面。</span><br></pre></td></tr></table></figure>
-<p>改成：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">開啟 Web Browser，在網址列打 `http://[CMS Server 的 IP]:8889` 進入 Admin 頁面。</span><br></pre></td></tr></table></figure>
-
-<h4 id="站外失效連結加註"><a href="#站外失效連結加註" class="headerlink" title="站外失效連結加註"></a>站外失效連結加註</h4><ol>
-<li><p>站外連結分幾批檢查，確認已失效的連結不刪除，保留原連結，在後面加註「（此為站外連結，若連結失效，敬請見諒）」。站外網站失效不是我能控制的，所以用提醒的語氣；自己上傳的內容（例如相簿）失效，才寫「（很抱歉，原本的完整相簿已失效）」。</p>
-</li>
-<li><p>共加註 52 處，分布在 38 篇文章。加註緊接在連結後面，後面不留空格，例如：</p>
-</li>
-</ol>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">記得先到 [What to choose | ArcoLinux](https://www.arcolinux.info/what-to-choose/)（此為站外連結，若連結失效，敬請見諒）這裡，…</span><br></pre></td></tr></table></figure>
-
-<ol start="3">
-<li><p>失效連結集中的地方，就不逐一加註。<br>（1）<a href="/windows/windows-live-messenger-9-0/">Windows Live Messenger 9.0</a> 這篇的站外連結大多已失效，改在文章開頭加上「（本文的站外連結大多已失效，敬請見諒）」。<br>（2）「延伸閱讀」整串都是站外連結時，在標題後面加上「（以下為站外連結，若連結失效，敬請見諒）」。</p>
-</li>
-<li><p>找得到新位置的，就直接修正。<br>（1）FreeBSD 14.0 的 ISO 下載頁，改連 FreeBSD 的封存站 <code>ftp-archive.freebsd.org</code>。<br>（2）Acer 台灣官網改成現在的網址，openSUSE Wiki 的錨點改成 <code>#Leap_16.0</code>。<br>（3）Unsplash 的連結拿掉 <code>utm_</code> 追蹤參數。<br>（4）網址裡被寫成大寫的 <code>Ubuntu</code> 改回小寫，例如 <code>lists.Ubuntu.com/archives/Ubuntu-announce/…</code>。<br>（5）<a href="/linux/using-linux-lite-6-2-for-3-days/">使用 Linux Lite 6.2 三天後的感想</a> 原本直接引用 Linux Lite 官網的 2 張圖，現在改放到部落格裡，圖片來源改成 Web Archive 保存的頁面。<br>（6）早年留下的 <code>[embed]…[/embed]</code> 改成一般連結，只有網址、沒有文字的空連結 <code>[](…)</code> 刪掉；另外拿掉 1 支嵌入的 YouTube 影片，只留影片連結。</p>
-</li>
-<li><p>網址黏到中文標點：網址後面直接接中文標點時，標點可能被當成網址的一部分，連結就會失效。所以，裸露的網址改用 <code>&lt; &gt;</code> 包起來，或拿掉網址後面的句號，例如：</p>
-</li>
-</ol>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">- 主程式：&lt;http://ftp.nsysu.edu.tw/Mac/lang_sys/BoshiamyIMdemo.image.sit.hqx&gt;（此為站外連結，若連結失效，敬請見諒）</span><br><span class="line">1. 走一趟 https://takeout.google.com</span><br></pre></td></tr></table></figure>
-
 <h4 id="Fcitx-版本寫法統一"><a href="#Fcitx-版本寫法統一" class="headerlink" title="Fcitx 版本寫法統一"></a>Fcitx 版本寫法統一</h4><ol>
 <li>以前，我用 <code>fcitx（4）</code> 指第 4 版、<code>Fcitx5</code> 指第 5 版，沒寫版本號的 <code>fcitx</code> 也是指第 4 版，這是我自己的寫法。這次改成跟 Fcitx 官方一致。</li>
 </ol>
@@ -704,7 +713,37 @@
 <li><p>原本，<a href="/boshiamy/installing-fcitx-4-with-boshiamy-table-on-ubuntu-22-04-lts/">在 Ubuntu 22.04 LTS 上輕鬆安裝嘸蝦米</a> 與 <a href="/boshiamy/installing-fcitx-with-boshiamy-table-on-ubuntu-21-04/">在 Ubuntu 21.04 上輕鬆安裝嘸蝦米</a> 的後記，說明我用 fcitx 與 Fcitx5 區隔版本，這次改寫成兩代的差別，以及怎麼從套件名稱分辨；<a href="/boshiamy/my-review-of-installing-fcitx-with-boshiamy-table-on-linux/">Linux 與嘸蝦米 feat. Fcitx</a> 也補上一段 Fcitx 4 與 Fcitx 5 的分辨方式（套件名稱、<code>im-config</code> 的設定與設定檔位置）。這幾篇只是用詞與說明的修改，安裝步驟沒有變動，所以，標題裡的更新日期維持原樣，內文也不另外註明。</p>
 </li>
 </ol>
+<h4 id="修正站內連結"><a href="#修正站內連結" class="headerlink" title="修正站內連結"></a>修正站內連結</h4><ol>
+<li><p>改分類、改網址與刪文章之後，有些文章裡的站內連結還指向舊網址；更早期的文章，也還有連到本站舊網域的連結。這次修了 27 篇文章裡的 30 多個連結。</p>
+</li>
+<li><p>修正的類型大致如下。<br>（1）舊網域：連到 addsalt.fr、camellia.day 等網域的連結（9 個），改成站內的相對路徑，例如 <code>https://camellia.day/unbox/unboxing-ringke-fusion-ipad-air-5-case/</code> 改成 <code>/lifestyle/ringke-fusion-ipad-air-5-10-9/</code>。<br>（2）舊分類：還指向舊分類的連結，雖然 <code>alias</code> 會轉址，還是直接改成新網址，例如 <code>/linux/installing-arch-linux-and-boshiamy/</code> 改成 <code>/boshiamy/installing-arch-linux-and-boshiamy/</code>。<br>（3）大小寫：本站文章的網址都是小寫，但有些連結寫成 <code>/boshiamy/Ubuntu-24-04-lts-and-boshiamy/</code>，一律改成小寫。<br>（4）改名或刪除的文章：「快速回顧」系列改名後，舊的 <code>quickrecap-of-…</code> 網址改成新網址，連結文字也改成現在的標題，拿掉「[版本更新] 快速回顧」；連到已刪除文章的連結，則拿掉連結、改寫句子。<br>（5）打錯的網址：例如 <code>unistall-grub-…</code> 改成 <code>remove-grub-…</code>、少了開頭斜線的 <code>linux/linux-lite-6-2/</code> 補上 <code>/</code>；錨點裡的 <code>_</code> 改成 <code>-</code>，跟 Hexo 現在產生的標題 id 一致。<br>（6）格式壞掉的連結：應該是早年搬家時留下的，網址被拆成好幾段，或是網址欄位填的是文字，例如：</p>
+</li>
+</ol>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">開啟 Web Browser，在網址列打 [](http://[CMS)[http://\[CMS](http://[CMS) Server 的 IP\]:8889 進入 Admin 頁面。</span><br></pre></td></tr></table></figure>
+<p>改成：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">開啟 Web Browser，在網址列打 `http://[CMS Server 的 IP]:8889` 進入 Admin 頁面。</span><br></pre></td></tr></table></figure>
+
+<h4 id="站外失效連結加註"><a href="#站外失效連結加註" class="headerlink" title="站外失效連結加註"></a>站外失效連結加註</h4><ol>
+<li><p>站外連結分幾批檢查，確認已失效的連結不刪除，保留原連結，在後面加註「（此為站外連結，若連結失效，敬請見諒）」。站外網站失效不是我能控制的，所以用提醒的語氣；自己上傳的內容（例如相簿）失效，才寫「（很抱歉，原本的完整相簿已失效）」。</p>
+</li>
+<li><p>共加註 52 處，分布在 38 篇文章。加註緊接在連結後面，後面不留空格，例如：</p>
+</li>
+</ol>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">記得先到 [What to choose | ArcoLinux](https://www.arcolinux.info/what-to-choose/)（此為站外連結，若連結失效，敬請見諒）這裡，…</span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li><p>失效連結集中的地方，就不逐一加註。<br>（1）<a href="/windows/windows-live-messenger-9-0/">Windows Live Messenger 9.0</a> 這篇的站外連結大多已失效，改在文章開頭加上「（本文的站外連結大多已失效，敬請見諒）」。<br>（2）「延伸閱讀」整串都是站外連結時，在標題後面加上「（以下為站外連結，若連結失效，敬請見諒）」。</p>
+</li>
+<li><p>找得到新位置的，就直接修正。<br>（1）FreeBSD 14.0 的 ISO 下載頁，改連 FreeBSD 的封存站 <code>ftp-archive.freebsd.org</code>。<br>（2）Acer 台灣官網改成現在的網址，openSUSE Wiki 的錨點改成 <code>#Leap_16.0</code>。<br>（3）Unsplash 的連結拿掉 <code>utm_</code> 追蹤參數。<br>（4）網址裡被寫成大寫的 <code>Ubuntu</code> 改回小寫，例如 <code>lists.Ubuntu.com/archives/Ubuntu-announce/…</code>。<br>（5）<a href="/linux/using-linux-lite-6-2-for-3-days/">使用 Linux Lite 6.2 三天後的感想</a> 原本直接引用 Linux Lite 官網的 2 張圖，現在改放到部落格裡，圖片來源改成 Web Archive 保存的頁面。<br>（6）早年留下的 <code>[embed]…[/embed]</code> 改成一般連結，只有網址、沒有文字的空連結 <code>[](…)</code> 刪掉；另外拿掉 1 支嵌入的 YouTube 影片，只留影片連結。</p>
+</li>
+<li><p>網址黏到中文標點：網址後面直接接中文標點時，標點可能被當成網址的一部分，連結就會失效。所以，裸露的網址改用 <code>&lt; &gt;</code> 包起來，或拿掉網址後面的句號，例如：</p>
+</li>
+</ol>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">- 主程式：&lt;http://ftp.nsysu.edu.tw/Mac/lang_sys/BoshiamyIMdemo.image.sit.hqx&gt;（此為站外連結，若連結失效，敬請見諒）</span><br><span class="line">1. 走一趟 https://takeout.google.com</span><br></pre></td></tr></table></figure>
+
 <h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
+<li><p>這篇文章很長，如果有人可以從頭讀到這裡，那麼，請收下我的真心感謝。</p>
+</li>
 <li><p>這次的整理，其實是老早就想做，卻因為知道處理上很繁雜，而一直沒有做的事。</p>
 </li>
 <li><p>有過 Claude 幫忙的經驗，讓我整個人大膽起來，放手跟 Claude 好好合作，很開心，整個過程比我想像中的順利。</p>
@@ -774,14 +813,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">210k</span>
+    <span title="總字數">211k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:46</span>
+    <span title="所需總閱讀時間">8:48</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動
