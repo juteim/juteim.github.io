@@ -22,7 +22,7 @@
 
     <meta name="description" content="前言FreeBSD 14.0 的正式版似乎還沒有經過官方正式公佈，我是直接去 Index of &#x2F;releases&#x2F;amd64&#x2F;amd64&#x2F;ISO-IMAGES&#x2F;14.0&#x2F; 找到檔案命名為 FreeBSD-14.0-RELEASE-amd64-dvd1.iso 的 ISO 檔載回來使用的。">
 <meta property="og:type" content="article">
-<meta property="og:title" content="FreeBSD 14.0 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx5）">
+<meta property="og:title" content="FreeBSD 14.0 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5）">
 <meta property="og:url" content="https://jute.im/boshiamy/freebsd-14-0-and-l10n/index.html">
 <meta property="og:site_name" content="存記">
 <meta property="og:description" content="前言FreeBSD 14.0 的正式版似乎還沒有經過官方正式公佈，我是直接去 Index of &#x2F;releases&#x2F;amd64&#x2F;amd64&#x2F;ISO-IMAGES&#x2F;14.0&#x2F; 找到檔案命名為 FreeBSD-14.0-RELEASE-amd64-dvd1.iso 的 ISO 檔載回來使用的。">
@@ -36,7 +36,7 @@
 <meta property="og:image" content="https://jute.im/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-07.webp">
 <meta property="og:image" content="https://jute.im/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-08.webp">
 <meta property="article:published_time" content="2023-11-15T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-05T01:40:59.870Z">
+<meta property="article:modified_time" content="2026-12-05T03:13:22.004Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="fcitx5">
 <meta property="article:tag" content="freebsd">
@@ -50,10 +50,10 @@
 <link rel="canonical" href="https://jute.im/boshiamy/freebsd-14-0-and-l10n/">
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/boshiamy/freebsd-14-0-and-l10n/","path":"boshiamy/freebsd-14-0-and-l10n/","title":"FreeBSD 14.0 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx5）"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/boshiamy/freebsd-14-0-and-l10n/","path":"boshiamy/freebsd-14-0-and-l10n/","title":"FreeBSD 14.0 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5）"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
-<title>FreeBSD 14.0 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx5） | 存記</title>
+<title>FreeBSD 14.0 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5） | 存記</title>
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-288D1TV94T"></script>
   <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"G-288D1TV94T","only_pageview":false,"measure_protocol_api_secret":null}</script>
@@ -248,12 +248,12 @@
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="FreeBSD 14.0 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx5） | 存記">
+      <meta itemprop="name" content="FreeBSD 14.0 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5） | 存記">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
         <h1 class="post-title" itemprop="name headline">
-          FreeBSD 14.0 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx5）
+          FreeBSD 14.0 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5）
         </h1>
 
         <div class="post-meta-container">
@@ -283,7 +283,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>656</span>
+      <span>658</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -352,7 +352,7 @@
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">setenv QT4_IM_MODULE fcitx</span><br><span class="line">setenv GTK_IM_MODULE fcitx</span><br><span class="line">setenv QT_IM_MODULE fcitx</span><br><span class="line">setenv GTK2_IM_MODULE fcitx</span><br><span class="line">setenv GTK3_IM_MODULE fcitx</span><br><span class="line">setenv XMODIFIERS @im=fcitx</span><br><span class="line">setenv LANG zh_TW.UTF-8</span><br><span class="line">setenv MM_CHARSET zh_TW.UTF-8</span><br><span class="line">setenv LC_CTYPE zh_TW.UTF-8</span><br><span class="line">setenv LC_ALL zh_TW.UTF-8</span><br></pre></td></tr></table></figure>
 
 <ol start="5">
-<li><p>重新啟動系統，讓中文語系與中文輸入法框架（即 Fcitx5）生效。</p>
+<li><p>重新啟動系統，讓中文語系與中文輸入法框架（即 Fcitx 5）生效。</p>
 </li>
 <li><p>新酷音輸入法在預設的輸入法裡面。<br><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-03.webp"></p>
 </li>
@@ -376,7 +376,7 @@
 </li>
 <li><p><a target="_blank" rel="noopener" href="https://docs.freebsd.org/zh-tw/books/handbook/l10n/">章 22. 在地化 - i18n&#x2F;L10n 使用與安裝 | FreeBSD Documentation Portal</a></p>
 </li>
-<li><p><a href="/bsd/freebsd-13-2-and-l10n/">安裝 FreeBSD 13.2（含中文化與安裝中文輸入法 feat. Fcitx5）</a></p>
+<li><p><a href="/bsd/freebsd-13-2-and-l10n/">安裝 FreeBSD 13.2（含中文化與安裝中文輸入法 feat. Fcitx 5）</a></p>
 </li>
 </ol>
 
@@ -451,7 +451,7 @@
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:37</span>
+    <span title="所需總閱讀時間">8:39</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

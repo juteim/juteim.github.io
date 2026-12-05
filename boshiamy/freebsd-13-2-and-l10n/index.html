@@ -22,7 +22,7 @@
 
     <meta name="description" content="前言這幾天，心血來潮找小惡魔玩。">
 <meta property="og:type" content="article">
-<meta property="og:title" content="FreeBSD 13.2 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx5）">
+<meta property="og:title" content="FreeBSD 13.2 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5）">
 <meta property="og:url" content="https://jute.im/boshiamy/freebsd-13-2-and-l10n/index.html">
 <meta property="og:site_name" content="存記">
 <meta property="og:description" content="前言這幾天，心血來潮找小惡魔玩。">
@@ -40,7 +40,7 @@
 <meta property="og:image" content="https://jute.im/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-11.webp">
 <meta property="og:image" content="https://jute.im/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-12.webp">
 <meta property="article:published_time" content="2023-10-21T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-04T07:37:05.452Z">
+<meta property="article:modified_time" content="2026-12-05T03:13:21.998Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="fcitx5">
 <meta property="article:tag" content="freebsd">
@@ -54,10 +54,10 @@
 <link rel="canonical" href="https://jute.im/boshiamy/freebsd-13-2-and-l10n/">
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/boshiamy/freebsd-13-2-and-l10n/","path":"boshiamy/freebsd-13-2-and-l10n/","title":"FreeBSD 13.2 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx5）"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/boshiamy/freebsd-13-2-and-l10n/","path":"boshiamy/freebsd-13-2-and-l10n/","title":"FreeBSD 13.2 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5）"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
-<title>FreeBSD 13.2 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx5） | 存記</title>
+<title>FreeBSD 13.2 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5） | 存記</title>
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-288D1TV94T"></script>
   <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"G-288D1TV94T","only_pageview":false,"measure_protocol_api_secret":null}</script>
@@ -252,12 +252,12 @@
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="FreeBSD 13.2 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx5） | 存記">
+      <meta itemprop="name" content="FreeBSD 13.2 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5） | 存記">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
         <h1 class="post-title" itemprop="name headline">
-          FreeBSD 13.2 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx5）
+          FreeBSD 13.2 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5）
         </h1>
 
         <div class="post-meta-container">
@@ -287,7 +287,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>874</span>
+      <span>875</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -377,7 +377,7 @@
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">setenv QT4_IM_MODULE fcitx</span><br><span class="line">setenv GTK_IM_MODULE fcitx</span><br><span class="line">setenv QT_IM_MODULE fcitx</span><br><span class="line">setenv GTK2_IM_MODULE fcitx</span><br><span class="line">setenv GTK3_IM_MODULE fcitx</span><br><span class="line">setenv XMODIFIERS @im=fcitx</span><br><span class="line">setenv LANG zh_TW.UTF-8</span><br><span class="line">setenv MM_CHARSET zh_TW.UTF-8</span><br><span class="line">setenv LC_CTYPE zh_TW.UTF-8</span><br><span class="line">setenv LC_ALL zh_TW.UTF-8</span><br></pre></td></tr></table></figure>
 
 <ol start="5">
-<li><p>重新啟動系統，讓中文語系與中文輸入法框架（即 Fcitx5）生效。</p>
+<li><p>重新啟動系統，讓中文語系與中文輸入法框架（即 Fcitx 5）生效。</p>
 </li>
 <li><p>新酷音輸入法在預設的輸入法裡面。<br><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-04.webp"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-05.webp"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-06.webp"></p>
 </li>
@@ -427,8 +427,8 @@
                 </a>
             </div>
             <div class="post-nav-item">
-                <a href="/boshiamy/opensuse-tumbleweed-snapshot20231018-and-boshiamy/" rel="next" title="openSUSE Tumbleweed Snapshot20231018 與嘸蝦米 feat. Fcitx5">
-                  openSUSE Tumbleweed Snapshot20231018 與嘸蝦米 feat. Fcitx5 <i class="fa fa-angle-right"></i>
+                <a href="/boshiamy/opensuse-tumbleweed-snapshot20231018-and-boshiamy/" rel="next" title="openSUSE Tumbleweed Snapshot20231018 與嘸蝦米 feat. Fcitx 5">
+                  openSUSE Tumbleweed Snapshot20231018 與嘸蝦米 feat. Fcitx 5 <i class="fa fa-angle-right"></i>
                 </a>
             </div>
           </div>
@@ -474,7 +474,7 @@
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:37</span>
+    <span title="所需總閱讀時間">8:39</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

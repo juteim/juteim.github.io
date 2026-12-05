@@ -20,12 +20,12 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="前言Fedora 41 安裝 Fcitx5 與嘸蝦米輸入法的方法，跟我幾年前在 Fedora 34 上面的安裝程序一致。">
+    <meta name="description" content="前言Fedora 41 安裝 Fcitx 5 與嘸蝦米輸入法的方法，跟我幾年前在 Fedora 34 上面的安裝程序一致。">
 <meta property="og:type" content="article">
-<meta property="og:title" content="在 Fedora 41 上輕鬆安裝嘸蝦米 feat. Fcitx5">
+<meta property="og:title" content="在 Fedora 41 上輕鬆安裝嘸蝦米 feat. Fcitx 5">
 <meta property="og:url" content="https://jute.im/boshiamy/installing-fcitx-5-with-boshiamy-on-fedora-41/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="前言Fedora 41 安裝 Fcitx5 與嘸蝦米輸入法的方法，跟我幾年前在 Fedora 34 上面的安裝程序一致。">
+<meta property="og:description" content="前言Fedora 41 安裝 Fcitx 5 與嘸蝦米輸入法的方法，跟我幾年前在 Fedora 34 上面的安裝程序一致。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2024-12-27-installing-fcitx-5-with-boshiamy-on-fedora-41/installing-fcitx-5-with-boshiamy-on-fedora-41-01.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2024-12-27-installing-fcitx-5-with-boshiamy-on-fedora-41/installing-fcitx-5-with-boshiamy-on-fedora-41-02.webp">
@@ -35,7 +35,7 @@
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2024-12-27-installing-fcitx-5-with-boshiamy-on-fedora-41/installing-fcitx-5-with-boshiamy-on-fedora-41-06.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2024-12-27-installing-fcitx-5-with-boshiamy-on-fedora-41/installing-fcitx-5-with-boshiamy-on-fedora-41-01.webp">
 <meta property="article:published_time" content="2024-12-27T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-04T07:37:05.748Z">
+<meta property="article:modified_time" content="2026-12-05T03:13:22.151Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="fcitx">
 <meta property="article:tag" content="fcitx5">
@@ -50,10 +50,10 @@
 <link rel="canonical" href="https://jute.im/boshiamy/installing-fcitx-5-with-boshiamy-on-fedora-41/">
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/boshiamy/installing-fcitx-5-with-boshiamy-on-fedora-41/","path":"boshiamy/installing-fcitx-5-with-boshiamy-on-fedora-41/","title":"在 Fedora 41 上輕鬆安裝嘸蝦米 feat. Fcitx5"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/boshiamy/installing-fcitx-5-with-boshiamy-on-fedora-41/","path":"boshiamy/installing-fcitx-5-with-boshiamy-on-fedora-41/","title":"在 Fedora 41 上輕鬆安裝嘸蝦米 feat. Fcitx 5"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
-<title>在 Fedora 41 上輕鬆安裝嘸蝦米 feat. Fcitx5 | 存記</title>
+<title>在 Fedora 41 上輕鬆安裝嘸蝦米 feat. Fcitx 5 | 存記</title>
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-288D1TV94T"></script>
   <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"G-288D1TV94T","only_pageview":false,"measure_protocol_api_secret":null}</script>
@@ -248,12 +248,12 @@
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="在 Fedora 41 上輕鬆安裝嘸蝦米 feat. Fcitx5 | 存記">
+      <meta itemprop="name" content="在 Fedora 41 上輕鬆安裝嘸蝦米 feat. Fcitx 5 | 存記">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
         <h1 class="post-title" itemprop="name headline">
-          在 Fedora 41 上輕鬆安裝嘸蝦米 feat. Fcitx5
+          在 Fedora 41 上輕鬆安裝嘸蝦米 feat. Fcitx 5
         </h1>
 
         <div class="post-meta-container">
@@ -283,7 +283,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>339</span>
+      <span>344</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -300,10 +300,10 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Fedora 41 安裝 Fcitx5 與嘸蝦米輸入法的方法，跟我幾年前在 Fedora 34 上面的安裝程序一致。<img src="/pics/boshiamy/2024-12-27-installing-fcitx-5-with-boshiamy-on-fedora-41/installing-fcitx-5-with-boshiamy-on-fedora-41-01.webp"></p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Fedora 41 安裝 Fcitx 5 與嘸蝦米輸入法的方法，跟我幾年前在 Fedora 34 上面的安裝程序一致。<img src="/pics/boshiamy/2024-12-27-installing-fcitx-5-with-boshiamy-on-fedora-41/installing-fcitx-5-with-boshiamy-on-fedora-41-01.webp"></p>
 <h3 id="安裝過程"><a href="#安裝過程" class="headerlink" title="安裝過程"></a>安裝過程</h3><p>以 CLI 與 GUI 的操作方式來區分整個安裝流程。</p>
 <h4 id="CLI-的部分"><a href="#CLI-的部分" class="headerlink" title="CLI 的部分"></a>CLI 的部分</h4><ol>
-<li><p>安裝 Fcitx5：<code>sudo dnf install &#39;fcitx5*&#39;</code>，Fedora 的軟體庫收錄 Fcitx5 的部分，完整度應該是非常高的，所以，一直以來，我的做法就是把整組的 Fcitx5 都安裝起來。<br><img src="/pics/boshiamy/2024-12-27-installing-fcitx-5-with-boshiamy-on-fedora-41/installing-fcitx-5-with-boshiamy-on-fedora-41-02.webp"></p>
+<li><p>安裝 Fcitx 5：<code>sudo dnf install &#39;fcitx5*&#39;</code>，Fedora 的軟體庫收錄 Fcitx 5 的部分，完整度應該是非常高的，所以，一直以來，我的做法就是把整組的 Fcitx 5 都安裝起來。<br><img src="/pics/boshiamy/2024-12-27-installing-fcitx-5-with-boshiamy-on-fedora-41/installing-fcitx-5-with-boshiamy-on-fedora-41-02.webp"></p>
 </li>
 <li><p>執行後，總共要安裝的套件數量，約 80 支左右，無論如何，整個安裝的話，應該是不會花太多時間（我所在的環境，下載網速是 1G）。<br><img src="/pics/boshiamy/2024-12-27-installing-fcitx-5-with-boshiamy-on-fedora-41/installing-fcitx-5-with-boshiamy-on-fedora-41-03.webp"></p>
 </li>
@@ -317,7 +317,7 @@
 </li>
 </ol>
 <h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
-<li><p>我自己的經驗，從 Fedora 34 開始，就已經可以穩定安裝 Fcitx5 與嘸蝦米輸入法。</p>
+<li><p>我自己的經驗，從 Fedora 34 開始，就已經可以穩定安裝 Fcitx 5 與嘸蝦米輸入法。</p>
 </li>
 <li><p>所以，我偶爾會關注一下後續的 Fcitx 與 Fedora 版本發展概況，如果沒有什麼非常不一樣的地方，我猜，一直以來的安裝步驟，應該不會有太大的差別。</p>
 </li>
@@ -395,7 +395,7 @@
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:37</span>
+    <span title="所需總閱讀時間">8:39</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

@@ -20,12 +20,12 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="前言Fcitx5 是 Debian 11 預先安裝好的中文輸入法，目前，無法在 Debian 11 上直接透過 apt install fcitx5-table-extra fcitx5-table-other 把其他的中文輸入法安裝進來。">
+    <meta name="description" content="前言Fcitx 5 是 Debian 11 預先安裝好的中文輸入法，目前，無法在 Debian 11 上直接透過 apt install fcitx5-table-extra fcitx5-table-other 把其他的中文輸入法安裝進來。">
 <meta property="og:type" content="article">
-<meta property="og:title" content="在 Debian 11 上直接用 Fcitx5 與嘸蝦米（更新日期：2023-09-17）">
+<meta property="og:title" content="在 Debian 11 上直接用 Fcitx 5 與嘸蝦米（更新日期：2023-09-17）">
 <meta property="og:url" content="https://jute.im/boshiamy/using-fcitx5-with-boshiamy-on-debian-11/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="前言Fcitx5 是 Debian 11 預先安裝好的中文輸入法，目前，無法在 Debian 11 上直接透過 apt install fcitx5-table-extra fcitx5-table-other 把其他的中文輸入法安裝進來。">
+<meta property="og:description" content="前言Fcitx 5 是 Debian 11 預先安裝好的中文輸入法，目前，無法在 Debian 11 上直接透過 apt install fcitx5-table-extra fcitx5-table-other 把其他的中文輸入法安裝進來。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-01.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-02.webp">
@@ -48,7 +48,7 @@
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-19.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-20.webp">
 <meta property="article:published_time" content="2021-08-18T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-04T07:37:07.024Z">
+<meta property="article:modified_time" content="2026-12-05T03:13:22.718Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="debian">
 <meta property="article:tag" content="fcitx5">
@@ -62,10 +62,10 @@
 <link rel="canonical" href="https://jute.im/boshiamy/using-fcitx5-with-boshiamy-on-debian-11/">
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/boshiamy/using-fcitx5-with-boshiamy-on-debian-11/","path":"boshiamy/using-fcitx5-with-boshiamy-on-debian-11/","title":"在 Debian 11 上直接用 Fcitx5 與嘸蝦米（更新日期：2023-09-17）"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/boshiamy/using-fcitx5-with-boshiamy-on-debian-11/","path":"boshiamy/using-fcitx5-with-boshiamy-on-debian-11/","title":"在 Debian 11 上直接用 Fcitx 5 與嘸蝦米（更新日期：2023-09-17）"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
-<title>在 Debian 11 上直接用 Fcitx5 與嘸蝦米（更新日期：2023-09-17） | 存記</title>
+<title>在 Debian 11 上直接用 Fcitx 5 與嘸蝦米（更新日期：2023-09-17） | 存記</title>
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-288D1TV94T"></script>
   <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"G-288D1TV94T","only_pageview":false,"measure_protocol_api_secret":null}</script>
@@ -260,12 +260,12 @@
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="在 Debian 11 上直接用 Fcitx5 與嘸蝦米（更新日期：2023-09-17） | 存記">
+      <meta itemprop="name" content="在 Debian 11 上直接用 Fcitx 5 與嘸蝦米（更新日期：2023-09-17） | 存記">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
         <h1 class="post-title" itemprop="name headline">
-          在 Debian 11 上直接用 Fcitx5 與嘸蝦米（更新日期：2023-09-17）
+          在 Debian 11 上直接用 Fcitx 5 與嘸蝦米（更新日期：2023-09-17）
         </h1>
 
         <div class="post-meta-container">
@@ -295,7 +295,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>668</span>
+      <span>675</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -312,12 +312,12 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Fcitx5 是 Debian 11 預先安裝好的中文輸入法，目前，無法在 Debian 11 上直接透過 <code>apt install fcitx5-table-extra fcitx5-table-other</code> 把其他的中文輸入法安裝進來。<img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-01.webp"></p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Fcitx 5 是 Debian 11 預先安裝好的中文輸入法，目前，無法在 Debian 11 上直接透過 <code>apt install fcitx5-table-extra fcitx5-table-other</code> 把其他的中文輸入法安裝進來。<img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-01.webp"></p>
 <p>我在 pkgs.org 找到 Arch Linux 上已經編譯好的表格與圖示檔，詳可見：<a target="_blank" rel="noopener" href="https://pkgs.org/download/fcitx5-table-extra" title="Fcitx5-table-extra Download (RPM, TGZ, XBPS, XZ, ZST)">Fcitx5-table-extra Download (RPM, TGZ, XBPS, XZ, ZST)</a>，觀察頁面說明的 Files 部分，判定可以直接取回服用。<img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-02.webp"></p>
 <h3 id="服用的紀錄步驟"><a href="#服用的紀錄步驟" class="headerlink" title="服用的紀錄步驟"></a>服用的紀錄步驟</h3><ol>
-<li><p>儘管「Fcitx5 是 Debian 11 預先安裝好的中文輸入法」，我們還是先確認一下系統上的輸入法設定。這個部分，可以下一道指令 <code>im-config</code> 處理。習慣用 GUI 做設定的伙伴，也可以這麼走：「概覽」→「顯示應用程式」（左下角那九個點的 ICON）→「輸入法」。<img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-03.webp"><img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-04.webp"><img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-05.webp"><img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-06.webp"></p>
+<li><p>儘管「Fcitx 5 是 Debian 11 預先安裝好的中文輸入法」，我們還是先確認一下系統上的輸入法設定。這個部分，可以下一道指令 <code>im-config</code> 處理。習慣用 GUI 做設定的伙伴，也可以這麼走：「概覽」→「顯示應用程式」（左下角那九個點的 ICON）→「輸入法」。<img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-03.webp"><img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-04.webp"><img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-05.webp"><img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-06.webp"></p>
 </li>
-<li><p>或是直接下一道指令，將設定改成我們要的 Fcitx5。</p>
+<li><p>或是直接下一道指令，將設定改成我們要的 Fcitx 5。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">im-config -n fcitx5</span><br></pre></td></tr></table></figure>
 <p><img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-07.webp"></p>
 </li>
@@ -327,7 +327,7 @@
 </li>
 <li><p>在 GNOME 桌面環境下的 Debian 11 使用的是 <code>wget</code> 這個指令，我另外在 debian-live-11.0.0-amd64-xfce.iso 安裝過（XFCE 桌面環境），使用的下載指令則是 <code>curl -O</code>，如果習慣 <code>wget</code> 的話，我的經驗是要先用 <code>apt</code> 把 <code>wget</code> 安裝進來。<img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-11.webp"><img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-12.webp"></p>
 </li>
-<li><p>啟動 Fcitx5：透過指令 fcitx5 或是從「概覽」→「顯示應用程式」（左下角那九個點的 ICON）→「Fcitx 5」去啟動，都可以。</p>
+<li><p>啟動 Fcitx 5：透過指令 fcitx5 或是從「概覽」→「顯示應用程式」（左下角那九個點的 ICON）→「Fcitx 5」去啟動，都可以。</p>
 </li>
 <li><p>加入嘸蝦米輸入法：「概覽」→「顯示應用程式」（左下角那九個點的 ICON）→「Fcitx 5 設定」，把嘸蝦米輸入法加進來。<img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-13.webp"><img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-14.webp"><img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-15.webp"><img src="/pics/boshiamy/2021-08-18-using-fcitx5-with-boshiamy-on-debian-11/using-fcitx5-with-boshiamy-on-debian-11-16.webp"></p>
 </li>
@@ -337,9 +337,9 @@
 <h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
 <li><p>本次安裝使用的 ISO 檔版本是 debian-11.0.0-amd64-DVD-1.iso。</p>
 </li>
-<li><p>之前曾經在 Fedora 34 上面安裝 Fcitx5，沒打幾個字，所以沒有感覺到所謂的「快」，這次在 Debian 11 是從 fcitx（4）切換過來，感覺似乎比較快，當然，這多少有可能是心理作用。當然，如果 Fcitx5 能夠有穩定的表現，我肯定會跳槽過來。</p>
+<li><p>之前曾經在 Fedora 34 上面安裝 Fcitx 5，沒打幾個字，所以沒有感覺到所謂的「快」，這次在 Debian 11 是從 Fcitx 4 切換過來，感覺似乎比較快，當然，這多少有可能是心理作用。當然，如果 Fcitx 5 能夠有穩定的表現，我肯定會跳槽過來。</p>
 </li>
-<li><p>隨著時間飛逝，在我個人後續的使用經驗裡，遇發行版預設的輸入法框架是 Fcitx5 的話，我原則上，都會直接拿來服用。</p>
+<li><p>隨著時間飛逝，在我個人後續的使用經驗裡，遇發行版預設的輸入法框架是 Fcitx 5 的話，我原則上，都會直接拿來服用。</p>
 </li>
 </ol>
 
@@ -414,7 +414,7 @@
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:37</span>
+    <span title="所需總閱讀時間">8:39</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

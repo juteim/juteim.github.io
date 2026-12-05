@@ -40,7 +40,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-11.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-12.webp">
 <meta property="article:published_time" content="2023-05-14T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-04T07:37:06.189Z">
+<meta property="article:modified_time" content="2026-12-05T03:13:22.349Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="fcitx5">
 <meta property="article:tag" content="linux">
@@ -318,7 +318,7 @@
 <ol>
 <li><p>原本，在 VirtualBox 上感受節的穩定與輕快，在 ProDesk 600 幾乎是感受不到的，特別是在安裝過程，那個彩色小球就轉很久。初始安裝完成後，我巡一下預設安裝的套件，發現來到實體機器上，並沒有被更動。或許，會有伙伴問我，這有什麼好比的，…說真的，也是因為 Manjaro 安裝到實體機器後，有些小地方確實與 VirtualBox 上安裝後呈現的不太一樣，因此，我才特別提出來說一下下。<img src="/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-03.webp"></p>
 </li>
-<li><p>接下來要分享的是我在 VirtualBox 上使用時沒有發現的問題，這個問題比較偏向是輸入法框架這方面的。那就是 Linux Mint 開始選單的搜尋功能，似乎與 Fcitx5 感情不好，我無論是用嘸蝦米還是新酷音，都無法正常輸入；換到 Manjaro KDE 開始選單的搜尋功能，Fcitx5 是沒有問題的。<img src="/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-04.webp"></p>
+<li><p>接下來要分享的是我在 VirtualBox 上使用時沒有發現的問題，這個問題比較偏向是輸入法框架這方面的。那就是 Linux Mint 開始選單的搜尋功能，似乎與 Fcitx 5 感情不好，我無論是用嘸蝦米還是新酷音，都無法正常輸入；換到 Manjaro KDE 開始選單的搜尋功能，Fcitx 5 是沒有問題的。<img src="/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-04.webp"></p>
 </li>
 <li><p>整個系統在我設定好之後，想說泡杯咖啡來看一下有土伯上面的影片，想不到竟然能夠看影片看到系統掛點，發生的狀況，要不是整個畫面黑掉，就是系統自動閃退，重新回到登入畫面，這可以說是我近年來使用 Linux 從未見過的場面。第 1 支影片還沒有看完，重新登入系統再開啟 Firefox 後，Firefox 建議我重新開機，並重新指定 Profile 檔，…想不到按下重新開機後，系統跑滿久才又回到桌面，我當下沒想到要截圖下來，因為我認為是一個小小意外。但，…第 2 支影片，雖然沒有要我重新開機，又再掛點一次，我就開始轉向 Manjaro。<img src="/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-05.webp"><img src="/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-06.webp"></p>
 </li>
@@ -327,15 +327,15 @@
 <ol>
 <li><p>我決定安裝 KDE 版的 Manjaro 到 ProDesk 600 上頭，安裝期間，安裝程式突然閃退過 1 次（據我了解，有伙伴在網路上分享自己安裝 Manjaro KDE 22.0.5 到實體機器的經驗更不順利），閃退後我沒有重新開機，就再執行一次安裝程式，也就「順利地（?）」把系統 On 上去。</p>
 </li>
-<li><p>必須說，系統運行不能算是輕快，但穩定度夠好。只是原本在 VirtualBox 可以輕鬆搞定的 Fcitx5，來到實體機器上，初始安裝完是看不到 Fcitx5 的，需要一步一步慢慢處理，回想起來，在 VirtualBox 與實體機上明顯的差異，就是實體機器上的安裝程式有過一次閃退，我不確定是不是跟這個事件有關。</p>
+<li><p>必須說，系統運行不能算是輕快，但穩定度夠好。只是原本在 VirtualBox 可以輕鬆搞定的 Fcitx 5，來到實體機器上，初始安裝完是看不到 Fcitx 5 的，需要一步一步慢慢處理，回想起來，在 VirtualBox 與實體機上明顯的差異，就是實體機器上的安裝程式有過一次閃退，我不確定是不是跟這個事件有關。</p>
 </li>
-<li><p>我把 Fcitx5 與新酷音、嘸蝦米等安裝與環境設定簡述如下。<br>（1）先下 <code>sudo pacman -S fcitx5 fcitx5-im fcitx5-chinese-addons fcitx5-configtool fcitx5-chewing fcitx5-table-extra</code><br>（2）<code>sudo nano /etc/enviroment</code>，並將以下資料寫入，存檔後重新登入系統（或重新開機）。</p>
+<li><p>我把 Fcitx 5 與新酷音、嘸蝦米等安裝與環境設定簡述如下。<br>（1）先下 <code>sudo pacman -S fcitx5 fcitx5-im fcitx5-chinese-addons fcitx5-configtool fcitx5-chewing fcitx5-table-extra</code><br>（2）<code>sudo nano /etc/enviroment</code>，並將以下資料寫入，存檔後重新登入系統（或重新開機）。</p>
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">GTK_IM_MODULE=fcitx</span><br><span class="line">QT_IM_MODULE=fcitx</span><br><span class="line">XMODIFIERS=@im=fcitx</span><br></pre></td></tr></table></figure>
-<p>（3）用 Fcitx5 的圖形介面，把想要用的輸入法新增進來，原則上就搞定輸入法。</p>
+<p>（3）用 Fcitx 5 的圖形介面，把想要用的輸入法新增進來，原則上就搞定輸入法。</p>
 </li>
 <li><p>XFCE 版預設將 gufw 安裝進來，KDE 版的話，一如在 VirtualBox 那般是要自行安裝的。<img src="/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-08.webp"></p>
 </li>
-<li><p>上面提到 Linux Mint 開始選單，使用搜尋功能時，Fcitx5 無用武之地，而 Manjaro KDE 則是正常發揮，OK 的。<img src="/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-09.webp"></p>
+<li><p>上面提到 Linux Mint 開始選單，使用搜尋功能時，Fcitx 5 無用武之地，而 Manjaro KDE 則是正常發揮，OK 的。<img src="/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-09.webp"></p>
 </li>
 </ol>
 <h3 id="無關-PK-的其他狀況"><a href="#無關-PK-的其他狀況" class="headerlink" title="無關 PK 的其他狀況"></a>無關 PK 的其他狀況</h3><h4 id="Linux-暫時與-NBA-無緣"><a href="#Linux-暫時與-NBA-無緣" class="headerlink" title="Linux 暫時與 NBA 無緣"></a>Linux 暫時與 NBA 無緣</h4><ol>
@@ -440,7 +440,7 @@
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:37</span>
+    <span title="所需總閱讀時間">8:39</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動
