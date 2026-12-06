@@ -2739,13 +2739,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/tags/windows11/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/tags/upgrade/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -2753,14 +2746,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/tags/ios/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/tags/hardware/</loc>
+    <loc>https://jute.im/tags/windows11/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -2788,7 +2774,28 @@
   </url>
   
   <url>
+    <loc>https://jute.im/tags/hardware/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/tags/ios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/tags/ipadair/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/tags/ibus/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -2810,13 +2817,6 @@
   
   <url>
     <loc>https://jute.im/tags/mxlinux/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/tags/ibus/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -2858,13 +2858,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/tags/ubuntu/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/tags/fedora/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -2879,6 +2872,20 @@
   </url>
   
   <url>
+    <loc>https://jute.im/tags/ubuntu/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/tags/havefun/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/tags/iphone/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -2887,13 +2894,6 @@
   
   <url>
     <loc>https://jute.im/tags/debian/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/tags/havefun/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3175,14 +3175,14 @@
   </url>
   
   <url>
-    <loc>https://jute.im/categories/lifestyle/</loc>
+    <loc>https://jute.im/categories/reviews/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://jute.im/categories/reviews/</loc>
+    <loc>https://jute.im/categories/lifestyle/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
