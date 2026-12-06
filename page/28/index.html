@@ -108,7 +108,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">100</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">288</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">101</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">288</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜尋
         </a>
@@ -182,7 +182,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">100</span>
+        <span class="site-state-item-count">101</span>
         <span class="site-state-item-name">標籤</span></a>
       </div>
   </nav>
@@ -520,107 +520,6 @@
   
 
   <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
-    <link itemprop="mainEntityOfPage" href="https://jute.im/linux/linux-file-system/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="drcunji＠gmail.com">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="存記">
-      <meta itemprop="description" content="動漫．追劇．蝦米族">
-    </span>
-
-    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | 存記">
-      <meta itemprop="description" content="">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          <a href="/linux/linux-file-system/" class="post-title-link" itemprop="url">Linux 檔案系統</a>
-        </h2>
-
-        <div class="post-meta-container">
-          <div class="post-meta">
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-calendar"></i>
-      </span>
-      <span class="post-meta-item-text">發表於</span>
-
-      <time title="創建時間：2006-10-20 08:00:00" itemprop="dateCreated datePublished" datetime="2006-10-20T08:00:00+08:00">2006-10-20</time>
-    </span>
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-folder"></i>
-      </span>
-      <span class="post-meta-item-text">分類於</span>
-        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-          <a href="/categories/linux/" itemprop="url" rel="index"><span itemprop="name">linux</span></a>
-        </span>
-    </span>
-
-  
-    <span class="post-meta-break"></span>
-    <span class="post-meta-item" title="文章字數">
-      <span class="post-meta-item-icon">
-        <i class="far fa-file-word"></i>
-      </span>
-      <span class="post-meta-item-text">文章字數：</span>
-      <span>275</span>
-    </span>
-    <span class="post-meta-item" title="所需閱讀時間">
-      <span class="post-meta-item-icon">
-        <i class="far fa-clock"></i>
-      </span>
-      <span class="post-meta-item-text">所需閱讀時間 &asymp;</span>
-      <span>1 分鐘</span>
-    </span>
-</div>
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-          <p>Linux所有的目錄都包在unified filesystem，沒有所謂的A槽、C槽等玩意兒。</p>
-<p>用Google搜一下關鍵字：fhs，找到Filesystem Hierarchy Standard，了解到Linux底下的目錄結構是有標準可依循的，即使各家Distribution略有不同，但是相去不遠。所以，得動腦記一下&#x2F;bin、&#x2F;sbin、&#x2F;boot、&#x2F;dev、&#x2F;etc、&#x2F;home、&#x2F;mnt、&#x2F;proc、&#x2F;root、&#x2F;tmp、&#x2F;var與&#x2F;usr等目錄的意義，談到這裡，使用Mac OS X，絕大部分都不必去記這些東東，但是如果有心要Hack（not Crack）Mac OS X，仍有規則可依循，也當然有部分的差異，例如：家目錄的路徑就長得不太一樣。<br>再記一下mount、umount指令，指令有一些進化，以往得給它掛載上去的東東是什麼樣的檔案格式，現在可以省略。mount &#x2F;media&#x2F;cdrom較mount &#x2F;dev&#x2F;cdrom &#x2F;mnt&#x2F;cdrom被普遍使用，mount &#x2F;media&#x2F;cdrom來自SUSE Linux，另外，觀察一下以root跟一般使用者的身份，將光碟放進機器裡，root不會自動掛載，這是因為root要學比較多（自己亂說的）。</p>
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/linux/linux-file-system/#more" rel="contents">
-                閱讀全文 &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
-
-    
-    
-    
-
-    <footer class="post-footer">
-        <div class="post-eof"></div>
-      
-    </footer>
-  </article>
-</div>
-
-
-
-
-    
-
-
-<div class="post-block">
-  
-  
-
-  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
     <link itemprop="mainEntityOfPage" href="https://jute.im/linux/linux-files-and-directories/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
@@ -722,7 +621,7 @@
   
 
   <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
-    <link itemprop="mainEntityOfPage" href="https://jute.im/linux/linux-reference/">
+    <link itemprop="mainEntityOfPage" href="https://jute.im/linux/linux-file-system/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
       <meta itemprop="image" content="/images/avatar.gif">
@@ -740,7 +639,7 @@
     </span>
       <header class="post-header">
         <h2 class="post-title" itemprop="name headline">
-          <a href="/linux/linux-reference/" class="post-title-link" itemprop="url">Linux 參考資料</a>
+          <a href="/linux/linux-file-system/" class="post-title-link" itemprop="url">Linux 檔案系統</a>
         </h2>
 
         <div class="post-meta-container">
@@ -770,7 +669,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>145</span>
+      <span>275</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -788,11 +687,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <p>一早起來就練功，一想到Linux，我就想到參考文件…</p>
-<p>1.man or info command：看Linux的指令相關文件，以ls而言，Fedora Core 3跟Core 5，同樣的參數卻有不同的描述。<br>2.whatis : 使用前得先執行makewhatis，需要等待一點時間，讓資料庫建立完成。<br>3.&#x2F;usr&#x2F;share&#x2F;doc&#x2F;：一堆看不完的文件，對了，甚至有動物園出版社的書在裡頭喔！<br>4.The Linux Document Project：<a target="_blank" rel="noopener" href="http://www.tldp.org/"></a><a target="_blank" rel="noopener" href="http://www.tldp.org/"></a><a target="_blank" rel="noopener" href="http://www.tldp.org/"></a><a target="_blank" rel="noopener" href="http://www.tldp.org/"></a><a target="_blank" rel="noopener" href="http://www.tldp.org/"></a><a target="_blank" rel="noopener" href="http://www.tldp.org/"></a><a target="_blank" rel="noopener" href="http://www.tldp.org/">http://www.tldp.org</a>，重要網址，我要用心給它記下來。</p>
+          <p>Linux所有的目錄都包在unified filesystem，沒有所謂的A槽、C槽等玩意兒。</p>
+<p>用Google搜一下關鍵字：fhs，找到Filesystem Hierarchy Standard，了解到Linux底下的目錄結構是有標準可依循的，即使各家Distribution略有不同，但是相去不遠。所以，得動腦記一下&#x2F;bin、&#x2F;sbin、&#x2F;boot、&#x2F;dev、&#x2F;etc、&#x2F;home、&#x2F;mnt、&#x2F;proc、&#x2F;root、&#x2F;tmp、&#x2F;var與&#x2F;usr等目錄的意義，談到這裡，使用Mac OS X，絕大部分都不必去記這些東東，但是如果有心要Hack（not Crack）Mac OS X，仍有規則可依循，也當然有部分的差異，例如：家目錄的路徑就長得不太一樣。<br>再記一下mount、umount指令，指令有一些進化，以往得給它掛載上去的東東是什麼樣的檔案格式，現在可以省略。mount &#x2F;media&#x2F;cdrom較mount &#x2F;dev&#x2F;cdrom &#x2F;mnt&#x2F;cdrom被普遍使用，mount &#x2F;media&#x2F;cdrom來自SUSE Linux，另外，觀察一下以root跟一般使用者的身份，將光碟放進機器裡，root不會自動掛載，這是因為root要學比較多（自己亂說的）。</p>
           <!--noindex-->
             <div class="post-button">
-              <a class="btn" href="/linux/linux-reference/#more" rel="contents">
+              <a class="btn" href="/linux/linux-file-system/#more" rel="contents">
                 閱讀全文 &raquo;
               </a>
             </div>
@@ -894,6 +793,107 @@
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/linux/linux-vi-editor/#more" rel="contents">
+                閱讀全文 &raquo;
+              </a>
+            </div>
+          <!--/noindex-->
+        
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://jute.im/linux/linux-reference/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="drcunji＠gmail.com">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="存記">
+      <meta itemprop="description" content="動漫．追劇．蝦米族">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 存記">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/linux/linux-reference/" class="post-title-link" itemprop="url">Linux 參考資料</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">發表於</span>
+
+      <time title="創建時間：2006-10-20 08:00:00" itemprop="dateCreated datePublished" datetime="2006-10-20T08:00:00+08:00">2006-10-20</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分類於</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/linux/" itemprop="url" rel="index"><span itemprop="name">linux</span></a>
+        </span>
+    </span>
+
+  
+    <span class="post-meta-break"></span>
+    <span class="post-meta-item" title="文章字數">
+      <span class="post-meta-item-icon">
+        <i class="far fa-file-word"></i>
+      </span>
+      <span class="post-meta-item-text">文章字數：</span>
+      <span>145</span>
+    </span>
+    <span class="post-meta-item" title="所需閱讀時間">
+      <span class="post-meta-item-icon">
+        <i class="far fa-clock"></i>
+      </span>
+      <span class="post-meta-item-text">所需閱讀時間 &asymp;</span>
+      <span>1 分鐘</span>
+    </span>
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>一早起來就練功，一想到Linux，我就想到參考文件…</p>
+<p>1.man or info command：看Linux的指令相關文件，以ls而言，Fedora Core 3跟Core 5，同樣的參數卻有不同的描述。<br>2.whatis : 使用前得先執行makewhatis，需要等待一點時間，讓資料庫建立完成。<br>3.&#x2F;usr&#x2F;share&#x2F;doc&#x2F;：一堆看不完的文件，對了，甚至有動物園出版社的書在裡頭喔！<br>4.The Linux Document Project：<a target="_blank" rel="noopener" href="http://www.tldp.org/"></a><a target="_blank" rel="noopener" href="http://www.tldp.org/"></a><a target="_blank" rel="noopener" href="http://www.tldp.org/"></a><a target="_blank" rel="noopener" href="http://www.tldp.org/"></a><a target="_blank" rel="noopener" href="http://www.tldp.org/"></a><a target="_blank" rel="noopener" href="http://www.tldp.org/"></a><a target="_blank" rel="noopener" href="http://www.tldp.org/">http://www.tldp.org</a>，重要網址，我要用心給它記下來。</p>
+          <!--noindex-->
+            <div class="post-button">
+              <a class="btn" href="/linux/linux-reference/#more" rel="contents">
                 閱讀全文 &raquo;
               </a>
             </div>
