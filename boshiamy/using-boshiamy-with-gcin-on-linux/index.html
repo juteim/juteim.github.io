@@ -20,15 +20,15 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="先請教一個小小的問題：「各位成功將轉換嘸蝦米表格給 SCIM 之後，在輸入時有沒有任何問題？」相信是有的。 在 Ubuntu 7.10 輸入所遭遇的問題，而且 Fedora 8 也有同樣的狀況。在 Fedora Core 6 使用同樣的 Table 輸入，並沒有 Ubuntu 7.10 與 Fedora 8 所呈現的問題。">
+    <meta name="description" content="前言先請教一個小小的問題：「各位成功將轉換嘸蝦米表格給 SCIM 之後，在輸入時有沒有任何問題？」相信是有的。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="在 Linux 上使用 gcin 與嘸蝦米">
 <meta property="og:url" content="https://jute.im/boshiamy/using-boshiamy-with-gcin-on-linux/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="先請教一個小小的問題：「各位成功將轉換嘸蝦米表格給 SCIM 之後，在輸入時有沒有任何問題？」相信是有的。 在 Ubuntu 7.10 輸入所遭遇的問題，而且 Fedora 8 也有同樣的狀況。在 Fedora Core 6 使用同樣的 Table 輸入，並沒有 Ubuntu 7.10 與 Fedora 8 所呈現的問題。">
+<meta property="og:description" content="前言先請教一個小小的問題：「各位成功將轉換嘸蝦米表格給 SCIM 之後，在輸入時有沒有任何問題？」相信是有的。">
 <meta property="og:locale" content="zh_TW">
 <meta property="article:published_time" content="2008-01-18T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-05T00:01:53.191Z">
+<meta property="article:modified_time" content="2026-12-06T14:29:27.704Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="gcin">
 <meta property="article:tag" content="linux">
@@ -151,7 +151,7 @@
   
   <aside class="sidebar">
 
-    <div class="sidebar-inner sidebar-overview-active">
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
       <ul class="sidebar-nav">
         <li class="sidebar-nav-toc">
           文章目錄
@@ -164,6 +164,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">安裝過程</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#Fedora-8"><span class="nav-number">2.1.</span> <span class="nav-text">Fedora 8</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#Ubuntu-7-10"><span class="nav-number">2.2.</span> <span class="nav-text">Ubuntu 7.10</span></a></li></ol></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -271,7 +272,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>360</span>
+      <span>366</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -288,17 +289,14 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><p>先請教一個小小的問題：「各位成功將轉換嘸蝦米表格給 SCIM 之後，在輸入時有沒有任何問題？」相信是有的。</p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>先請教一個小小的問題：「各位成功將轉換嘸蝦米表格給 SCIM 之後，在輸入時有沒有任何問題？」相信是有的。</p>
 <p>在 Ubuntu 7.10 輸入所遭遇的問題，而且 Fedora 8 也有同樣的狀況。在 Fedora Core 6 使用同樣的 Table 輸入，並沒有 Ubuntu 7.10 與 Fedora 8 所呈現的問題。</p>
 <p>以我而言，在 Ubuntu 7.10 與 Fedora 8 上面的 SCIM 輸入都有狀況，我還沒有去仔細探究，但是有試著在 Fedora Core 6 將表格掛上，輸入時都沒有任何問題。所謂的問題，簡言之，單碼輸入的字都會將該輸入碼轉成大寫，而不是正確地將字碼轉換成中文字，比方說我想鍵入「的」這個字而輸入字碼 “ d “，呈現的結果就是輸入 “ D “ 大寫字母，暫時的解決方法是用選字代替空白鍵，說真的要我這麼做實在很不習慣，因此在細究解決之道前，我的替代性方案馬上端出來，是的，所謂的替代性方案很簡單，就是安裝 gcin。</p>
-<p>目前，我所使用的 Distribution 主要是 Ubuntu 7.10 與 Fedora 8，以下分二套紀錄安裝過程：</p>
-<ul>
-<li><p>Fedora 8</p>
-  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">su -l</span><br><span class="line">yum -y install gcin</span><br><span class="line">/usr/share/gcin/script/noseeing-inst</span><br><span class="line">IM Chooser (GUI) → \[ Use gcin \] → \[ Logout \] → \[ Login \]</span><br></pre></td></tr></table></figure>
-</li>
-<li><p>Ubuntu 7.10</p>
-  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">sudo -i</span><br><span class="line">vi /etc/apt/sources.list → /universe → take &quot; # &quot; off</span><br><span class="line">apt-get install gcin</span><br><span class="line">/usr/share/gcin/script/noseeing-inst</span><br><span class="line">imswitch -s gcin</span><br></pre></td></tr></table></figure></li>
-</ul>
+<h3 id="安裝過程"><a href="#安裝過程" class="headerlink" title="安裝過程"></a>安裝過程</h3><p>目前，我所使用的 Distribution 主要是 Ubuntu 7.10 與 Fedora 8，以下分二套紀錄安裝過程：</p>
+<h4 id="Fedora-8"><a href="#Fedora-8" class="headerlink" title="Fedora 8"></a>Fedora 8</h4><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">su -l</span><br><span class="line">yum -y install gcin</span><br><span class="line">/usr/share/gcin/script/noseeing-inst</span><br><span class="line">IM Chooser (GUI) → [ Use gcin ] → [ Logout ] → [ Login ]</span><br></pre></td></tr></table></figure>
+
+<h4 id="Ubuntu-7-10"><a href="#Ubuntu-7-10" class="headerlink" title="Ubuntu 7.10"></a>Ubuntu 7.10</h4><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">sudo -i</span><br><span class="line">vi /etc/apt/sources.list → /universe → take &quot; # &quot; off</span><br><span class="line">apt-get install gcin</span><br><span class="line">/usr/share/gcin/script/noseeing-inst</span><br><span class="line">imswitch -s gcin</span><br></pre></td></tr></table></figure>
+
 <p>以上紀錄。</p>
 
     </div>
@@ -363,14 +361,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">210k</span>
+    <span title="總字數">211k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:46</span>
+    <span title="所需總閱讀時間">8:47</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

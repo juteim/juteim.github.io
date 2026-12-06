@@ -20,16 +20,16 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="首先檢視自己的老Mac，大致上我會分成軟、硬體二部分，並嘗試列出下列清單。 一、硬體：我的是PowerMac 8600&#x2F;200一部，160MB Ram，2顆容量約4GB的HD，其他的硬體應該不用再列，因為YDL對Mac的硬體支援佳。">
+    <meta name="description" content="前言首先檢視自己的老Mac，大致上我會分成軟、硬體二部分，並嘗試列出下列清單。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="安裝 Yellow Dog Linux - 第 1 步">
 <meta property="og:url" content="https://jute.im/linux/installing-yellow-dog-linux-step-1/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="首先檢視自己的老Mac，大致上我會分成軟、硬體二部分，並嘗試列出下列清單。 一、硬體：我的是PowerMac 8600&#x2F;200一部，160MB Ram，2顆容量約4GB的HD，其他的硬體應該不用再列，因為YDL對Mac的硬體支援佳。">
+<meta property="og:description" content="前言首先檢視自己的老Mac，大致上我會分成軟、硬體二部分，並嘗試列出下列清單。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/linux/2005-06-18-installing-yellow-dog-linux-step-1/installing-yellow-dog-linux-step-1-01.webp">
 <meta property="article:published_time" content="2005-06-18T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-05T01:40:59.922Z">
+<meta property="article:modified_time" content="2026-12-06T14:29:27.290Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="fedora">
 <meta property="article:tag" content="linux">
@@ -152,7 +152,7 @@
   
   <aside class="sidebar">
 
-    <div class="sidebar-inner sidebar-overview-active">
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
       <ul class="sidebar-nav">
         <li class="sidebar-nav-toc">
           文章目錄
@@ -165,6 +165,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%BB%9F%E3%80%81%E7%A1%AC%E9%AB%94%E6%B8%85%E5%96%AE"><span class="nav-number">2.</span> <span class="nav-text">軟、硬體清單</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%A1%AC%E7%A2%9F%E7%A9%BA%E9%96%93%E7%9A%84%E5%88%86%E9%85%8D"><span class="nav-number">3.</span> <span class="nav-text">硬碟空間的分配</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%B3%BB%E7%B5%B1%E8%88%87-YDL-%E7%89%88%E6%9C%AC"><span class="nav-number">4.</span> <span class="nav-text">系統與 YDL 版本</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">5.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -272,7 +273,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>624</span>
+      <span>644</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -289,19 +290,27 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><p><img src="/pics/linux/2005-06-18-installing-yellow-dog-linux-step-1/installing-yellow-dog-linux-step-1-01.webp"> 首先檢視自己的老Mac，大致上我會分成軟、硬體二部分，並嘗試列出下列清單。</p>
-<p>一、硬體：我的是PowerMac 8600&#x2F;200一部，160MB Ram，2顆容量約4GB的HD，其他的硬體應該不用再列，因為YDL對Mac的硬體支援佳。</p>
-<p>二、軟體：Mac OS 8.6中文版，手邊有Mac OS 8中、英文版二張系統安裝光碟。</p>
-<p>以我的現況來說，非常容易，不用擔心硬碟分割問題，一顆裝Mac OS、一顆裝YDL就可以，如果只有一顆HD的人，有二種方式重新分配空間（如下）。</p>
-<p>其一，分配空間後初始化，接著重新安裝：這個方法較簡單，前提是老Mac上舊有的資料、軟體已經不用，或者是已做完備份的動作。</p>
-<p>其二，重新安排磁區，再做分割動作：這個需要類似Norton、TechTool Pro這類的軟體幫忙，難度較高，比較不建議這樣的做法。</p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>首先檢視自己的老Mac，大致上我會分成軟、硬體二部分，並嘗試列出下列清單。<img src="/pics/linux/2005-06-18-installing-yellow-dog-linux-step-1/installing-yellow-dog-linux-step-1-01.webp"></p>
+<h3 id="軟、硬體清單"><a href="#軟、硬體清單" class="headerlink" title="軟、硬體清單"></a>軟、硬體清單</h3><ol>
+<li><p>硬體：我的是PowerMac 8600&#x2F;200一部，160MB Ram，2顆容量約4GB的HD，其他的硬體應該不用再列，因為YDL對Mac的硬體支援佳。</p>
+</li>
+<li><p>軟體：Mac OS 8.6中文版，手邊有Mac OS 8中、英文版二張系統安裝光碟。</p>
+</li>
+</ol>
+<h3 id="硬碟空間的分配"><a href="#硬碟空間的分配" class="headerlink" title="硬碟空間的分配"></a>硬碟空間的分配</h3><p>以我的現況來說，非常容易，不用擔心硬碟分割問題，一顆裝Mac OS、一顆裝YDL就可以，如果只有一顆HD的人，有二種方式重新分配空間（如下）。</p>
+<ol>
+<li><p>分配空間後初始化，接著重新安裝：這個方法較簡單，前提是老Mac上舊有的資料、軟體已經不用，或者是已做完備份的動作。</p>
+</li>
+<li><p>重新安排磁區，再做分割動作：這個需要類似Norton、TechTool Pro這類的軟體幫忙，難度較高，比較不建議這樣的做法。</p>
+</li>
+</ol>
 <p>空間的大小如何安排呢？YDL提供幾個預定的安裝選項，Base&#x2F;Home、Workstation、Server、All⋯等等，一般家用的安裝大概是在2GB左右，所以我建議是至少有3GB的空間較佳。完整的YDL安裝約需要5GB，空間最好有6GB再完整安裝。以我的需求而言，只拿來做Server，加裝個X Window，2.5GB就綽綽有餘。</p>
-<p>系統的部分，建議使用英文版的Mac OS，因為老Mac需要BootX來切換系統至YDL，安裝時也用得到它，中文在BootX裡都會被翻譯成水星水，另外，版本的部分，我個人是使用Mac OS 8，建議使用Mac OS 8.6以上。</p>
+<h3 id="系統與-YDL-版本"><a href="#系統與-YDL-版本" class="headerlink" title="系統與 YDL 版本"></a>系統與 YDL 版本</h3><p>系統的部分，建議使用英文版的Mac OS，因為老Mac需要BootX來切換系統至YDL，安裝時也用得到它，中文在BootX裡都會被翻譯成水星水，另外，版本的部分，我個人是使用Mac OS 8，建議使用Mac OS 8.6以上。</p>
 <p>接下來，決定自己要安裝的YDL版本，以我來說，我只有下載過2.3與3.0.1這兩個版本。</p>
 <p>二者比較的話，對於首次安裝YDL的人，推薦3.0.1。</p>
 <p>原因是3.0.1在安裝過程就像Fedora Core的安裝過程一樣，雖然3.0.1對多國語言的支援沒有Fedora Core 3這麼好，但是安裝過程，可以選擇繁體中文說明與顯示，很方便，比較無痛。下載的部分，請到Yellow Dog Linux（官網）找，有很多Mirror站提供下載，<a target="_blank" rel="noopener" href="http://www.yellowdoglinux.com/resources/downloads.shtml">點此處</a>（此為站外連結，若連結失效，敬請見諒）直接去看看。</p>
 <p>下載完，把iso檔燒錄完，就完成整個準備工作。</p>
-<p>※由於檔案很大，建議使用Speed Download等續傳軟體。</p>
+<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><p>※由於檔案很大，建議使用Speed Download等續傳軟體。</p>
 
     </div>
 
@@ -364,14 +373,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">210k</span>
+    <span title="總字數">211k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:46</span>
+    <span title="所需總閱讀時間">8:47</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

@@ -20,15 +20,15 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="如果大家跟著前面幾篇的分享實做，很順利開門，看到黃狗背對著你，那麼，你已經進入圖形化的安裝畫面，稍等個幾秒，Welcome to Yellow Dog Linux幾個字樣就活生生地出現在左上角，請按右下角的Next，進入下一個畫面，接下來的部分多半不會很難，我大致說明一下。 1.Language Selection：選「繁體中文」吧，想練英文，或者英文、其他外語程度好的人想怎樣就怎樣吧！這個不會對">
+    <meta name="description" content="前言如果大家跟著前面幾篇的分享實做，很順利開門，看到黃狗背對著你，那麼，你已經進入圖形化的安裝畫面，稍等個幾秒，Welcome to Yellow Dog Linux幾個字樣就活生生地出現在左上角，請按右下角的Next，進入下一個畫面，接下來的部分多半不會很難，我大致說明一下。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="安裝 Yellow Dog Linux - 第 4 步">
 <meta property="og:url" content="https://jute.im/linux/installing-yellow-dog-linux-step-4/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="如果大家跟著前面幾篇的分享實做，很順利開門，看到黃狗背對著你，那麼，你已經進入圖形化的安裝畫面，稍等個幾秒，Welcome to Yellow Dog Linux幾個字樣就活生生地出現在左上角，請按右下角的Next，進入下一個畫面，接下來的部分多半不會很難，我大致說明一下。 1.Language Selection：選「繁體中文」吧，想練英文，或者英文、其他外語程度好的人想怎樣就怎樣吧！這個不會對">
+<meta property="og:description" content="前言如果大家跟著前面幾篇的分享實做，很順利開門，看到黃狗背對著你，那麼，你已經進入圖形化的安裝畫面，稍等個幾秒，Welcome to Yellow Dog Linux幾個字樣就活生生地出現在左上角，請按右下角的Next，進入下一個畫面，接下來的部分多半不會很難，我大致說明一下。">
 <meta property="og:locale" content="zh_TW">
 <meta property="article:published_time" content="2005-07-18T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-04T07:37:05.992Z">
+<meta property="article:modified_time" content="2026-12-06T14:29:27.663Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="apple">
 <meta property="article:tag" content="linux">
@@ -150,7 +150,7 @@
   
   <aside class="sidebar">
 
-    <div class="sidebar-inner sidebar-overview-active">
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
       <ul class="sidebar-nav">
         <li class="sidebar-nav-toc">
           文章目錄
@@ -163,6 +163,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">安裝過程</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">3.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -287,23 +288,40 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><p>如果大家跟著前面幾篇的分享實做，很順利開門，看到黃狗背對著你，那麼，你已經進入圖形化的安裝畫面，稍等個幾秒，Welcome to Yellow Dog Linux幾個字樣就活生生地出現在左上角，請按右下角的Next，進入下一個畫面，接下來的部分多半不會很難，我大致說明一下。</p>
-<p>1.Language Selection：選「繁體中文」吧，想練英文，或者英文、其他外語程度好的人想怎樣就怎樣吧！這個不會對安裝後有太大的影響。</p>
-<p>2.鍵盤設定（Keyboard Configuration）：一般而言，選U.S. English，其他的請找一下，大部分都找得到→對不起，這應該算是廢言。</p>
-<p>3.滑鼠設定：大致上，使用蘋果原廠單鍵鼠（Apple Desktop Bus Mouse II）的人，請直接按下一步，其他使用USB擴充卡等再接上滑鼠的人，YDL也多半抓得到。</p>
-<p>4.安裝類型：此時，YDL要我們選擇安裝後，這一部電腦的用途，共有四個選項：個人桌面、工作站、伺服器以及自訂安裝，由於我是要使用伺服器，所以就直接選擇該項目。※要注意的是其他的套件在後續的步驟會再請我們選擇，所以在這裡，主要就是選擇該系統未來運作時的用途。</p>
-<p>5.選擇磁碟分割方式：共有三個選項：自動分割硬碟、使用 Disk Druid 分割硬碟與Manually partition with pdisk（experts only），建議選取「使用 Disk Druid 分割硬碟」進入下一步：磁碟設定。</p>
-<p>6.磁碟設定：設定分割區這個部分很重要，我多花點筆墨闡述一下。我的情形是二顆硬碟，第一顆原則上不用動到它，第二顆早先是分割於Mac OS所使用的硬碟，在此，就必需將裡面的分割區一一刪除。在我的硬碟列表中，YDL列出sda、sdb二個硬碟，sda不動，sdb內還分為&#x2F;dev&#x2F;sdb1～&#x2F;dev&#x2F;sdb5以及剩餘空間，基本上除了&#x2F;dev&#x2F;sdb1的類型為Apple這一塊無法被刪除，即使想刪也不會在這邊被刪掉外，其餘的，請都給它刪掉吧！刪掉後，就是一堆剩餘空間。緊接著，用新增的方式分配這些整理出來的剩餘空間，在YDL 2.3當中，我記得要劃出10MB的BootLoader、256MB（建議值）的Linux Swap，其餘的可以分為ext2…等初使用硬碟分配方式，在YDL 3.0.1，初使用或者對LInux還不甚了解的人，建議劃分為256MB（建議值）的Swap與以及檔案系統掛載點為”&#x2F;“的ext3二個部分就可以，順序上先劃Swap，其次ext3，而我的分配方式是512MB的Swap，其餘的都給ext3（用「填滿分割區至可獲得的最大值」→個人覺得這句話的翻譯超爛）。</p>
-<p>7.開機管理程式設定：這裡，即使用繁體中文的安裝說明語言，它還是一段英文字，不仔細看就給它跳過去的初使用者，在安裝完就會出狀況，YDL 2.3也有類似的訊息，但是2.3是在安裝最後才出現。到底，它是要做什麼呢？大家都還記得BootX吧！OldWorld的機器，得藉由它進入Linux，而這裡，就是告訴我們，待會兒安裝完，必須設定的系統載入點。以我的情形而言，在上一個步驟中，以ext3的分割區&#x2F;dev&#x2F;sdb3就是安裝完必須設定的載點。這一個步驟非常重要，對於初使用者而言，也是最容易忽略的地方。</p>
-<p>8.防火牆設定：初使用者，請選「中安全性」的系統安全等級，以及使用預設的防火牆設定吧！</p>
-<p>9.額外的語系支援：可以選擇Chinese（Taiwan），但是我比較不建議應用系統預設語言設定為Chinese（Taiwan），覺得這一個版本對中文的部分還沒有完善的支援，但是在此選用有個好處，在開機後的登入畫面中再設定語系，還是可以看得到親切的中文介面以及使用不是很優的中文輸入法。</p>
-<p>10.時區選擇：這個就不用解釋啦！</p>
-<p>11.帳號設定：分二個部分，設定 Root 的密碼，以及增加其他使用者帳號並設定密碼。</p>
-<p>12.套件設定：先是問我們要「接受目前的套件清單」或是「自訂要安裝的套件組」，如果不改變套件，就到下一步，而我，想要自訂套件，所以選擇第二個，安裝程式會把我帶到「選擇套件群組」。</p>
-<p>13.選擇套件群組：分為桌面、應用程式、伺服器、程式開發…等等。硬碟空間夠大，當然都給它選取，不過大部分，大家還是會選用得到的，以我而言，就幾乎把伺服器的部分全選進來。</p>
-<p>14.準備安裝：把所有的安裝光碟準備好吧！</p>
-<p>15.安裝套件中：這裡，要換片時，安裝程式會將光碟跳出，並且請我們放入其他的安裝光碟。</p>
-<p>完成安裝後，重新開機再次來到BootX這邊，請填入正確的Root Device。</p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>如果大家跟著前面幾篇的分享實做，很順利開門，看到黃狗背對著你，那麼，你已經進入圖形化的安裝畫面，稍等個幾秒，Welcome to Yellow Dog Linux幾個字樣就活生生地出現在左上角，請按右下角的Next，進入下一個畫面，接下來的部分多半不會很難，我大致說明一下。</p>
+<h3 id="安裝過程"><a href="#安裝過程" class="headerlink" title="安裝過程"></a>安裝過程</h3><ol>
+<li><p>Language Selection：選「繁體中文」吧，想練英文，或者英文、其他外語程度好的人想怎樣就怎樣吧！這個不會對安裝後有太大的影響。</p>
+</li>
+<li><p>鍵盤設定（Keyboard Configuration）：一般而言，選U.S. English，其他的請找一下，大部分都找得到→對不起，這應該算是廢言。</p>
+</li>
+<li><p>滑鼠設定：大致上，使用蘋果原廠單鍵鼠（Apple Desktop Bus Mouse II）的人，請直接按下一步，其他使用USB擴充卡等再接上滑鼠的人，YDL也多半抓得到。</p>
+</li>
+<li><p>安裝類型：此時，YDL要我們選擇安裝後，這一部電腦的用途，共有四個選項：個人桌面、工作站、伺服器以及自訂安裝，由於我是要使用伺服器，所以就直接選擇該項目。※要注意的是其他的套件在後續的步驟會再請我們選擇，所以在這裡，主要就是選擇該系統未來運作時的用途。</p>
+</li>
+<li><p>選擇磁碟分割方式：共有三個選項：自動分割硬碟、使用 Disk Druid 分割硬碟與Manually partition with pdisk（experts only），建議選取「使用 Disk Druid 分割硬碟」進入下一步：磁碟設定。</p>
+</li>
+<li><p>磁碟設定：設定分割區這個部分很重要，我多花點筆墨闡述一下。我的情形是二顆硬碟，第一顆原則上不用動到它，第二顆早先是分割於Mac OS所使用的硬碟，在此，就必需將裡面的分割區一一刪除。在我的硬碟列表中，YDL列出sda、sdb二個硬碟，sda不動，sdb內還分為&#x2F;dev&#x2F;sdb1～&#x2F;dev&#x2F;sdb5以及剩餘空間，基本上除了&#x2F;dev&#x2F;sdb1的類型為Apple這一塊無法被刪除，即使想刪也不會在這邊被刪掉外，其餘的，請都給它刪掉吧！刪掉後，就是一堆剩餘空間。緊接著，用新增的方式分配這些整理出來的剩餘空間，在YDL 2.3當中，我記得要劃出10MB的BootLoader、256MB（建議值）的Linux Swap，其餘的可以分為ext2…等初使用硬碟分配方式，在YDL 3.0.1，初使用或者對LInux還不甚了解的人，建議劃分為256MB（建議值）的Swap與以及檔案系統掛載點為”&#x2F;“的ext3二個部分就可以，順序上先劃Swap，其次ext3，而我的分配方式是512MB的Swap，其餘的都給ext3（用「填滿分割區至可獲得的最大值」→個人覺得這句話的翻譯超爛）。</p>
+</li>
+<li><p>開機管理程式設定：這裡，即使用繁體中文的安裝說明語言，它還是一段英文字，不仔細看就給它跳過去的初使用者，在安裝完就會出狀況，YDL 2.3也有類似的訊息，但是2.3是在安裝最後才出現。到底，它是要做什麼呢？大家都還記得BootX吧！OldWorld的機器，得藉由它進入Linux，而這裡，就是告訴我們，待會兒安裝完，必須設定的系統載入點。以我的情形而言，在上一個步驟中，以ext3的分割區&#x2F;dev&#x2F;sdb3就是安裝完必須設定的載點。這一個步驟非常重要，對於初使用者而言，也是最容易忽略的地方。</p>
+</li>
+<li><p>防火牆設定：初使用者，請選「中安全性」的系統安全等級，以及使用預設的防火牆設定吧！</p>
+</li>
+<li><p>額外的語系支援：可以選擇Chinese（Taiwan），但是我比較不建議應用系統預設語言設定為Chinese（Taiwan），覺得這一個版本對中文的部分還沒有完善的支援，但是在此選用有個好處，在開機後的登入畫面中再設定語系，還是可以看得到親切的中文介面以及使用不是很優的中文輸入法。</p>
+</li>
+<li><p>時區選擇：這個就不用解釋啦！</p>
+</li>
+<li><p>帳號設定：分二個部分，設定 Root 的密碼，以及增加其他使用者帳號並設定密碼。</p>
+</li>
+<li><p>套件設定：先是問我們要「接受目前的套件清單」或是「自訂要安裝的套件組」，如果不改變套件，就到下一步，而我，想要自訂套件，所以選擇第二個，安裝程式會把我帶到「選擇套件群組」。</p>
+</li>
+<li><p>選擇套件群組：分為桌面、應用程式、伺服器、程式開發…等等。硬碟空間夠大，當然都給它選取，不過大部分，大家還是會選用得到的，以我而言，就幾乎把伺服器的部分全選進來。</p>
+</li>
+<li><p>準備安裝：把所有的安裝光碟準備好吧！</p>
+</li>
+<li><p>安裝套件中：這裡，要換片時，安裝程式會將光碟跳出，並且請我們放入其他的安裝光碟。</p>
+</li>
+</ol>
+<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><p>完成安裝後，重新開機再次來到BootX這邊，請填入正確的Root Device。</p>
 <p>一切順利的話，終於，進入Yellow Dog Linux的世界，在老Mac上有新的感受與發現。</p>
 
     </div>
@@ -367,14 +385,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">210k</span>
+    <span title="總字數">211k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:46</span>
+    <span title="所需總閱讀時間">8:47</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動
