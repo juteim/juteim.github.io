@@ -43,7 +43,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-14.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-01.webp">
 <meta property="article:published_time" content="2023-09-22T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-05T03:13:22.068Z">
+<meta property="article:modified_time" content="2026-12-06T04:28:01.218Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="debian">
 <meta property="article:tag" content="fcitx5">
@@ -312,11 +312,10 @@
     
     <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>本編文章，主要是紀錄 Fcitx 5 搭配中文輸入法（含嘸蝦米輸入法）的服用過程。<br><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-01.webp"></p>
 <h3 id="安裝過程"><a href="#安裝過程" class="headerlink" title="安裝過程"></a>安裝過程</h3><ol>
-<li>先下指定安裝 Fcitx 5（含嘸蝦米輸入法的表格檔），並且將系統的輸入法框架設定為 Fcitx 5。</li>
-</ol>
+<li><p>先下指定安裝 Fcitx 5（含嘸蝦米輸入法的表格檔），並且將系統的輸入法框架設定為 Fcitx 5。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">sudo apt install fcitx5*</span><br><span class="line">wget https://eu.mirror.archlinuxarm.org/aarch64/extra/fcitx5-table-extra-5.1.0-1-any.pkg.tar.xz</span><br><span class="line">//小提醒：這個下載的連結網址可能隨版本更新及任何原因而改變，</span><br><span class="line">//因此，建議下指令前，先到 pkgs.org 搜尋與確認下載連結的網址。</span><br><span class="line"></span><br><span class="line">tar xvf fcitx5-table-extra-5.1.0-1-any.pkg.tar.xz</span><br><span class="line">sudo cp -r usr/share /usr/</span><br><span class="line">im-config -n fcitx5</span><br><span class="line">reboot</span><br></pre></td></tr></table></figure>
 <p><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-02.webp"><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-03.webp"><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-04.webp"><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-05.webp"><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-06.webp"><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-07.webp"></p>
-<ol start="2">
+</li>
 <li><p>重新啟動後，整個桌面環境的下右下角，工作列會出現一個小鍵盤，點右鍵開啟選單後，再點「設定」，進入設定畫面，將嘸蝦米輸入法新增進來。<br><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-08.webp"><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-09.webp"><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-10.webp"><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-11.webp"></p>
 </li>
 <li><p>完成設定後，就可以同時享用新酷音輸入法與嘸蝦米輸入法。<br><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-12.webp"><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-13.webp"><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-14.webp"><img src="/pics/linux/2023-09-22-install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5-01.webp"></p>
@@ -341,13 +340,13 @@
 
     <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/linux/" rel="tag"># linux</a>
+              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/ibus/" rel="tag"># ibus</a>
               <a href="/tags/fcitx5-table-extra/" rel="tag"># fcitx5-table-extra</a>
+              <a href="/tags/fcitx5/" rel="tag"># fcitx5</a>
               <a href="/tags/ubuntu/" rel="tag"># ubuntu</a>
               <a href="/tags/debian/" rel="tag"># debian</a>
-              <a href="/tags/fcitx5/" rel="tag"># fcitx5</a>
               <a href="/tags/linuxlite/" rel="tag"># linuxlite</a>
           </div>
 
@@ -400,14 +399,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">212k</span>
+    <span title="總字數">213k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:50</span>
+    <span title="所需總閱讀時間">8:52</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

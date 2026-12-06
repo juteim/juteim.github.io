@@ -33,7 +33,7 @@
 <meta property="og:image" content="https://jute.im/pics/github/2026-10-03-upgrade-next-version-to-8-29-0-feat-claude/upgrade-next-version-to-8-29-0-feat-claude-04.webp">
 <meta property="og:image" content="https://jute.im/pics/github/2026-10-03-upgrade-next-version-to-8-29-0-feat-claude/upgrade-next-version-to-8-29-0-feat-claude-05.webp">
 <meta property="article:published_time" content="2026-10-03T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-06T00:58:52.980Z">
+<meta property="article:modified_time" content="2026-12-06T04:28:02.130Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="github">
 <meta property="article:tag" content="hexo">
@@ -298,21 +298,16 @@
     <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>忘了多久之前，只要幫 <a href="/">jute.im</a> 推送更新文章，就會跳出錯誤訊息，由於沒有影響部落格運作，我就一直擺著沒有處理。<img src="/pics/github/2026-10-03-upgrade-next-version-to-8-29-0-feat-claude/upgrade-next-version-to-8-29-0-feat-claude-01.webp">中秋節連續幾天的假期，終於讓我提起勁來處理。</p>
 <h3 id="更新過程"><a href="#更新過程" class="headerlink" title="更新過程"></a>更新過程</h3><h4 id="問題診斷"><a href="#問題診斷" class="headerlink" title="問題診斷"></a>問題診斷</h4><p><img src="/pics/github/2026-10-03-upgrade-next-version-to-8-29-0-feat-claude/upgrade-next-version-to-8-29-0-feat-claude-02.webp"></p>
 <ol>
-<li>首先是把下列的錯誤訊息丟給 Google。</li>
-</ol>
+<li><p>首先是把下列的錯誤訊息丟給 Google。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">(node:34512)[DEP0169] DeprecationWarning: url.parse() behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for url.parse() vulnerabilities.</span><br><span class="line">(Use node --trace-deprecation ... to show where the warning was created)</span><br></pre></td></tr></table></figure>
-
-<ol start="2">
+</li>
 <li><p>Google 丟出來的資料中，有一筆訊息（如下），對我來說比較易讀易懂，有興趣的伙伴可以走傳送門：<a target="_blank" rel="noopener" href="https://nodejs.cn/api/v22/deprecations/dep0169_url_parse.html">DEP0169：不安全的 url.parse() | Node.js API 文档</a>。<br><code>url.parse() 的行为不标准且容易出错，这可能带来安全隐患。请改用 WHATWG URL API。url.parse() 的漏洞不会发布 CVE。</code><br><img src="/pics/github/2026-10-03-upgrade-next-version-to-8-29-0-feat-claude/upgrade-next-version-to-8-29-0-feat-claude-03.webp"></p>
 </li>
 <li><p>之前，我就卡關在這裡，對錯誤訊息建議 <code>Use node --trace-deprecation ... to show where the warning was created</code> 似懂非懂的，原因是我試著用 Google 挖出來的資訊比較片段，加上我的英文閱讀能力不足，導致翻找出來的訊息，最終在我眼前似乎只能用「破碎」形容。但，時代不同，現在可以問 AI，於是乎接下來的步驟，我便請教最近開始接觸的 AI：Claude。</p>
 </li>
 <li><p>我把同樣的錯誤訊息丟給 Claude 後，順著 Claude 回應的建議，先在 PowerShell 下一道指令：<code>$env:NODE_OPTIONS=&quot;--trace-deprecation&quot;; npx hexo deploy</code>（同樣的指令，在 CMD 下則是：<code>set &quot;NODE_OPTIONS=--trace-deprecation&quot; &amp;&amp; npx hexo deploy</code>）後，在我的終端機畫面跳出下列訊息。</p>
-</li>
-</ol>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line">(node:35008) [DEP0169] DeprecationWarning: url.parse() behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for url.parse() vulnerabilities.</span><br><span class="line">at Object.urlParse [as parse] (node:url:137:13)</span><br><span class="line">at Object.&lt;anonymous&gt; (D:\juteim\themes\next\scripts\helpers\next-config.js:14:21)</span><br><span class="line">at Object.callWrap (D:\juteim\node_modules\nunjucks\src\runtime.js:217:14)</span><br><span class="line">at Template.root [as rootRenderFunc] (eval at _compile (D:\juteim\node_modules\nunjucks\src\environment.js:527:18), &lt;anonymous&gt;:138:67)</span><br><span class="line">at Template.render (D:\juteim\node_modules\nunjucks\src\environment.js:454:10)</span><br><span class="line">at D:\juteim\themes\next\scripts\renderer.js:32:29</span><br><span class="line">at _View._compiledSync (D:\juteim\node_modules\hexo\dist\theme\view.js:117:32)</span><br><span class="line">at _View.renderSync (D:\juteim\node_modules\hexo\dist\theme\view.js:55:29)</span><br><span class="line">at D:\juteim\node_modules\hexo\dist\plugins\helper\partial.js:25:56</span><br><span class="line">at Cache.apply (D:\juteim\node_modules\hexo\node_modules\hexo-util\dist\cache.js:22:21)</span><br><span class="line">at Object.fragmentCache (D:\juteim\node_modules\hexo\dist\plugins\helper\fragment_cache.js:9:26)</span><br><span class="line">at Object.partial (D:\juteim\node_modules\hexo\dist\plugins\helper\partial.js:25:21)</span><br><span class="line">at Object.callWrap (D:\juteim\node_modules\nunjucks\src\runtime.js:217:14)</span><br><span class="line">at Template.root [as rootRenderFunc] (eval at _compile (D:\juteim\node_modules\nunjucks\src\environment.js:527:18), &lt;anonymous&gt;:12:66)</span><br><span class="line">at eval (eval at _compile (D:\juteim\node_modules\nunjucks\src\environment.js:527:18), &lt;anonymous&gt;:39:16)</span><br><span class="line">at eval (eval at _compile (D:\juteim\node_modules\nunjucks\src\environment.js:527:18), &lt;anonymous&gt;:34:46)</span><br></pre></td></tr></table></figure>
-
-<ol start="5">
+</li>
 <li><p>再把上面的錯誤訊息丟給 Claude，Claude 便說：從以上的訊息來看，應該跟 <code>themes\next\scripts\helpers\next-config.js</code>有關，而且問題出在 <code>themes\next\scripts\helpers\next-config.js</code> 的第 14 行。同時，建議我改掉第 14 行的寫法，或是直接更新 NexT。</p>
 </li>
 <li><p>雖然，Claude 的建議中，表示「升級到 NexT 8.x（長期，需要半天到一天）」，但，我考慮之後，最終還是決定更新 NexT。<br>（1）因為，之前雖然像瞎子摸象一樣，亂抓問題，但是，我記得當時曾試著更新過 NexT，更新後錯誤訊息便不存在，只是，更新後我找不到更新的痕跡，也不知道原來從舊版 NexT（7.x 以前）升級到新版 NexT 8.x，算是重大變化，搞不定設定檔與 Google Adsense 後，就決定暫時讓舊版 NexT（7.x 以前）先頂著。<br>（2）重點是 Claude 能夠診斷出問題，大大提升我的信賴感，讓我認為有機會跨過這次的升級門檻。</p>
@@ -338,16 +333,11 @@
 <li><p>Claude 跟我說「在 <code>_config.next.yml</code> 啟用自訂檔案」，所以，我先打開部落格根目錄的 <code>_config.next.yml</code>，找到 <code>custom_file_path</code>，取消註解需要的項目，我取消註解的項目是 <code>head: source/_data/head.njk</code> 與 <code>sidebar: source/_data/sidebar.njk</code>。<img src="/pics/github/2026-10-03-upgrade-next-version-to-8-29-0-feat-claude/upgrade-next-version-to-8-29-0-feat-claude-05.webp"></p>
 </li>
 <li><p>建立 <code>source\_data\head.njk</code>，寫入以下內容。<br>※<code>client</code> 等號右邊的 <code>ca-pub-</code> 後面換成我自己的 ID。</p>
-</li>
-</ol>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">&lt;script async src=&quot;https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234567890123456&quot; crossorigin=&quot;anonymous&quot;&gt;&lt;/script&gt;</span><br></pre></td></tr></table></figure>
-
-<ol start="3">
-<li>建立 <code>source\_data\sidebar.njk</code>，寫入以下內容。<br>（1）<code>data-ad-client</code> 那一行等號右邊的 <code>ca-pub-</code> 後面換成我自己的 ID。<br>（2）<code>data-ad-slot</code> 那一行等號右邊也是填入我自己的號碼。</li>
-</ol>
+</li>
+<li><p>建立 <code>source\_data\sidebar.njk</code>，寫入以下內容。<br>（1）<code>data-ad-client</code> 那一行等號右邊的 <code>ca-pub-</code> 後面換成我自己的 ID。<br>（2）<code>data-ad-slot</code> 那一行等號右邊也是填入我自己的號碼。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">&lt;div class=&quot;sidebar-inner&quot; style=&quot;margin-top: 12px;&quot;&gt;</span><br><span class="line">  &lt;ins class=&quot;adsbygoogle&quot;</span><br><span class="line">       style=&quot;display:block&quot;</span><br><span class="line">       data-ad-client=&quot;ca-pub-1234567890123456&quot;</span><br><span class="line">       data-ad-slot=&quot;1234567890&quot;</span><br><span class="line">       data-ad-format=&quot;auto&quot;</span><br><span class="line">       data-full-width-responsive=&quot;true&quot;&gt;&lt;/ins&gt;</span><br><span class="line">  &lt;script data-pjax&gt;(adsbygoogle = window.adsbygoogle || []).push(&#123;&#125;);&lt;/script&gt;</span><br><span class="line">&lt;/div&gt;</span><br></pre></td></tr></table></figure>
-
-<ol start="4">
+</li>
 <li><p>接著，確認 ads.txt 還在。</p>
 </li>
 <li><p>另外，Claude 建議我「特別注意：PJAX」，原因是「NexT 8 有 pjax 選項，開啟後點擊站內連結時只會替換頁面內容，不會整頁重新載入。這會導致一個很常見的狀況：第一頁有廣告，點到其他文章就沒了，因為廣告的程式碼不會再執行一次。」而最省事的處理方式，就是在 <code>_config.next.yml</code> 讓 <code>pjax: false</code>。</p>
@@ -426,14 +416,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">212k</span>
+    <span title="總字數">213k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:50</span>
+    <span title="所需總閱讀時間">8:52</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動
