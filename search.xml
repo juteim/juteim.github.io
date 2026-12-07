@@ -11804,7 +11804,7 @@ gdb -v
     <content><![CDATA[<p><img src="/pics/apple/2006-07-16-ubuntu-linux-live-cd-on-imac-g4/ubuntu-linux-live-cd-on-imac-g4-01.webp"></p>
 <p>老機器拿來玩 Linux？</p>
 <p>現在，Ubuntu Linux-Live CD，可以讓 Mac User 在不影響原本主機系統的前提下，把玩 Linux。</p>
-<p>只是，我在 iMac G4 試了一下，發現X Window 讓 LCD 亮到一個極點，讓 LCD 多了幾個壞點。</p>
+<p>只是，我在 iMac G4 試了一下，發現 X Window 會讓 LCD 亮到一個極點，LCD 因此增加幾個壞點。</p>
 <p>所以，我建議找其他的老機器嘗試。</p>
 <p>※這篇文章，真的是沒什麼重點，哈哈哈。</p>
 ]]></content>
