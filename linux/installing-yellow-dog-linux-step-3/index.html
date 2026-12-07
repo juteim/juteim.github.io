@@ -20,16 +20,17 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="前言一直沒有把時間空出來，將YDL的安裝分享後續的部分貼出，真是的。按照之前的步驟完成相關的安裝、設定，很多人在開機時就一定會多出一個BootX的畫面，或許，已經有一些人摸索出關鍵在那裡了。如果還不是很清楚的，不妨參考下最步驟試看看。">
+    <meta name="description" content="前言按照之前的步驟完成相關的安裝、設定，很多人在開機時就一定會多出一個 BootX 的畫面。或許，已經有一些人摸索出關鍵在那裡了。如果還不是很清楚的，不妨參考下最步驟試看看。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="安裝 Yellow Dog Linux - 第 3 步">
 <meta property="og:url" content="https://jute.im/linux/installing-yellow-dog-linux-step-3/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="前言一直沒有把時間空出來，將YDL的安裝分享後續的部分貼出，真是的。按照之前的步驟完成相關的安裝、設定，很多人在開機時就一定會多出一個BootX的畫面，或許，已經有一些人摸索出關鍵在那裡了。如果還不是很清楚的，不妨參考下最步驟試看看。">
+<meta property="og:description" content="前言按照之前的步驟完成相關的安裝、設定，很多人在開機時就一定會多出一個 BootX 的畫面。或許，已經有一些人摸索出關鍵在那裡了。如果還不是很清楚的，不妨參考下最步驟試看看。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/linux/2005-07-17-installing-yellow-dog-linux-step-3/installing-yellow-dog-linux-step-3-01.gif">
+<meta property="og:image" content="https://jute.im/pics/linux/2005-07-17-installing-yellow-dog-linux-step-3/installing-yellow-dog-linux-step-3-02.gif">
 <meta property="article:published_time" content="2005-07-17T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-06T14:29:27.390Z">
+<meta property="article:modified_time" content="2026-12-07T05:33:38.276Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="linux">
 <meta name="twitter:card" content="summary">
@@ -164,7 +165,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">安裝過程</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">安裝過程</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">3.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -272,7 +273,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>344</span>
+      <span>368</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -289,14 +290,27 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>一直沒有把時間空出來，將YDL的安裝分享後續的部分貼出，真是的。按照之前的步驟完成相關的安裝、設定，很多人在開機時就一定會多出一個BootX的畫面，或許，已經有一些人摸索出關鍵在那裡了。如果還不是很清楚的，不妨參考下最步驟試看看。</p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>按照之前的步驟完成相關的安裝、設定，很多人在開機時就一定會多出一個 BootX 的畫面。<img src="/pics/linux/2005-07-17-installing-yellow-dog-linux-step-3/installing-yellow-dog-linux-step-3-01.gif">或許，已經有一些人摸索出關鍵在那裡了。如果還不是很清楚的，不妨參考下最步驟試看看。</p>
 <h3 id="安裝過程"><a href="#安裝過程" class="headerlink" title="安裝過程"></a>安裝過程</h3><ol>
-<li><p>請先將YDL 3.0.1安裝光碟Disc One放入，然後，請選取適當的Kernel，建議選擇vmlinux-2.4.22-2fBOOT這一項。</p>
+<li><p>請先將 YDL 3.0.1 安裝光碟 Disc One 放入，然後，請選取適當的 Kernel，建議選擇 vmlinux-2.4.22-2fBOOT 這一項。</p>
 </li>
-<li><p>再來，按下”Options…”這個按鈕，按下後會出現對話方塊，在這裡，Use specified RAM Disk這一項在一開始應該是未勾選的狀態，請勾選之。<img src="/pics/linux/2005-07-17-installing-yellow-dog-linux-step-3/installing-yellow-dog-linux-step-3-01.gif"></p>
-<p>至於下面那一行：”OS 8:System Folder:ramdisk.image.gz”，原則上是可以不用管它，記得在YDL2.3那個版本，還需要自己去找尋ramdisk.image.gz的路徑，但是從YDL 3.0.1開始，BootX自己就先選好，應該不需要再去動到它，除非把ramdisk.image.gz放到System Folder以外的地方去，不然應該到這裡還是OK的。</p>
+<li><p>再來，按下 “Options…” 這個按鈕，按下後會出現對話方塊，在這裡，請勾選 Use specified RAM Disk（這一項在一開始應該是未勾選的狀態）。<img src="/pics/linux/2005-07-17-installing-yellow-dog-linux-step-3/installing-yellow-dog-linux-step-3-02.gif"></p>
 </li>
-<li><p>選完，按下Linux，稍等數秒，就會進入白字黑底的世界，離開這個黑與白的世界之前，YDL會出現找尋顯卡等訊息，接下來沒有意外的話，就是會看到一個黑色的”<strong>╳</strong>“擺在螢幕中間。</p>
+<li><p>至於下面那一行：”OS 8:System Folder:ramdisk.image.gz”，原則上是可以不用管它，記得在 YDL2.3 那個版本，還需要自己去找尋 ramdisk.image.gz 的路徑，但是從 YDL 3.0.1 開始，BootX 自己就先選好，應該不需要再去動到它，除非把 ramdisk.image.gz 放到 System Folder 以外的地方去，不然應該到這裡還是 OK 的。</p>
+</li>
+<li><p>選完，按下 Linux，稍等數秒，就會進入白字黑底的世界，離開這個黑與白的世界之前，YDL 會出現找尋顯卡等訊息，接下來沒有意外的話，就是會看到一個黑色的 “<strong>╳</strong>“ 擺在螢幕中間。</p>
+</li>
+</ol>
+<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
+<li><p>抱歉，這是遲來的 YDL 安裝分享。</p>
+</li>
+<li><p><a href="/linux/installing-yellow-dog-linux-step-1/">安裝 Yellow Dog Linux - 第 1 步</a></p>
+</li>
+<li><p><a href="/linux/installing-yellow-dog-linux-step-2/">安裝 Yellow Dog Linux - 第 2 步</a></p>
+</li>
+<li><p><a href="/linux/installing-yellow-dog-linux-step-3/">安裝 Yellow Dog Linux - 第 3 步</a></p>
+</li>
+<li><p><a href="/linux/installing-yellow-dog-linux-step-4/">安裝 Yellow Dog Linux - 第 4 步</a></p>
 </li>
 </ol>
 
@@ -367,7 +381,7 @@
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:24</span>
+    <span title="所需總閱讀時間">8:25</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

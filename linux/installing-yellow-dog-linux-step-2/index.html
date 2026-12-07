@@ -20,12 +20,12 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="前言YDL 2.3的系統光碟一張，3.0.1則有三張，基本上這二個版本的安裝在一開始大同小異，這邊，要舉的例子是YDL 3.0.1的安裝過程，2.3的部分未來有時間，我會再把相關資料貼上來。">
+    <meta name="description" content="前言今天要分享的是走到 YDL 的大門口的前置作業。※這邊，分享的是 YDL 3.0.1 的安裝過程。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="安裝 Yellow Dog Linux - 第 2 步">
 <meta property="og:url" content="https://jute.im/linux/installing-yellow-dog-linux-step-2/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="前言YDL 2.3的系統光碟一張，3.0.1則有三張，基本上這二個版本的安裝在一開始大同小異，這邊，要舉的例子是YDL 3.0.1的安裝過程，2.3的部分未來有時間，我會再把相關資料貼上來。">
+<meta property="og:description" content="前言今天要分享的是走到 YDL 的大門口的前置作業。※這邊，分享的是 YDL 3.0.1 的安裝過程。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-01.gif">
 <meta property="og:image" content="https://jute.im/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-02.gif">
@@ -33,7 +33,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-04.gif">
 <meta property="og:image" content="https://jute.im/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-05.gif">
 <meta property="article:published_time" content="2005-06-19T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-06T14:29:27.323Z">
+<meta property="article:modified_time" content="2026-12-07T05:26:21.126Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="linux">
 <meta name="twitter:card" content="summary">
@@ -168,7 +168,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">安裝過程</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">安裝過程</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">3.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -276,7 +276,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>387</span>
+      <span>395</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -293,19 +293,33 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>YDL 2.3的系統光碟一張，3.0.1則有三張，基本上這二個版本的安裝在一開始大同小異，這邊，要舉的例子是YDL 3.0.1的安裝過程，2.3的部分未來有時間，我會再把相關資料貼上來。<img src="/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-01.gif"></p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>今天要分享的是走到 YDL 的大門口的前置作業。<img src="/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-01.gif">※這邊，分享的是 YDL 3.0.1 的安裝過程。</p>
 <h3 id="安裝過程"><a href="#安裝過程" class="headerlink" title="安裝過程"></a>安裝過程</h3><ol>
-<li><p>燒錄YDL的光碟ISO檔前，細心的建議是先驗證MD5檢查碼，這個部分我很少在做，～懶（<em>０</em>），而且目前燒出來的光碟也沒有什麼問題。…燒完光碟ISO檔，請將Disc one光碟置入，在桌面上會出現光碟圖示。開啟後，會看到以下的檔案夾內容。<img src="/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-02.gif"></p>
+<li><p>燒錄 YDL 的光碟 ISO 檔前，細心的建議是先驗證 MD5 檢查碼。</p>
 </li>
-<li><p>最主要的步驟就在boot與images二個資料夾。而且，首先要先解開BootX_1.2.2.sit。<img src="/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-03.gif"></p>
+<li><p>燒完光碟 ISO 檔，請將 Disc one 光碟置入，在桌面上會出現光碟圖示。開啟後，會看到以下的檔案夾內容。<img src="/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-02.gif"></p>
 </li>
-<li><p>接下來的部分，就是把BootX App、．BootX Extension與Linux Kernels拖放到System Folder，BootX App與．BootX Extension分別會被擺到Control Panels與Extensions二個資料夾裡。<img src="/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-04.gif"> 如果沒有，請手動將它們擺放到正確的資料夾。Linux Kernels就在System Folder底下，不需要再調整。</p>
+<li><p>最主要的步驟就在 boot 與 images 二個資料夾。而且，首先要先解開 BootX_1.2.2.sit。<img src="/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-03.gif"></p>
 </li>
-<li><p>然後，將vmlinux-2.4.22-2f、vmlinux-2.4.22-2fBOOT二個檔案放到方才被丟到System Folder的Linux Kernels裡面，還有一個非常重要的ramdisk.image.gz請放到System Folder內。</p>
+<li><p>接下來的部分，就是把 BootX App、．BootX Extension 與 Linux Kernels 拖放到 System Folder，BootX App 與 ．BootX Extension 分別會被擺到 Control Panels 與 Extensions 二個資料夾裡。<img src="/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-04.gif"> 如果沒有，請手動將它們擺放到正確的資料夾。Linux Kernels 就在 System Folder 底下，不需要再調整。</p>
+</li>
+<li><p>然後，將 vmlinux-2.4.22-2f、vmlinux-2.4.22-2fBOOT 二個檔案放到方才被丟到 System Folder 的 Linux Kernels 裡面，還有一個非常重要的 ramdisk.image.gz 請放到 System Folder 內。</p>
 </li>
 <li><p>建議再檢查一下所有檔案的位置是否正確。<br>（1）System Folder：Linux Kernels、ramdisk.image.gz<br>（2）Linux Kernels：vmlinux-2.4.22-2f、vmlinux-2.4.22-2fBOOT<br>（3）Control Panels：BootX App<br>（4）Extensions：．BootX Extension</p>
 </li>
-<li><p>最後，重新開機後，我們就已經到了YDL的大門口，BootX App的部分，就擺到下個篇章再說明。<img src="/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-05.gif"></p>
+<li><p>最後，重新開機後，我們就已經到了 YDL 的大門口，BootX App 的部分，就擺到下個篇章再說明。<img src="/pics/linux/2005-06-19-installing-yellow-dog-linux-step-2/installing-yellow-dog-linux-step-2-05.gif"></p>
+</li>
+</ol>
+<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
+<li><p>YDL 2.3 的系統光碟 1 張，3.0.1 則有 3 張，基本上這二個版本的安裝在一開始大同小異。</p>
+</li>
+<li><p><a href="/linux/installing-yellow-dog-linux-step-1/">安裝 Yellow Dog Linux - 第 1 步</a></p>
+</li>
+<li><p><a href="/linux/installing-yellow-dog-linux-step-2/">安裝 Yellow Dog Linux - 第 2 步</a></p>
+</li>
+<li><p><a href="/linux/installing-yellow-dog-linux-step-3/">安裝 Yellow Dog Linux - 第 3 步</a></p>
+</li>
+<li><p><a href="/linux/installing-yellow-dog-linux-step-4/">安裝 Yellow Dog Linux - 第 4 步</a></p>
 </li>
 </ol>
 
@@ -376,7 +390,7 @@
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">8:24</span>
+    <span title="所需總閱讀時間">8:25</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動
