@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://jute.im/linux/installing-fedora-core-4-ppc/</loc>
+    
+    <lastmod>2026-12-07</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/linux/installing-yellow-dog-linux-step-3/</loc>
     
     <lastmod>2026-12-07</lastmod>
@@ -120,15 +129,6 @@
   
   <url>
     <loc>https://jute.im/windows/ie-tab/</loc>
-    
-    <lastmod>2026-12-06</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/linux/installing-fedora-core-4-ppc/</loc>
     
     <lastmod>2026-12-06</lastmod>
     

@@ -5039,17 +5039,26 @@
   <entry>
     <title>安裝 Fedora Core 4 PPC</title>
     <url>/linux/installing-fedora-core-4-ppc/</url>
-    <content><![CDATA[<p>以下是我的安裝過程：</p>
+    <content><![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Fedora Core 4 PPC 是 Fedora 專案於 2005-06-13 釋出的版本，也是 Fedora 首度正式支援 PowerPC 架構的發行版。</p>
+<h3 id="安裝過程"><a href="#安裝過程" class="headerlink" title="安裝過程"></a>安裝過程</h3><p>以下是我的安裝過程：</p>
 <ol>
-<li><p>安裝光碟用吐司燒吧！我下的是CD版。</p>
+<li><p>安裝光碟用吐司燒吧！我載下來的是 CD 版。</p>
 </li>
-<li><p>光碟開機後，進入圖形化安裝介面前，執行linux resolution&#x3D;1024X768，我裝的機子是iMac G4 700。</p>
+<li><p>光碟開機後，進入圖形化安裝介面前，執行 linux resolution&#x3D;1024X768，我裝的機子是 iMac G4 700。</p>
 </li>
-<li><p>安裝時間不用太久，約半個小時至一個小時，視安裝元件多寡，我用自訂安裝，大致上跟Workstation的元件接近，只是又加了點Server的東西。</p>
+<li><p>安裝時間不用太久，約半個小時至一個小時，視安裝元件多寡，我用自訂安裝，大致上跟 Workstation 的元件接近，只是又加了點 Server 的東西。</p>
 </li>
 </ol>
-<p>好像就這樣吧！覺得速度還挺快的，一下子就搞定。</p>
-<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><p>※若要Multi OS，最好先用Disk Untiity來重新規劃硬碟，裝完OS X再裝Fedora，然後用Disk Druid劃分至少三個部分：Apple Bootstrap、swap、ext3。</p>
+<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
+<li><p>初學 Linux，就先這樣吧！覺得速度還挺快的，一下子就搞定。</p>
+</li>
+<li><p>若要 Multi OS，最好先用 Disk Untiity 來重新規劃硬碟，裝完 OS X 再裝 Fedora，然後用 Disk Druid 劃分至少三個部分：Apple Bootstrap、swap、ext3。</p>
+</li>
+<li><p><a href="https://fedoraproject.org/wiki/PaulNasrat">PaulNasrat - Fedora Project Wiki</a></p>
+</li>
+<li><p><a href="https://lwn.net/Articles/119500/">Fedora Core 4 plans announced [LWN.net]</a></p>
+</li>
+</ol>
 ]]></content>
       <categories>
         <category>linux</category>
