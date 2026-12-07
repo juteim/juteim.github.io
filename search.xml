@@ -6174,7 +6174,8 @@ gdb -v
       </categories>
       <tags>
         <tag>linux</tag>
-        <tag>fedora</tag>
+        <tag>apple</tag>
+        <tag>mac</tag>
       </tags>
   </entry>
   <entry>
@@ -6217,6 +6218,8 @@ gdb -v
       </categories>
       <tags>
         <tag>linux</tag>
+        <tag>apple</tag>
+        <tag>mac</tag>
       </tags>
   </entry>
   <entry>
@@ -6252,6 +6255,8 @@ gdb -v
       </categories>
       <tags>
         <tag>linux</tag>
+        <tag>apple</tag>
+        <tag>mac</tag>
       </tags>
   </entry>
   <entry>
@@ -6313,6 +6318,7 @@ gdb -v
       <tags>
         <tag>linux</tag>
         <tag>apple</tag>
+        <tag>mac</tag>
       </tags>
   </entry>
   <entry>
