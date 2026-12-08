@@ -20,16 +20,16 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="可以搜尋站內文章，或許能找到您要的內容。 也可以回到首頁，繼續瀏覽本站。">
+    <meta name="description" content="可以搜尋站內文章，或許能找到您要的內容。 也可以回到首頁，繼續瀏覽本站。    &#x2F;&#x2F; 分頁不存在時（例如 &#x2F;tags&#x2F;ubuntu&#x2F;page&#x2F;7&#x2F;），轉到該列表的第一頁 (function () {   var m &#x3D; location.pathname.match(&#x2F;^(.*\&#x2F;)page\&#x2F;\d+\&#x2F;?$&#x2F;);   if (m) location.replace(m[1]); })()">
 <meta property="og:type" content="website">
 <meta property="og:title" content="找不到符合條件的頁面">
 <meta property="og:url" content="https://jute.im/404.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="可以搜尋站內文章，或許能找到您要的內容。 也可以回到首頁，繼續瀏覽本站。">
+<meta property="og:description" content="可以搜尋站內文章，或許能找到您要的內容。 也可以回到首頁，繼續瀏覽本站。    &#x2F;&#x2F; 分頁不存在時（例如 &#x2F;tags&#x2F;ubuntu&#x2F;page&#x2F;7&#x2F;），轉到該列表的第一頁 (function () {   var m &#x3D; location.pathname.match(&#x2F;^(.*\&#x2F;)page\&#x2F;\d+\&#x2F;?$&#x2F;);   if (m) location.replace(m[1]); })()">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/images/juteim-logo.webp">
 <meta property="article:published_time" content="2023-09-11T09:50:50.000Z">
-<meta property="article:modified_time" content="2026-12-05T07:46:20.062Z">
+<meta property="article:modified_time" content="2026-12-08T05:05:55.575Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://jute.im/images/juteim-logo.webp">
@@ -229,6 +229,14 @@
 <p>可以<a class="popup-trigger" role="button">搜尋站內文章</a>，或許能找到您要的內容。</p>
 <p>也可以回到<a href="/">首頁</a>，繼續瀏覽本站。</p>
 </div>
+
+<script>
+// 分頁不存在時（例如 /tags/ubuntu/page/7/），轉到該列表的第一頁
+(function () {
+  var m = location.pathname.match(/^(.*\/)page\/\d+\/?$/);
+  if (m) location.replace(m[1]);
+})();
+</script>
 
       </div>
       
