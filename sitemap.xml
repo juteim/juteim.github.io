@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://jute.im/linux/using-linux-lite-6-2-for-3-days/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/windows/google-toolbar-5-for-ie/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/boshiamy/boshiamy-pro-android-version-3-1-2/</loc>
     
     <lastmod>2026-12-08</lastmod>
@@ -291,15 +309,6 @@
   
   <url>
     <loc>https://jute.im/windows/google-toolbar-6-for-ie/</loc>
-    
-    <lastmod>2026-12-06</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/windows/google-toolbar-5-for-ie/</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -1272,15 +1281,6 @@
   
   <url>
     <loc>https://jute.im/boshiamy/zorin-os-16-3-core-and-boshiamy/</loc>
-    
-    <lastmod>2026-12-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/linux/using-linux-lite-6-2-for-3-days/</loc>
     
     <lastmod>2026-12-05</lastmod>
     

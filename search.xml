@@ -3424,16 +3424,17 @@
 <ol>
 <li><p>下載頁面：試用的第 5 版實際上於 2007 年底已然釋出，只是當時仍沒有繁體中文介面。</p>
 </li>
-<li><p>安裝完成：由於前面幾個版本的升級，我並沒有明顯感受到任何差別，對於第 5 版的試用自然就延續之前的感覺，安裝後發現介面視覺上稍有不同，個人是覺得按鈕有較為精緻化，功能也被增強，有些按鈕按下後會以下拉方式呈現功能，不一定會帶到該功能的頁面，有興趣的伙伴可以試試 <strong>Youtube</strong> 與 <strong>翻譯</strong> 這 2 個按鈕。</p>
+<li><p>安裝完成：由於前面幾個版本的升級，我並沒有明顯感受到任何差別，對於第 5 版的試用自然就延續之前的感覺，安裝後發現介面視覺上稍有不同，個人是覺得按鈕有較為精緻化，功能也被增強，有些按鈕按下後會以下拉方式呈現功能，不一定會帶到該功能的頁面，有興趣的伙伴可以試試【Youtube】與【翻譯】這 2 個按鈕。</p>
 </li>
-<li><p>說明頁面：隨意地去晃晃的，整個都是繁體中文，我特別去看一下<strong>自動填入</strong>的說明，這一個版本有些改良，信用卡的部分還有密碼鎖住。基於安全的考量，我決定不去使用它。</p>
+<li><p>說明頁面：隨意地去晃晃的，整個都是繁體中文，我特別去看一下「自動填入」的說明，這一個版本有些改良，信用卡的部分還有密碼鎖住。基於安全的考量，我決定不去使用它。</p>
 </li>
 <li><p>按鈕：我最倚賴的功能之一，新增之後會閃 3 秒的黃燈，免得使用者也不知自己做了什麼事。</p>
 </li>
 <li><p>設定介面：跟前面的版本明顯不同，華麗的外表下，有更詳盡的設定選項。</p>
 </li>
 </ol>
-<p>除此之外，我還注意到<strong>書籤</strong>與<strong>記事本</strong>這二種功能無論是使用或是管理都被整合在同一介面裡，如此一來可能會促使我多去接觸<strong>記事本</strong>嚕！最後，使用 Google Toolbar 5 for IE 一週以來，程式顯得相當穩定，走得慢的 ie7<sup><a id="footnote-ref-1" href="#footnote-1" data-footnote-ref aria-describedby="footnote-label">1</a></sup>並沒有被 Google Toolbar 5 for IE 壓跨。仍在試用版期間的關係，繁體與簡體中文夾雜其中，算是美中不足之處。</p>
+<p>除此之外，我還注意到【書籤】與【記事本】這二種功能無論是使用或是管理都被整合在同一介面裡，如此一來可能會促使我多去接觸「記事本」嚕！</p>
+<p>最後，使用 Google Toolbar 5 for IE 一週以來，程式顯得相當穩定，走得慢的 ie7<sup><a id="footnote-ref-1" href="#footnote-1" data-footnote-ref aria-describedby="footnote-label">1</a></sup>並沒有被 Google Toolbar 5 for IE 壓跨。仍在試用版期間的關係，繁體與簡體中文夾雜其中，算是美中不足之處。</p>
 <h3 id="延伸閱讀"><a href="#延伸閱讀" class="headerlink" title="延伸閱讀"></a>延伸閱讀</h3><ol>
 <li><p><a href="http://googlesystem.blogspot.com/2007/12/google-toolbar-5-for-ie.html">Google Toolbar 5 for IE</a></p>
 </li>
@@ -12731,18 +12732,16 @@ gdb -v
 <p> （3）上述情形，會導致什麼狀況呢？一個最顯而易見的地方，就是安裝完的桌面初始捷徑（替身），通通跑去「躲」起來。<img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-06.webp"><img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-07.webp"></p>
 </li>
 <li><p>Lite Apps。<br> （1）Lite Welcome 很貼心。<img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-03.webp"></p>
-<p> （2）Help Manual 更厲害，而目前僅提供網頁版，如果能夠整合成為獨立的 App，我相信會更棒。（圖片來源：<a href="https://web.archive.org/web/20221122125740/https://www.linuxliteos.com/features.html">https://web.archive.org/web/20221122125740/https://www.linuxliteos.com/features.html</a>）<img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-19.webp"></p>
+<p> （2）Help Manual 更厲害，而目前僅提供網頁版，如果能夠整合成為獨立的 App，我相信會更棒。<img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-19.webp">（圖片來源：<a href="https://web.archive.org/web/20221122125740/https://www.linuxliteos.com/features.html">Free Operating System - Linux Lite</a>）</p>
 </li>
 <li><p>中文支援與中文輸入法。<br> （1）我原本是自行安裝 Fcitx 4，然而，開啟「語言支援」進行處理後，竟然是把我原本設定好的 Fcitx 4 自動砍掉，再將 Fcitx 5 安裝進來。<img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-08.webp"><img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-09.webp"><img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-10.webp"></p>
 <p> （2）以使用嘸蝦米而言，我並不想再另外安裝 fcitx5-table-extra，所以，就只好移除 Fcitx 5，把 Fcitx 4 安裝與設定回來。<img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-11.webp"><img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-12.webp"></p>
 <p> （3）問題是開啟「語言支援」時，還是會被不停地詢問，從套件名稱就很容易可以看得出來是要使用者安裝 Fcitx 5。或許，會有伙伴認為，我是在堅持什麼，但我得說，今天我使用 Linux，就是希望保有我自己想要的自由度，這樣的做法，儘管可以無視，我相信多少還是扣分的。<img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-13.webp"></p>
 </li>
-<li><p>Synaptic 套件管理員。<br> （1）官方提供的軟體管理程式，並不是「Synaptic 套件管理員」，我還滿期待能夠使用看看的。<img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-20.webp">（圖片來源：<a href="https://web.archive.org/web/20221122125740/https://www.linuxliteos.com/features.html">https://web.archive.org/web/20221122125740/https://www.linuxliteos.com/features.html</a>）</p>
+<li><p>Synaptic 套件管理員。<br> （1）官方提供的軟體管理程式，並不是「Synaptic 套件管理員」，我還滿期待能夠使用看看的。<img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-20.webp">（圖片來源：<a href="https://web.archive.org/web/20221122125740/https://www.linuxliteos.com/features.html">Free Operating System - Linux Lite</a>）</p>
 <p> （2）只是，我直接從系統介面去找來找去的，並沒有順利找到官方的工具，反倒是先找到「Synaptic 套件管理員」，這沒有什麼不好，只是，當我用過 MX Linix 與 Garuda Linux 之後，會覺得 MX Linux 與 Garuda Linux 的 App 設計得更棒、更直覺，同時也比較容易找得到（這麼說，可能有點不公平，…只能說，緣份、緣份吧！）<img src="/pics/linux/2023-02-03-using-linux-lite-6-2-for-3-days/using-linux-lite-6-2-for-3-days-14.webp"></p>
 </li>
-<li><p>系統執行穩定，但效能並不如預期。<br> （1）有關這一點，我並沒有使用任何工具進行測試，完全靠我自己的感覺去「測量」。</p>
-<p> （2）硬體資訊大致如下：<br>（A）機器：ASUSTeK model: M32CD_A_F_K20CD_K31CD<br>（B）處理器：Intel(R) Core(TM) i5-6400 CPU @ 2.70 GHz 2.70 GHz<br>（C）記憶體：16.0 GB<br>（D）硬碟：Western Digital model: WD5000AAKX-22ERMA0 500G 3.5吋SATA硬碟<br> （3）同樣的硬體，執行 MX Linux 與 Garuda Linux，都能夠用感覺，就感受得到 Linux Lite 6.2 的效能比較不若前面 2 隻企鵝那般，…跑得比較快。</p>
-<p> （4）Linux Lite 6.2 給我的感覺是穩定，但效能就是差了一點。</p>
+<li><p>系統執行穩定，但效能並不如預期。<br> （1）有關這一點，我並沒有使用任何工具進行測試，完全靠我自己的感覺去「測量」。<br> （2）同樣的硬體<sup><a id="footnote-ref-1" href="#footnote-1" data-footnote-ref aria-describedby="footnote-label">1</a></sup>，執行 MX Linux 與 Garuda Linux，都能夠用感覺，就感受得到 Linux Lite 6.2 的效能比較不若前面 2 隻企鵝那般，…跑得比較快。<br> （3）Linux Lite 6.2 給我的感覺是穩定，但效能就是差了一點。</p>
 </li>
 </ol>
 <h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
@@ -12765,6 +12764,14 @@ gdb -v
 <p>只是，這麼多年來，使用起 Linux，就有點像當年使用 Classic Mac OS（詳見：<a href="https://zh.wikipedia.org/zh-tw/Classic_Mac_OS">Classic Mac OS - 維基百科，自由的百科全書</a>）那般，總是有那麼點不開心吶…</p>
 </li>
 </ol>
+<section class="footnotes" data-footnotes>
+<h2 id="footnote-label" class="sr-only">註腳</h2>
+<ol>
+<li id="footnote-1">
+<p>硬體資訊，大致如下。<br>（1）機器：ASUSTeK model: M32CD_A_F_K20CD_K31CD<br>（2）處理器：Intel(R) Core(TM) i5-6400 CPU @ 2.70 GHz 2.70 GHz<br>（3）記憶體：16 GB<br>（4）硬碟：Western Digital model: WD5000AAKX-22ERMA0 500G 3.5吋SATA硬碟 <a href="#footnote-ref-1" data-footnote-backref aria-label="回到內文第 1 個註腳">↩</a></p>
+</li>
+</ol>
+</section>
 ]]></content>
       <categories>
         <category>linux</category>
