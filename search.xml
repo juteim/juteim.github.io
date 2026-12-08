@@ -1244,6 +1244,7 @@
         <tag>嘸蝦米</tag>
         <tag>apple</tag>
         <tag>macosx</tag>
+        <tag>upgrade</tag>
       </tags>
   </entry>
   <entry>
@@ -1284,6 +1285,7 @@
         <tag>嘸蝦米</tag>
         <tag>android</tag>
         <tag>google</tag>
+        <tag>upgrade</tag>
       </tags>
   </entry>
   <entry>
@@ -1811,7 +1813,6 @@
         <tag>windows10</tag>
         <tag>windows11</tag>
         <tag>嘸蝦米</tag>
-        <tag>upgrade</tag>
       </tags>
   </entry>
   <entry>
@@ -2009,6 +2010,7 @@
       <tags>
         <tag>windows</tag>
         <tag>windows11</tag>
+        <tag>upgrade</tag>
       </tags>
   </entry>
   <entry>
@@ -6491,6 +6493,7 @@ gdb -v
       <tags>
         <tag>apple</tag>
         <tag>ios</tag>
+        <tag>upgrade</tag>
       </tags>
   </entry>
   <entry>
@@ -6896,6 +6899,7 @@ gdb -v
       <tags>
         <tag>apple</tag>
         <tag>ios</tag>
+        <tag>upgrade</tag>
         <tag>iphone</tag>
       </tags>
   </entry>
@@ -7442,6 +7446,7 @@ gdb -v
       <tags>
         <tag>嘸蝦米</tag>
         <tag>apple</tag>
+        <tag>upgrade</tag>
         <tag>ipados</tag>
       </tags>
   </entry>
