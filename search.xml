@@ -1529,7 +1529,7 @@
 </li>
 <li><p>設計：不至於太小的外觀設計，讓我比較放心。如果是小巧的設計，我反而會擔心效能與散熱的問題。</p>
 </li>
-<li><p>OTA 更新：我在入手前，注意到這個功能，連接時會跳出「無法執行 SSL 授權。」的訊息，我忍了一個晚上，隔天就決定更新，主機的版本號從 25061016.2803.2 更新為 26042017.2803.2。<sup><a id="footnote-ref-3" href="#footnote-3" data-footnote-ref aria-describedby="footnote-label">3</a></sup></p>
+<li><p>OTA 更新：我在入手前，注意到這個功能，連接時會跳出「無法執行 SSL 授權。」的訊息，我忍了一個晚上，隔天就決定更新（主機的版本號從 25061016.2803.2 更新為 26042017.2803.2<sup><a id="footnote-ref-3" href="#footnote-3" data-footnote-ref aria-describedby="footnote-label">3</a></sup>）。</p>
 </li>
 <li><p>無線 Apple CarPlay 與 Android Auto 兩用的轉接器：對於無線 Apple CarPlay，我沒有半點著墨，原因是我主要的用途是使用無線 Android Auto，加上 Suzuki Swift 第 4 代本身就支援無線 Apple CarPlay，不一定要用 ALC 汽車 CarPlay 無線轉接器（i7）。倒是我為了使用這個轉接器，而把車機上面的 Wi-Fi 關掉，避免彼此訊號干擾，造成連線不穩定的狀況發生。</p>
 </li>
@@ -1554,7 +1554,7 @@
 <p>進行更新之後，重啟裝置，就沒有再看到「無法執行 SSL 授權。」這個訊息。之前我錯過的畫面再次呈現，畫面的設計比較偏 Apple CarPlay（下圖），右下角的版本號也變成更新後的 26042017.2803.2，車機也會在與主機本機連線後，顯示 Apple CarPlay 的圖示。後續，只要使用 Android Auto 連線，這個畫面就會消失，抑或者說，應該是被 Android Auto 的畫面取代。反過來說，若使用者以 Apple CarPlay 連線，那麼，畫面應該就會一直呈現這一個。<img src="/pics/unboxing/2026-12-09-carplay-adapter-wireless-carplay-i7/carplay-adapter-wireless-carplay-i7-14.webp"> <a href="#footnote-ref-2" data-footnote-backref aria-label="回到內文第 2 個註腳">↩</a></p>
 </li>
 <li id="footnote-3">
-<p>更新時可以參考隨附的使用說明書，另外，我使用安卓手機，嘗試連結使用說明書提到的網址，無法成功；改用 iPhone 才順利進入 OTA 的畫面，畫面最上方可以看到更新前的版本號 25061016.2803.2。<img src="/pics/unboxing/2026-12-09-carplay-adapter-wireless-carplay-i7/carplay-adapter-wireless-carplay-i7-15.webp"><img src="/pics/unboxing/2026-12-09-carplay-adapter-wireless-carplay-i7/carplay-adapter-wireless-carplay-i7-16.webp"> <a href="#footnote-ref-3" data-footnote-backref aria-label="回到內文第 3 個註腳">↩</a></p>
+<p>更新時可以參考隨附的使用說明書。<br>（1）我使用安卓手機，嘗試連結使用說明書提到的網址，無法成功；改用 iPhone 才順利進入 OTA 的畫面。<img src="/pics/unboxing/2026-12-09-carplay-adapter-wireless-carplay-i7/carplay-adapter-wireless-carplay-i7-15.webp"><br>（2）畫面最上方可以看到更新前的版本號：25061016.2803.2。<img src="/pics/unboxing/2026-12-09-carplay-adapter-wireless-carplay-i7/carplay-adapter-wireless-carplay-i7-16.webp"> <a href="#footnote-ref-3" data-footnote-backref aria-label="回到內文第 3 個註腳">↩</a></p>
 </li>
 <li id="footnote-4">
 <p>Google 官方建議：使用長度在 1 公尺（3 英尺）以內的傳輸線，避免使用 USB 集線器或延長線。詳可參閱：<a href="https://support.google.com/pixelphone/answer/16760129?hl=zh-Hant#zippy=%2C%E6%AA%A2%E6%9F%A5-usb-%E5%82%B3%E8%BC%B8%E7%B7%9A">Android Auto 應用程式無法運作 - Pixel 手機說明</a>。 <a href="#footnote-ref-4" data-footnote-backref aria-label="回到內文第 4 個註腳">↩</a></p>
