@@ -275,8 +275,17 @@
 </ul>
 <h2 id="管理-Cookie"><a href="#管理-Cookie" class="headerlink" title="管理 Cookie"></a>管理 Cookie</h2><p>你可以在瀏覽器設定中封鎖或刪除 Cookie。這不影響閱讀本站文章，但廣告可能不再依你的興趣顯示。</p>
 <h2 id="政策修訂"><a href="#政策修訂" class="headerlink" title="政策修訂"></a>政策修訂</h2><p>本政策如有修訂，會更新於本頁，並註明最後更新日期。</p>
-<h2 id="聯絡方式"><a href="#聯絡方式" class="headerlink" title="聯絡方式"></a>聯絡方式</h2><p>對本政策有任何疑問，歡迎來信：contact＠jute.im</p>
+<h2 id="聯絡方式"><a href="#聯絡方式" class="headerlink" title="聯絡方式"></a>聯絡方式</h2><p>對本政策有任何疑問，歡迎來信：<span class="js-email" data-u="contact" data-d="jute.im">contact＠jute.im</span></p>
 <p>來信的電子郵件地址與內容，只會用來回覆你，不會提供給其他人。</p>
+<script data-pjax>
+document.querySelectorAll('.js-email').forEach(function (el) {
+  var addr = el.dataset.u + '@' + el.dataset.d;
+  var a = document.createElement('a');
+  a.href = 'mailto:' + addr;
+  a.textContent = addr;
+  el.replaceWith(a);
+});
+</script>
 
       </div>
       
