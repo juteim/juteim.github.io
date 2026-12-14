@@ -20,19 +20,19 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="前言如果，能讓我再一次從頭開始學 Linux，我可能會選 Arch Linux。">
+    <meta name="description" content="前言這篇貼文大致分成 2 個部分的筆記：「安裝 Arch Linux」、「安裝嘸蝦米」。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="安裝 Arch Linux 與嘸蝦米">
 <meta property="og:url" content="https://jute.im/boshiamy/installing-arch-linux-and-boshiamy/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="前言如果，能讓我再一次從頭開始學 Linux，我可能會選 Arch Linux。">
+<meta property="og:description" content="前言這篇貼文大致分成 2 個部分的筆記：「安裝 Arch Linux」、「安裝嘸蝦米」。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2021-08-22-installing-arch-linux-and-boshiamy/installing-arch-linux-and-boshiamy-01.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2021-08-22-installing-arch-linux-and-boshiamy/installing-arch-linux-and-boshiamy-02.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2021-08-22-installing-arch-linux-and-boshiamy/installing-arch-linux-and-boshiamy-03.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2021-08-22-installing-arch-linux-and-boshiamy/installing-arch-linux-and-boshiamy-04.webp">
 <meta property="article:published_time" content="2021-08-22T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-04T07:37:05.648Z">
+<meta property="article:modified_time" content="2026-12-14T04:48:32.272Z">
 <meta property="article:author" content="drcunji＠gmail.com">
 <meta property="article:tag" content="archlinux">
 <meta property="article:tag" content="fcitx5">
@@ -172,7 +172,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D-Arch-Linux"><span class="nav-number">2.</span> <span class="nav-text">安裝 Arch Linux</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%A8-Arch-Linux-%E4%B8%8A%E5%AE%89%E8%A3%9D%E5%8F%8A%E4%BD%BF%E7%94%A8%E5%98%B8%E8%9D%A6%E7%B1%B3"><span class="nav-number">3.</span> <span class="nav-text">在 Arch Linux 上安裝及使用嘸蝦米</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">4.</span> <span class="nav-text">後記</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D-Arch-Linux"><span class="nav-number">2.</span> <span class="nav-text">安裝 Arch Linux</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E5%98%B8%E8%9D%A6%E7%B1%B3"><span class="nav-number">3.</span> <span class="nav-text">安裝嘸蝦米</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">4.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -297,8 +297,7 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>如果，能讓我再一次從頭開始學 Linux，我可能會選 Arch Linux。<img src="/pics/boshiamy/2021-08-22-installing-arch-linux-and-boshiamy/installing-arch-linux-and-boshiamy-01.webp"></p>
-<p>這篇貼文大致分成 2 個部分的筆記：「安裝 Arch Linux」、「在 Arch Linux 上安裝及使用嘸蝦米」。</p>
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>這篇貼文大致分成 2 個部分的筆記：「<a href="#%E5%AE%89%E8%A3%9D-arch-linux">安裝 Arch Linux</a>」、「<a href="#%E5%AE%89%E8%A3%9D%E5%98%B8%E8%9D%A6%E7%B1%B3">安裝嘸蝦米</a>」。<img src="/pics/boshiamy/2021-08-22-installing-arch-linux-and-boshiamy/installing-arch-linux-and-boshiamy-01.webp"></p>
 <h3 id="安裝-Arch-Linux"><a href="#安裝-Arch-Linux" class="headerlink" title="安裝 Arch Linux"></a>安裝 Arch Linux</h3><ol>
 <li><p>VirtualBox 上的硬體設定：1 CPU、ICH9 晶片組、啟用 EFI、4GB Ram、128MB VRAM、20GB Vdi HDD。</p>
 </li>
@@ -309,7 +308,7 @@
 <li><p>處理繁體中文化（Localization）：重開機進入系統後，啟動 Terminal（按 Ctrl+Alt+T）</p>
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line">sudo vim /etc/locale.conf</span><br><span class="line">i</span><br><span class="line">把「en_US.UTF-8」改成「zh_TW.UTF-8」</span><br><span class="line">[Esc]</span><br><span class="line">:wq</span><br><span class="line">sudo pacman -S wqy-bitmapfont wqy-zenhei ttf-arphic-ukai ttf-arphic-uming opendesktop-fonts wqy-microhei wqy-microhei-lite</span><br><span class="line">:: Proceed with installation? [Y/n] [Enter]</span><br><span class="line">sudo vim /etc/locale.gen</span><br><span class="line">i</span><br><span class="line">找到「en_US.UTF-8 UTF-8」這一列，在最前面把「#」號加回去</span><br><span class="line">找到「zh_TW.UTF-8 UTF-8」這一列，把最前面的「#」號刪除</span><br><span class="line">[Esc]</span><br><span class="line">:wq</span><br><span class="line">sudo locale-gen</span><br><span class="line">reboot</span><br></pre></td></tr></table></figure></li>
 </ol>
-<h3 id="在-Arch-Linux-上安裝及使用嘸蝦米"><a href="#在-Arch-Linux-上安裝及使用嘸蝦米" class="headerlink" title="在 Arch Linux 上安裝及使用嘸蝦米"></a>在 Arch Linux 上安裝及使用嘸蝦米</h3><ol>
+<h3 id="安裝嘸蝦米"><a href="#安裝嘸蝦米" class="headerlink" title="安裝嘸蝦米"></a>安裝嘸蝦米</h3><ol>
 <li><p>這次我只安裝 Fcitx 5。</p>
 </li>
 <li><p>重開機進入系統後，啟動 Terminal（Ctrl+Alt+T）：</p>
@@ -325,7 +324,7 @@
 </li>
 <li><p>儘管，我老早就知道 Arch Linux，但，這是我第一次安裝 Arch Linux，遲遲沒有安裝是因為我想用桌面環境，只想在幾個步驟，就讓安裝程式把所有的東西都安裝好，但是，隨著近日嘗試過幾支 Distro 之後，我反而對於太自動就安裝好的，不一定都能夠接受。只能說，自動有自動的好處，手動也有手動的優勢，而 Arch Linux 就是一個幾乎都要手動的 Linux，…就我所知，應該僅次於 Gentoo Linux 吧！</p>
 </li>
-<li><p>以一個新手而言，如果想要對 Linux 建立起較紮實的觀念，從 Arch Linux 真的可以學到很多。</p>
+<li><p>以一個新手而言，如果想要對 Linux 建立起較紮實的觀念，從 Arch Linux 真的可以學到很多。如果，能讓我再一次從頭開始學 Linux，我可能會選 Arch Linux。</p>
 </li>
 </ol>
 
