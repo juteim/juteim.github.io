@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next-jute.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next-jute.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next-jute.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="前言我在 Windows 上使用 Hexo + GitHub 撰寫貼文一段時間，覺得這樣的搭配很方便、好用。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="安裝與使用 Hexo 在 GitHub 上撰寫部落格">
+<meta property="og:url" content="https://jute.im/windows/install-hexo-and-start-blogging-on-github/index.html">
+<meta property="og:site_name" content="存記">
+<meta property="og:description" content="前言我在 Windows 上使用 Hexo + GitHub 撰寫貼文一段時間，覺得這樣的搭配很方便、好用。">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51318765554_a773b17b38_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51319024991_bd6a4a648a_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51319747994_dca36b22a3_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51319024966_f04b24f6fd_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51319024951_6b7759d407_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51319266898_aa69612272_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51318614162_f169cb401a_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51318614152_cb66c06c41_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51319576743_c59a5c7102_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51319350701_bacf75c0b4_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51318614097_b30a0f6a37_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51319350671_0ab6b3bb07_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51318614047_d79fc6d9b4_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51319350616_e129296d15_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51319350586_e2d8a1f473_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51321423916_3ea32594f1_o.png">
+<meta property="og:image" content="https://live.staticflickr.com/65535/51321423886_a91ab74271_o.png">
+<meta property="article:published_time" content="2021-07-18T00:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-19T08:05:00.028Z">
+<meta property="article:author" content="contact＠jute.im">
+<meta property="article:tag" content="github">
+<meta property="article:tag" content="hexo">
+<meta property="article:tag" content="windows">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://live.staticflickr.com/65535/51318765554_a773b17b38_o.png">
+
+
+<link rel="canonical" href="https://jute.im/windows/install-hexo-and-start-blogging-on-github/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/windows/install-hexo-and-start-blogging-on-github/","path":"windows/install-hexo-and-start-blogging-on-github/","title":"安裝與使用 Hexo 在 GitHub 上撰寫部落格"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>安裝與使用 Hexo 在 GitHub 上撰寫部落格 | 存記</title>
+  
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-288D1TV94T"></script>
+  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"G-288D1TV94T","only_pageview":false,"measure_protocol_api_secret":null}</script>
+  <script src="/js/third-party/analytics/google-analytics.js" defer></script>
+
+
+
+
+
+
+
+
+  
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4821894216366631" crossorigin="anonymous"></script>
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切換導航欄" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">存記</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">走過的痕跡</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜尋" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">73</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">284</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜尋
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜尋..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目錄
+        </li>
+        <li class="sidebar-nav-overview">
+          本站概要
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%9C%AC%E6%A9%9F%E7%AB%AF%E7%9A%84%E7%92%B0%E5%A2%83%E6%9E%B6%E8%A8%AD"><span class="nav-number">2.</span> <span class="nav-text">本機端的環境架設</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#GitHub-%E7%AB%AF%E7%9A%84%E5%88%9D%E5%A7%8B%E8%A8%AD%E5%AE%9A"><span class="nav-number">3.</span> <span class="nav-text">GitHub 端的初始設定</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%80%A3%E7%B5%90%E6%9C%AC%E6%A9%9F%E7%AB%AF%E8%88%87-GitHub-%E7%AB%AF"><span class="nav-number">4.</span> <span class="nav-text">連結本機端與 GitHub 端</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#GitHub-%E7%AB%AF%E7%9A%84%E9%80%A3%E7%B5%90%E6%BA%96%E5%82%99"><span class="nav-number">4.1.</span> <span class="nav-text">GitHub 端的連結準備</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%9C%AC%E6%A9%9F%E7%AB%AF%E7%9A%84%E9%80%A3%E7%B5%90%E6%BA%96%E5%82%99%E8%88%87%E6%8E%A8%E9%80%81"><span class="nav-number">4.2.</span> <span class="nav-text">本機端的連結準備與推送</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%96%8B%E5%A7%8B%E6%92%B0%E5%AF%AB%E8%88%87%E7%99%BC%E4%BD%88"><span class="nav-number">5.</span> <span class="nav-text">開始撰寫與發佈</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">6.</span> <span class="nav-text">後記</span></a></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">contact＠jute.im</p>
+  <div class="site-description" itemprop="description">動漫．追劇．蝦米族</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">284</span>
+          <span class="site-state-item-name">文章</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">8</span>
+        <span class="site-state-item-name">分類</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">73</span>
+        <span class="site-state-item-name">標籤</span></a>
+      </div>
+  </nav>
+</div>
+
+<div class="sidebar-inner" style="margin-top: 12px;">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-4821894216366631"
+       data-ad-slot="5237393196"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+  <script data-pjax>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-TW">
+    <link itemprop="mainEntityOfPage" href="https://jute.im/windows/install-hexo-and-start-blogging-on-github/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="contact＠jute.im">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="存記">
+      <meta itemprop="description" content="動漫．追劇．蝦米族">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="安裝與使用 Hexo 在 GitHub 上撰寫部落格 | 存記">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          安裝與使用 Hexo 在 GitHub 上撰寫部落格
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">發表於</span>
+
+      <time title="創建時間：2021-07-18 08:00:00" itemprop="dateCreated datePublished" datetime="2021-07-18T08:00:00+08:00">2021-07-18</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分類於</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/windows/" itemprop="url" rel="index"><span itemprop="name">windows</span></a>
+        </span>
+    </span>
+
+  
+    <span class="post-meta-break"></span>
+    <span class="post-meta-item" title="文章字數">
+      <span class="post-meta-item-icon">
+        <i class="far fa-file-word"></i>
+      </span>
+      <span class="post-meta-item-text">文章字數：</span>
+      <span>2.1k</span>
+    </span>
+    <span class="post-meta-item" title="所需閱讀時間">
+      <span class="post-meta-item-icon">
+        <i class="far fa-clock"></i>
+      </span>
+      <span class="post-meta-item-text">所需閱讀時間 &asymp;</span>
+      <span>5 分鐘</span>
+    </span>
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>我在 Windows 上使用 Hexo + GitHub 撰寫貼文一段時間，覺得這樣的搭配很方便、好用。</p>
+<p>之前，一直強調很容易設定，因為參考官網就大概可以成功，而且，網路上的教學與資源很多，我今天也寫一份下來，給自己當參考用，另外，如果覺得比較習慣我的敘述方式，也歡迎參考與討論。</p>
+<p>整個流程我分成 4 個部分：</p>
+<ol>
+<li><p>本機端的環境架設：安裝 Git、Node.js 與 Hexo，並建立寫貼文用的資料夾。</p>
+</li>
+<li><p>GitHub 端的初始設定：申請帳號與新增 Repository。</p>
+</li>
+<li><p>連結本機端與 GitHub 端：完成兩端的連結，推送出一個初始化樣貌的部落格。</p>
+</li>
+<li><p>開始撰寫與發佈：Start Blogging。</p>
+</li>
+</ol>
+<h3 id="本機端的環境架設"><a href="#本機端的環境架設" class="headerlink" title="本機端的環境架設"></a>本機端的環境架設</h3><p>Hexo 有兩個非常基本搭配元件：Git、Node.js，這個只要能夠在網頁上找到「Download」，下載後找到檔案，進行一般的安裝（一直點下一步或 Next）就可以完成。</p>
+<p><img src="https://live.staticflickr.com/65535/51318765554_a773b17b38_o.png"></p>
+<p>接下來，進入命令提示字元（CMD），進行以下幾個步驟：</p>
+<ol>
+<li><p>執行官網上幾乎可以說是 Slogan 的指令與參數：<code>npm install hexo-cli -g</code>。</p>
+</li>
+<li><p>新增一個在本地端要拿來寫貼文的資料夾：使用的指令是 <code>mkdir</code>。</p>
+</li>
+<li><p>初始化剛才新建立的資料夾：使用指令與參數 <code>hexo init</code>。</p>
+</li>
+</ol>
+<p>下完指令看到「Start blogging with Hexo!」，就大致完成本機端的初始設定。</p>
+<h3 id="GitHub-端的初始設定"><a href="#GitHub-端的初始設定" class="headerlink" title="GitHub 端的初始設定"></a>GitHub 端的初始設定</h3><p>在本機把 Git、Node.js 以及要 Blogging（發貼文）用的資料夾設定好之後，接下來要做的事，就是到 GitHub 申請一個帳號，並完成 GitHub 端的初始設定。</p>
+<p>如果，已經有 GitHub 帳號，可以直接跳到後面說明 5；如果，還沒有 GitHub 帳號，請先 Sign up 一個，申請的步驟，大致如下：</p>
+<ol>
+<li><p>填寫 Email、密碼與帳號名稱，至於第 4 欄是要問使用者要不要透過 Email 接收產品更新通知，所以，選「y」或「n」都不影響操作，這 4 欄都寫好之後，會代入「Verify your account」，主要是為了驗證使用者是「真」人，而非網路機器人。<img src="https://live.staticflickr.com/65535/51319024991_bd6a4a648a_o.png"></p>
+</li>
+<li><p>來到一個信箱驗證的程序畫面，請跑一趟去打開剛才註冊時所提供的 Email 信箱，找到一封標題為「Your GitHub launch code」的 Email，裡面應該會有大大的 6 個數字，請把它填入這個信箱驗證畫面，或是直接點該封 Email 裡面的「Open GitHub」按鈕。<img src="https://live.staticflickr.com/65535/51319747994_dca36b22a3_o.png"></p>
+</li>
+<li><p>驗證通過的話，會進入 2 個進場畫面，第 1 個畫面讓人感覺是飛向外太空，第 2 個就是下面這樣的畫面。<img src="https://live.staticflickr.com/65535/51319024966_f04b24f6fd_o.png"></p>
+</li>
+<li><p>新帳號，直接就點「Create repository」，在這個步驟，如果還沒有打算花錢註冊自己的專屬域名，那麼，建議是建一個名為「帳號名稱.github.io」的 Repository，以我而言，就是 jutedev.github.io。<img src="https://live.staticflickr.com/65535/51319024951_6b7759d407_o.png"></p>
+</li>
+<li><p>舊帳號並且已經有其他的 Repository 的話，就點「New」這個按鈕。<img src="https://live.staticflickr.com/65535/51319266898_aa69612272_o.png"></p>
+</li>
+</ol>
+<h3 id="連結本機端與-GitHub-端"><a href="#連結本機端與-GitHub-端" class="headerlink" title="連結本機端與 GitHub 端"></a>連結本機端與 GitHub 端</h3><p>這個部分是把前面兩個部分做好的前置工作，進行一個連結的動作，可以大致分成 2 塊：</p>
+<ol>
+<li><p>GitHub 端的連結準備：詳見後敘步驟 1 至 3。</p>
+</li>
+<li><p>本機端的連結準備與推送：詳見後敘步驟 4 至 8。</p>
+</li>
+</ol>
+<p>依據前面的建議，我也給這個 Demo 用的 Hexo 部落格網站，命名為 jutedev.github.io（這會是這個部落格的網址）。</p>
+<p><img src="https://live.staticflickr.com/65535/51318614162_f169cb401a_o.png"></p>
+<h4 id="GitHub-端的連結準備"><a href="#GitHub-端的連結準備" class="headerlink" title="GitHub 端的連結準備"></a>GitHub 端的連結準備</h4><ol>
+<li><p>建立好 Repository，點到該 Repository 的「Settings」，找到左下「Pages」那個選項，點「Choose a theme」。<img src="https://live.staticflickr.com/65535/51318614152_cb66c06c41_o.png"></p>
+</li>
+<li><p>點好之後，就會跳到下面這個畫面，基本上，直接點完「Select theme」，就可以再從「Settings」回到剛才那個「Pages」選項。<img src="https://live.staticflickr.com/65535/51319576743_c59a5c7102_o.png"></p>
+</li>
+<li><p>接著，就能夠看到自己即將發佈部落格的網址，正是 jutedev.github.io。這裡有 2 個重點要注意：其一，注意 Enforce HTTPS 一定要勾選核取；其二，看看「Source」那一項裡面，Branch 的名稱，通常是「gh-pages」，或者是像下圖所示的「main」，無論是那一個名稱，新手我建議直接記下來就好，先不要去改動這個地方。<img src="https://live.staticflickr.com/65535/51319350701_bacf75c0b4_o.png"></p>
+</li>
+</ol>
+<h4 id="本機端的連結準備與推送"><a href="#本機端的連結準備與推送" class="headerlink" title="本機端的連結準備與推送"></a>本機端的連結準備與推送</h4><ol>
+<li><p>完成上面 1 至 3 個步驟後，基本上 GitHub 端的連結準備已經做好，接著就是本機端的連結設定。首先，使用檔案總管，開啟第一部分用 <code>mkdir</code> 這個指令產生的初始資料夾，找到「_config.yml」這個檔案，並使用文字編輯器（我選用 Notepad++）開啟這個檔案。<img src="https://live.staticflickr.com/65535/51318614097_b30a0f6a37_o.png"></p>
+</li>
+<li><p>先處理網站標題、編輯者、語言與網站網址，在檔案一開始 1 至 16 行就可以找到 title、author、language 與 url，下圖的 language 我並沒有更動，如果想要讓網站以繁體中文顯示的話，請改成 zh-TW。<img src="https://live.staticflickr.com/65535/51319350671_0ab6b3bb07_o.png"></p>
+</li>
+<li><p>接著來到「_config.yml」這個檔案的第 105 行（deploy 區塊），預設應該只會寫 type，這裡請自己把下面幾行程式貼過去用。</p>
+<figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">deploy:</span></span><br><span class="line">  <span class="attr">type:</span> <span class="string">git</span></span><br><span class="line">  <span class="attr">repository:</span> <span class="string">https://github.com/jutedev/jutedev.github.io</span>  <span class="comment"># 記得改成自己的</span></span><br><span class="line">  <span class="attr">branch:</span> <span class="string">main</span>  <span class="comment"># 記得步驟 3 的提醒，這裡的名稱要設定正確</span></span><br></pre></td></tr></table></figure>
+
+<p><img src="https://live.staticflickr.com/65535/51318614047_d79fc6d9b4_o.png"></p>
+</li>
+<li><p>開啟命令提示字元（CMD），直接殺到一開始用 <code>mkdir</code> 新增的初始資料夾，先下一道指令：<code>npm install hexo-deployer-git --save</code>。眼尖的伙伴，應該會看到我立馬下另外一道指令：<code>hexo d</code>，雖然會吃到錯誤訊息，不過，我覺得走這條路，設定起來也算快，這個錯誤訊息是在跟使用者說，還沒有完成 Git 的初次設定，這裡我建議新手先做全域（global）設定（Email 與名稱記得改成自己的）。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ git config --global user.email &quot;jutedev@gmail.com&quot;</span><br><span class="line">$ git config --global user.name &quot;jutedev&quot;</span><br></pre></td></tr></table></figure>
+
+<p><a target="_blank" rel="noopener" href="https://live.staticflickr.com/65535/51319350616_e129296d15_o.png"><img src="https://live.staticflickr.com/65535/51319350616_e129296d15_o.png"></a></p>
+</li>
+<li><p>再下一次 <code>hexo d</code> 這道指令，會再出現另外一個錯誤訊息：還沒有做完 Git 認證，所以很貼心地提供 2 種方式：要用網頁登入的方式，還是直接在 CMD 裡面輸入帳號密碼，預設（default）是網頁登入。在這裡，我選擇第 2 項，設定好 <code>hexo d</code> 會自行繼續走完。<a target="_blank" rel="noopener" href="https://live.staticflickr.com/65535/51319350586_e2d8a1f473_o.png"><img src="https://live.staticflickr.com/65535/51319350586_e2d8a1f473_o.png"></a></p>
+</li>
+</ol>
+<p>順利的話，走完 8 道程序，就完成本機端與 GitHub 端的連結與推送，看到一個 Hexo 預設佈景的部落格，像這樣：<a target="_blank" rel="noopener" href="https://jutedev.github.io/" title="jutedev.github.io">jutedev.github.io（↗）</a>。</p>
+<h3 id="開始撰寫與發佈"><a href="#開始撰寫與發佈" class="headerlink" title="開始撰寫與發佈"></a>開始撰寫與發佈</h3><p>發文的部分，我後來知道有不少支援 Markdown 的程式，也有人會用線上的 <a target="_blank" rel="noopener" href="https://hackmd.io/" title="HackMD - Markdown 協作知識庫">HackMD – Markdown 協作知識庫（↗）</a> 來編輯自己的文章。</p>
+<p>我的話，一開始就用 Notepad++ 來編輯，曾經有動過轉用別的方式與程式的念頭，後來都還是作罷，原因是複製貼上也很好用。</p>
+<p>話是這麼說的…</p>
+<ol>
+<li><p>請先進到「自己的部落格資料夾」（是的，就是一開始用 <code>mkdir</code> 做出來的那一個），來到路徑 &#x2F;source&#x2F;_posts，由於是剛種好的嫩芽，裡頭只有一支 hello-world.md 的文章，我就是從複製這一個檔案開始用 Hexo 寫部落格的。<img src="https://live.staticflickr.com/65535/51321423916_3ea32594f1_o.png"></p>
+</li>
+<li><p>別小看這個 hello-world.md，一打開裡面就有一些 Markdown 的語法說明，馬上就可以拿來用。<img src="https://live.staticflickr.com/65535/51321423886_a91ab74271_o.png"></p>
+</li>
+</ol>
+<p>有一個小地方，我會特別注意一下，就是 Markdown 的檔名，就會影響到部落格上面的 Permanent Link（縮寫為 PermaLink），一般來說，PermaLink 會盡量讓網址本身是有意義，這樣也讓人比較好讀、好辨識一點，所以，我會花一點時間用英文命名。</p>
+<p>所以…，我用很懶的方式，寫了一篇 <a target="_blank" rel="noopener" href="https://jutedev.github.io/2021/07/19/after-hello-world/" title="After Hello World">After Hello World（↗）</a>，讀到這裡的時候，原則上已經被我推送上去。</p>
+<p>寫完後，記得存檔，在「自己的部落格資料夾」下一道指令：<code>hexo d -g</code>，原則上，部落格的貼文就會更新，如果沒有，要不就是稍等一下再重刷，再不就是刪掉瀏覽器的暫存檔，重新載入部落格。</p>
+<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><p>以上就是從本機環境架設、GitHub 設定、兩端連結，一直到發出第一篇貼文的完整流程。</p>
+<p>另外，文中圖示有關個人資料部分，我都有經過後製，可能不是我本人的帳號。</p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/windows/" rel="tag"># windows</a>
+              <a href="/tags/github/" rel="tag"># github</a>
+              <a href="/tags/hexo/" rel="tag"># hexo</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/boshiamy/installing-boshiamy-table-for-fcitx-on-debian-10-10/" rel="prev" title="在 Debian 10.10 上輕鬆安裝嘸蝦米">
+                  <i class="fa fa-angle-left"></i> 在 Debian 10.10 上輕鬆安裝嘸蝦米
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/apple/installing-clear-linux-into-my-mac-mini-late-2014/" rel="next" title="把 Clear Linux 安裝到我的 Mac mini（2014 年末）">
+                  把 Clear Linux 安裝到我的 Mac mini（2014 年末） <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+    
+  
+  <div class="comments giscus-container">
+  </div>
+  
+  
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 2005 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">contact＠jute.im</span>
+  </div>
+<div class="wordcount">
+  <span class="post-meta-item">
+    <span class="post-meta-item-icon">
+      <i class="fa fa-chart-line"></i>
+    </span>
+      <span>總字數：</span>
+    <span title="總字數">211k</span>
+  </span>
+  <span class="post-meta-item">
+    <span class="post-meta-item-icon">
+      <i class="fa fa-coffee"></i>
+    </span>
+      <span>所需總閱讀時間 &asymp;</span>
+    <span title="所需總閱讀時間">8:46</span>
+  </span>
+</div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="回到頂端">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+<script class="next-config" data-name="giscus" type="application/json">{"enable":true,"repo":"juteim/juteim.github.io","repo_id":"R_kgDONdXvjw","category":"Announcements","category_id":"DIC_kwDONdXvj84DMBhe","mapping":"pathname","strict":0,"reactions_enabled":1,"emit_metadata":1,"theme":"preferred_color_scheme","lang":"zh-TW","crossorigin":"anonymous","input_position":"bottom","loading":"lazy"}</script>
+
+<script>
+document.addEventListener('page:loaded', () => {
+  if (!CONFIG.page.comments) return;
+
+  NexT.utils.loadComments('.giscus-container')
+    .then(() => NexT.utils.getScript('https://giscus.app/client.js', {
+      attributes: {
+        async                   : true,
+        crossOrigin             : 'anonymous',
+        'data-repo'             : CONFIG.giscus.repo,
+        'data-repo-id'          : CONFIG.giscus.repo_id,
+        'data-category'         : CONFIG.giscus.category,
+        'data-category-id'      : CONFIG.giscus.category_id,
+        'data-mapping'          : CONFIG.giscus.mapping,
+        'data-strict'           : CONFIG.giscus.strict,
+        'data-reactions-enabled': CONFIG.giscus.reactions_enabled,
+        'data-emit-metadata'    : CONFIG.giscus.emit_metadata,
+        'data-theme'            : CONFIG.giscus.theme,
+        'data-lang'             : CONFIG.giscus.lang,
+        'data-input-position'   : CONFIG.giscus.input_position,
+        'data-loading'          : CONFIG.giscus.loading
+      },
+      parentNode: document.querySelector('.giscus-container')
+    }));
+});
+</script>
+
+</body>
+</html>
