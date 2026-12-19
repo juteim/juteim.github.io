@@ -4111,7 +4111,7 @@
   </entry>
   <entry>
     <title>安裝與使用 Hexo 在 GitHub 上撰寫部落格</title>
-    <url>/windows/install-hexo-and-start-blogging-on-github/</url>
+    <url>/github/install-hexo-and-start-blogging-on-github/</url>
     <content><![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>我在 Windows 上使用 Hexo + GitHub 撰寫貼文一段時間，覺得這樣的搭配很方便、好用。</p>
 <p>之前，一直強調很容易設定，因為參考官網就大概可以成功，而且，網路上的教學與資源很多，我今天也寫一份下來，給自己當參考用，另外，如果覺得比較習慣我的敘述方式，也歡迎參考與討論。</p>
 <p>整個流程我分成 4 個部分：</p>
@@ -4203,7 +4203,7 @@
 <p>另外，文中圖示有關個人資料部分，我都有經過後製，可能不是我本人的帳號。</p>
 ]]></content>
       <categories>
-        <category>windows</category>
+        <category>github</category>
       </categories>
       <tags>
         <tag>windows</tag>

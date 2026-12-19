@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://jute.im/github/install-hexo-and-start-blogging-on-github/</loc>
+    
+    <lastmod>2026-12-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/linux/installing-virtualbox-6-1-26-on-fedora-34/</loc>
     
     <lastmod>2026-12-19</lastmod>
@@ -39,15 +48,6 @@
   
   <url>
     <loc>https://jute.im/github/my-blog-migration-history/</loc>
-    
-    <lastmod>2026-12-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/windows/install-hexo-and-start-blogging-on-github/</loc>
     
     <lastmod>2026-12-19</lastmod>
     
