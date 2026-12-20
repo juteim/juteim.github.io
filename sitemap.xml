@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://jute.im/lifestyle/clipless-pedals/</loc>
+    
+    <lastmod>2026-12-20</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/boshiamy/sparkylinux-6-0-lxqt/</loc>
     
     <lastmod>2026-12-20</lastmod>
@@ -21,15 +30,6 @@
   
   <url>
     <loc>https://jute.im/linux/cutefishos-0-4-beta/</loc>
-    
-    <lastmod>2026-12-20</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/lifestyle/clipless-pedals/</loc>
     
     <lastmod>2026-12-20</lastmod>
     
