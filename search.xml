@@ -8718,15 +8718,18 @@ gdb -v
     <content><![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p><img src="/pics/boshiamy/2021-10-22-manjaro-xfce-21-1-5-and-boshiamy/manjaro-xfce-21-1-5-and-boshiamy-01.webp"></p>
 <p>Manjaro 是 Arch Linux 的衍生版本，相較於 Arch Linux 的安裝方式，圖形介面的 Manjaro 顯得親切很多。</p>
 <p>今天，我也來試玩一下 Manjaro，並且在上面嘗試安裝嘸蝦米。</p>
-<h3 id="安裝-Fcitx-5-與嘸蝦米"><a href="#安裝-Fcitx-5-與嘸蝦米" class="headerlink" title="安裝 Fcitx 5 與嘸蝦米"></a>安裝 Fcitx 5 與嘸蝦米</h3><ol>
+<h3 id="安裝與設定嘸蝦米"><a href="#安裝與設定嘸蝦米" class="headerlink" title="安裝與設定嘸蝦米"></a>安裝與設定嘸蝦米</h3><ol>
 <li><p>直接先啟動 Terminal（Ctrl+Alt+T）。</p>
 </li>
-<li><p>在 Terminal，打以下的指令：</p>
- <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">sudo pacman -S vim fcitx5 fcitx5-im fcitx5-chinese-addons fcitx5-configtool fcitx5-table-extra</span><br><span class="line">sudo vim /etc/environment</span><br></pre></td></tr></table></figure>
+<li><p>在 Terminal，啟動 vim 編輯。</p>
+ <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">sudo vim /etc/environment</span><br></pre></td></tr></table></figure>
 </li>
-<li><p>啟動 vim 編輯，寫入以下內容（直接從這裡複製貼上服用也行）</p>
+<li><p>將以下內容寫入 <code>enviroment</code>（直接從這裡複製貼上服用也行）</p>
  <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">GTK_IM_MODULE=fcitx</span><br><span class="line">QT_IM_MODULE=fcitx</span><br><span class="line">XMODIFIERS=@im=fcitx</span><br></pre></td></tr></table></figure>
 <p> <img src="/pics/boshiamy/2021-10-22-manjaro-xfce-21-1-5-and-boshiamy/manjaro-xfce-21-1-5-and-boshiamy-02.webp"></p>
+</li>
+<li><p>存檔離開 vim 之後，在 Terminal 繼續下一道指令安裝 Fcitx 5 與嘸蝦米。</p>
+ <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">sudo pacman -S vim fcitx5 fcitx5-im fcitx5-chinese-addons fcitx5-configtool fcitx5-table-extra</span><br></pre></td></tr></table></figure>
 </li>
 <li><p>重開機。</p>
  <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">reboot</span><br></pre></td></tr></table></figure>
