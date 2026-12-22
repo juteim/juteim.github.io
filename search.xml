@@ -5500,52 +5500,6 @@
       </tags>
   </entry>
   <entry>
-    <title>安裝 Manjaro 與嘸蝦米</title>
-    <url>/boshiamy/installing-manjaro-and-boshiamy/</url>
-    <content><![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Manjaro 是 Arch Linux 的衍生版本，相較於 Arch Linux 的安裝方式，圖形介面的 Manjaro 顯得親切很多。</p>
-<p>今天，我也來試玩一下 Manjaro，並且在上面嘗試安裝嘸蝦米。</p>
-<h3 id="安裝-Manjaro"><a href="#安裝-Manjaro" class="headerlink" title="安裝 Manjaro"></a>安裝 Manjaro</h3><p>實在非常容易入手，在此，我放上截圖給大家參考。<img src="/pics/boshiamy/2021-10-22-installing-manjaro-and-boshiamy/installing-manjaro-and-boshiamy-01.webp"></p>
-<h3 id="在-Manjaro-上安裝-Fcitx-5-與嘸蝦米（圖文版）"><a href="#在-Manjaro-上安裝-Fcitx-5-與嘸蝦米（圖文版）" class="headerlink" title="在 Manjaro 上安裝 Fcitx 5 與嘸蝦米（圖文版）"></a>在 Manjaro 上安裝 Fcitx 5 與嘸蝦米（圖文版）</h3><ol>
-<li><p>直接先啟動 Terminal（Ctrl+Alt+T）。</p>
-</li>
-<li><p>在 Terminal，打以下的指令：</p>
- <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">sudo pacman -S vim fcitx5 fcitx5-im fcitx5-chinese-addons fcitx5-configtool fcitx5-table-extra</span><br><span class="line">sudo vim /etc/environment</span><br></pre></td></tr></table></figure>
-</li>
-<li><p>啟動 vim 編輯，寫入以下內容（直接從這裡複製貼上服用也行）</p>
- <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">GTK_IM_MODULE=fcitx</span><br><span class="line">QT_IM_MODULE=fcitx</span><br><span class="line">XMODIFIERS=@im=fcitx</span><br></pre></td></tr></table></figure>
-<p> <img src="/pics/boshiamy/2021-10-22-installing-manjaro-and-boshiamy/installing-manjaro-and-boshiamy-02.webp"></p>
-</li>
-<li><p>重開機。</p>
- <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">reboot</span><br></pre></td></tr></table></figure>
-<p> <img src="/pics/boshiamy/2021-10-22-installing-manjaro-and-boshiamy/installing-manjaro-and-boshiamy-03.webp"></p>
-</li>
-<li><p>重開機之後，右下角會出現一個鍵盤圖示，點右鍵進入「設定」。<img src="/pics/boshiamy/2021-10-22-installing-manjaro-and-boshiamy/installing-manjaro-and-boshiamy-04.webp"></p>
-</li>
-<li><p>在設定視窗裡，找到「可用輸入法：」下的搜尋框，我是打關鍵字「boshi」把嘸蝦米找出來並新增。<img src="/pics/boshiamy/2021-10-22-installing-manjaro-and-boshiamy/installing-manjaro-and-boshiamy-05.webp"></p>
-</li>
-<li><p>Ctrl+Space，就可以切換至嘸蝦米輸入法。<img src="/pics/boshiamy/2021-10-22-installing-manjaro-and-boshiamy/installing-manjaro-and-boshiamy-06.webp"></p>
-</li>
-</ol>
-<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
-<li><p>圖文版說明使用的 ISO 檔版本是 manjaro-xfce-21.1.5-211008-linux513.iso。</p>
-</li>
-<li><p>影片版說明使用的 ISO 檔版本是 manjaro-xfce-21.2.2-220123-linux515.iso。</p>
-</li>
-<li><p>Fcitx 5 真的很容易服用，使用起來也順順的。</p>
-</li>
-</ol>
-]]></content>
-      <categories>
-        <category>boshiamy</category>
-      </categories>
-      <tags>
-        <tag>linux</tag>
-        <tag>嘸蝦米</tag>
-        <tag>fcitx5-table-extra</tag>
-        <tag>manjaro</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>安裝 Linux Mint 20.3 Cinnamon 與嘸蝦米 feat. Fcitx 4</title>
     <url>/boshiamy/installing-linux-mint-20-3-cinnamon-and-boshiamy-feat-fcitx/</url>
     <content><![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>依據 <a href="https://zh.wikipedia.org/wiki/Linux_Mint">Linux Mint - 維基百科，自由的百科全書</a> 的資料，Linux Mint 有下列所述的特點。</p>
@@ -8884,11 +8838,11 @@ gdb -v
  <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">reboot</span><br></pre></td></tr></table></figure>
 <p> <img src="/pics/boshiamy/2021-10-22-manjaro-xfce-21-1-5-and-boshiamy/manjaro-xfce-21-1-5-and-boshiamy-03.webp"></p>
 </li>
-<li><p>重開機之後，右下角會出現一個鍵盤圖示，點右鍵進入「設定」。</p>
+<li><p>重開機之後，右下角會出現一個鍵盤圖示，點右鍵進入「設定」。<img src="/pics/boshiamy/2021-10-22-manjaro-xfce-21-1-5-and-boshiamy/manjaro-xfce-21-1-5-and-boshiamy-04.webp"></p>
 </li>
 <li><p>在設定視窗裡，找到「可用輸入法：」下的搜尋框，我是打關鍵字「boshi」把嘸蝦米找出來並新增。<img src="/pics/boshiamy/2021-10-22-manjaro-xfce-21-1-5-and-boshiamy/manjaro-xfce-21-1-5-and-boshiamy-01.webp"></p>
 </li>
-<li><p>Ctrl+Space，就可以切換至嘸蝦米輸入法。<img src="/pics/boshiamy/2021-10-22-manjaro-xfce-21-1-5-and-boshiamy/manjaro-xfce-21-1-5-and-boshiamy-04.webp"></p>
+<li><p>Ctrl+Space，就可以切換至嘸蝦米輸入法。<img src="/pics/boshiamy/2021-10-22-manjaro-xfce-21-1-5-and-boshiamy/manjaro-xfce-21-1-5-and-boshiamy-05.webp"></p>
 </li>
 </ol>
 <h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
