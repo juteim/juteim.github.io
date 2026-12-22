@@ -716,21 +716,21 @@
 </tr>
 </thead>
 <tbody><tr>
-<td><a href="#%E5%98%B8%E8%9D%A6%E7%B1%B3%E8%BC%B8%E5%85%A5%E6%B3%95-proandroid-%E7%89%88v-3122026-11-12-%E5%AE%98%E6%96%B9%E9%87%8B%E5%87%BA%E6%9B%B4%E6%96%B0">嘸蝦米輸入法 PRO</a></td>
+<td><a href="#%E5%98%B8%E8%9D%A6%E7%B1%B3%E8%BC%B8%E5%85%A5%E6%B3%95-PRO%EF%BC%88Android-%E7%89%88%EF%BC%89%EF%BC%9Av-3-1-2%EF%BC%882026-11-12-%E5%AE%98%E6%96%B9%E9%87%8B%E5%87%BA%E6%9B%B4%E6%96%B0%EF%BC%89">嘸蝦米輸入法 PRO</a></td>
 <td>試用 30 天，正式版 200 元</td>
 <td>內建</td>
 <td>△</td>
 <td>官方版本，持續更新</td>
 </tr>
 <tr>
-<td><a href="#%E5%B0%8F%E4%BC%81%E9%B5%9D%E8%BC%B8%E5%85%A5%E6%B3%955fcitx5-for-android">小企鵝輸入法5</a></td>
+<td><a href="#%E5%B0%8F%E4%BC%81%E9%B5%9D%E8%BC%B8%E5%85%A5%E6%B3%955%EF%BC%88Fcitx5-for-Android%EF%BC%89">小企鵝輸入法5</a></td>
 <td>免費</td>
 <td>需匯入（步驟較多）</td>
 <td>△</td>
 <td>穩定、iOS 版在開發者測試階段</td>
 </tr>
 <tr>
-<td><a href="#urkeyboard">UrKeyboard</a></td>
+<td><a href="#UrKeyboard">UrKeyboard</a></td>
 <td>130 元，訂閱 Pro 版：年繳 270 元、月繳 33 元</td>
 <td>選「蝦米.cin」，精靈協助設定</td>
 <td>✓ 120 元</td>
@@ -751,7 +751,7 @@
 <td>可調項目多、說明書詳實</td>
 </tr>
 <tr>
-<td><a href="#typingnote">TypingNote</a></td>
+<td><a href="#TypingNote">TypingNote</a></td>
 <td>試用 30 天，Pro 版 250 元</td>
 <td>需匯入，精靈協助設定</td>
 <td>✕</td>
@@ -765,7 +765,7 @@
 <td>內建查碼、字根表、練習</td>
 </tr>
 <tr>
-<td><a href="#onmybias-%E7%B1%B3">OnMyBias 米</a></td>
+<td><a href="#OnMyBias-%E7%B1%B3">OnMyBias 米</a></td>
 <td>免費</td>
 <td>需匯入</td>
 <td>✓</td>
@@ -7070,11 +7070,11 @@ gdb -v
 <td>不花錢就能使用基本功能的官蝦、未來可能下架，建議先下載</td>
 </tr>
 <tr>
-<td><a href="#%E8%9D%A6%E7%B1%B3%E9%8D%B5%E7%9B%A4">蝦米鍵盤（初代）</a></td>
+<td><a href="#%E8%9D%A6%E7%B1%B3%E9%8D%B5%E7%9B%A4">蝦米鍵盤</a></td>
 <td>付費</td>
 <td>內建</td>
 <td>△</td>
-<td>已下架的上古時期官蝦、曾經付費購買的伙伴可從購買紀錄下載</td>
+<td>初代、已下架的上古時期官蝦，曾經付費購買的伙伴可從購買紀錄下載</td>
 </tr>
 <tr>
 <td><a href="#%E5%8D%97%E6%A5%B5%E8%9D%A6%E9%8D%B5%E7%9B%A4">南極蝦鍵盤</a></td>
@@ -7084,21 +7084,21 @@ gdb -v
 <td>打繁出簡，Lite 版能滿足基本打字需求</td>
 </tr>
 <tr>
-<td><a href="#iacces-keyboard">iAcces Keyboard</a></td>
+<td><a href="#iAcces-Keyboard">iAcces Keyboard</a></td>
 <td>嘸蝦米 190 元；新機型需另購授權</td>
 <td>內購</td>
 <td>✕</td>
 <td>2 種不同的鍵盤配置、最早取得授權</td>
 </tr>
 <tr>
-<td><a href="#urkeyboard">UrKeyboard</a></td>
+<td><a href="#UrKeyboard">UrKeyboard</a></td>
 <td>120 元，訂閱 Pro 版：年繳 250 元、月繳 30 元</td>
 <td>選「蝦米.cin」，精靈協助設定</td>
 <td>✓ 130 元</td>
 <td>候選工具列、觸控校正</td>
 </tr>
 <tr>
-<td><a href="#kaiboard">Kaiboard</a></td>
+<td><a href="#Kaiboard">Kaiboard</a></td>
 <td>免費</td>
 <td>2.0.0 版之前：需額外設定；2.0.0 版（含）以後：需匯入</td>
 <td>✕</td>
@@ -7119,7 +7119,7 @@ gdb -v
 <td>高度客製化</td>
 </tr>
 <tr>
-<td><a href="#okidokey">OkidoKey</a></td>
+<td><a href="#OkidoKey">OkidoKey</a></td>
 <td>免費</td>
 <td>需匯入（檔名用小寫英文）</td>
 <td>✕</td>
@@ -7133,7 +7133,7 @@ gdb -v
 <td>開源</td>
 </tr>
 <tr>
-<td><a href="#onmybias-%E7%B1%B3">OnMyBias 米</a></td>
+<td><a href="#OnMyBias-%E7%B1%B3">OnMyBias 米</a></td>
 <td>免費</td>
 <td>需匯入</td>
 <td>✓</td>
