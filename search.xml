@@ -8824,7 +8824,7 @@ gdb -v
     <content><![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p><img src="/pics/boshiamy/2021-10-22-manjaro-xfce-21-1-5-and-boshiamy/manjaro-xfce-21-1-5-and-boshiamy-01.webp"></p>
 <p>Manjaro 是 Arch Linux 的衍生版本，相較於 Arch Linux 的安裝方式，圖形介面的 Manjaro 顯得親切很多。</p>
 <p>今天，我也來試玩一下 Manjaro，並且在上面嘗試安裝嘸蝦米。</p>
-<h3 id="在-Manjaro-上安裝-Fcitx-5-與嘸蝦米"><a href="#在-Manjaro-上安裝-Fcitx-5-與嘸蝦米" class="headerlink" title="在 Manjaro 上安裝 Fcitx 5 與嘸蝦米"></a>在 Manjaro 上安裝 Fcitx 5 與嘸蝦米</h3><ol>
+<h3 id="安裝-Fcitx-5-與嘸蝦米"><a href="#安裝-Fcitx-5-與嘸蝦米" class="headerlink" title="安裝 Fcitx 5 與嘸蝦米"></a>安裝 Fcitx 5 與嘸蝦米</h3><ol>
 <li><p>直接先啟動 Terminal（Ctrl+Alt+T）。</p>
 </li>
 <li><p>在 Terminal，打以下的指令：</p>
