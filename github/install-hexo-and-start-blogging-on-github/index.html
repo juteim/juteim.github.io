@@ -20,12 +20,12 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="前言我在 Windows 上使用 Hexo + GitHub 撰寫貼文一段時間，覺得這樣的搭配很方便、好用。">
+    <meta name="description" content="我在 Windows 上使用 Hexo + GitHub 撰寫貼文一段時間，覺得這樣的搭配很方便、好用。 之前，一直強調很容易設定，因為參考官網就大概可以成功，而且，網路上的教學與資源很多，我今天也寫一份下來，給自己當參考用，另外，如果覺得比較習慣我的敘述方式，也歡迎參考與討論。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="安裝與使用 Hexo 在 GitHub 上撰寫部落格">
 <meta property="og:url" content="https://jute.im/github/install-hexo-and-start-blogging-on-github/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="前言我在 Windows 上使用 Hexo + GitHub 撰寫貼文一段時間，覺得這樣的搭配很方便、好用。">
+<meta property="og:description" content="我在 Windows 上使用 Hexo + GitHub 撰寫貼文一段時間，覺得這樣的搭配很方便、好用。 之前，一直強調很容易設定，因為參考官網就大概可以成功，而且，網路上的教學與資源很多，我今天也寫一份下來，給自己當參考用，另外，如果覺得比較習慣我的敘述方式，也歡迎參考與討論。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/github/2021-07-18-install-hexo-and-start-blogging-on-github/install-hexo-and-start-blogging-on-github-01.webp">
 <meta property="og:image" content="https://jute.im/pics/github/2021-07-18-install-hexo-and-start-blogging-on-github/install-hexo-and-start-blogging-on-github-02.webp">
@@ -40,7 +40,7 @@
 <meta property="og:image" content="https://jute.im/pics/github/2021-07-18-install-hexo-and-start-blogging-on-github/install-hexo-and-start-blogging-on-github-11.webp">
 <meta property="og:image" content="https://jute.im/pics/github/2021-07-18-install-hexo-and-start-blogging-on-github/install-hexo-and-start-blogging-on-github-12.webp">
 <meta property="article:published_time" content="2021-07-18T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-25T09:08:33.993Z">
+<meta property="article:modified_time" content="2026-12-25T10:30:14.024Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="github">
 <meta property="article:tag" content="hexo">
@@ -94,7 +94,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"安裝與使用 Hexo 在 GitHub 上撰寫部落格","url":"https://jute.im/github/install-hexo-and-start-blogging-on-github/","datePublished":"2021-07-18T00:00:00.000Z","dateModified":"2026-12-25T09:08:33.993Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"前言我在 Windows 上使用 Hexo + GitHub 撰寫貼文一段時間，覺得這樣的搭配很方便、好用。","image":"https://jute.im/pics/github/2021-07-18-install-hexo-and-start-blogging-on-github/install-hexo-and-start-blogging-on-github-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"安裝與使用 Hexo 在 GitHub 上撰寫部落格","url":"https://jute.im/github/install-hexo-and-start-blogging-on-github/","datePublished":"2021-07-18T00:00:00.000Z","dateModified":"2026-12-25T10:30:14.024Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"我在 Windows 上使用 Hexo + GitHub 撰寫貼文一段時間，覺得這樣的搭配很方便、好用。 之前，一直強調很容易設定，因為參考官網就大概可以成功，而且，網路上的教學與資源很多，我今天也寫一份下來，給自己當參考用，另外，如果覺得比較習慣我的敘述方式，也歡迎參考與討論。","image":"https://jute.im/pics/github/2021-07-18-install-hexo-and-start-blogging-on-github/install-hexo-and-start-blogging-on-github-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -301,7 +301,7 @@
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
       <meta itemprop="name" content="安裝與使用 Hexo 在 GitHub 上撰寫部落格 | 存記">
-      <meta itemprop="description" content="">
+      <meta itemprop="description" content="我在 Windows 上使用 Hexo + GitHub 撰寫貼文一段時間，覺得這樣的搭配很方便、好用。 之前，一直強調很容易設定，因為參考官網就大概可以成功，而且，網路上的教學與資源很多，我今天也寫一份下來，給自己當參考用，另外，如果覺得比較習慣我的敘述方式，也歡迎參考與討論。">
     </span>
       <header class="post-header">
         <h1 class="post-title" itemprop="name headline">
@@ -346,6 +346,7 @@
     </span>
 </div>
 
+            <div class="post-description">我在 Windows 上使用 Hexo + GitHub 撰寫貼文一段時間，覺得這樣的搭配很方便、好用。 之前，一直強調很容易設定，因為參考官網就大概可以成功，而且，網路上的教學與資源很多，我今天也寫一份下來，給自己當參考用，另外，如果覺得比較習慣我的敘述方式，也歡迎參考與討論。</div>
         </div>
       </header>
 

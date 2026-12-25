@@ -20,12 +20,12 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="前言 NSIS (Nullsoft Scriptable Install System) 是一個建立安裝檔非常好用且免費的軟體。">
+    <meta name="description" content="NSIS (Nullsoft Scriptable Install System)&quot;) 是一個建立安裝檔非常好用且免費的軟體。 有鑑於資訊的發展日新月異，在進入主題之前，我先註明一下本次筆記內所使用的軟硬體概況： iMac Retina 4K，21.5 英寸，2017⋯">
 <meta property="og:type" content="article">
 <meta property="og:title" content="筆記我使用 NSIS 製作 Windows 安裝檔的過程">
 <meta property="og:url" content="https://jute.im/windows/my-note-about-creating-installers-for-windows-with-nsis/index.html">
 <meta property="og:site_name" content="存記">
-<meta property="og:description" content="前言 NSIS (Nullsoft Scriptable Install System) 是一個建立安裝檔非常好用且免費的軟體。">
+<meta property="og:description" content="NSIS (Nullsoft Scriptable Install System)&quot;) 是一個建立安裝檔非常好用且免費的軟體。 有鑑於資訊的發展日新月異，在進入主題之前，我先註明一下本次筆記內所使用的軟硬體概況： iMac Retina 4K，21.5 英寸，2017⋯">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-01.webp">
 <meta property="og:image" content="https://jute.im/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-02.webp">
@@ -35,7 +35,7 @@
 <meta property="og:image" content="https://jute.im/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-06.webp">
 <meta property="og:image" content="https://jute.im/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-07.webp">
 <meta property="article:published_time" content="2021-07-29T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-25T09:08:34.022Z">
+<meta property="article:modified_time" content="2026-12-25T10:30:14.063Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="software">
 <meta property="article:tag" content="windows">
@@ -88,7 +88,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"筆記我使用 NSIS 製作 Windows 安裝檔的過程","url":"https://jute.im/windows/my-note-about-creating-installers-for-windows-with-nsis/","datePublished":"2021-07-29T00:00:00.000Z","dateModified":"2026-12-25T09:08:34.022Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"前言 NSIS (Nullsoft Scriptable Install System) 是一個建立安裝檔非常好用且免費的軟體。","image":"https://jute.im/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"筆記我使用 NSIS 製作 Windows 安裝檔的過程","url":"https://jute.im/windows/my-note-about-creating-installers-for-windows-with-nsis/","datePublished":"2021-07-29T00:00:00.000Z","dateModified":"2026-12-25T10:30:14.063Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"NSIS (Nullsoft Scriptable Install System)\") 是一個建立安裝檔非常好用且免費的軟體。 有鑑於資訊的發展日新月異，在進入主題之前，我先註明一下本次筆記內所使用的軟硬體概況： iMac Retina 4K，21.5 英寸，2017⋯","image":"https://jute.im/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -295,7 +295,7 @@
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
       <meta itemprop="name" content="筆記我使用 NSIS 製作 Windows 安裝檔的過程 | 存記">
-      <meta itemprop="description" content="">
+      <meta itemprop="description" content="NSIS (Nullsoft Scriptable Install System)&quot;) 是一個建立安裝檔非常好用且免費的軟體。 有鑑於資訊的發展日新月異，在進入主題之前，我先註明一下本次筆記內所使用的軟硬體概況： iMac Retina 4K，21.5 英寸，2017⋯">
     </span>
       <header class="post-header">
         <h1 class="post-title" itemprop="name headline">
@@ -340,6 +340,7 @@
     </span>
 </div>
 
+            <div class="post-description">NSIS (Nullsoft Scriptable Install System)") 是一個建立安裝檔非常好用且免費的軟體。 有鑑於資訊的發展日新月異，在進入主題之前，我先註明一下本次筆記內所使用的軟硬體概況： iMac Retina 4K，21.5 英寸，2017⋯</div>
         </div>
       </header>
 
