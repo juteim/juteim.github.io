@@ -128,7 +128,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/reviews/love-your-enemy/</loc>
+    <loc>https://jute.im/reviews/love-scout/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -137,7 +137,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/reviews/love-scout/</loc>
+    <loc>https://jute.im/reviews/love-your-enemy/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -227,15 +227,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/lifestyle/whittard/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/lifestyle/wacookies-black-tea-ice-cream-bar/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -245,7 +236,34 @@
   </url>
   
   <url>
+    <loc>https://jute.im/lifestyle/whittard/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/windows/windows-live-messenger-9-0/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/boshiamy/zorin-os-16-3-core-and-boshiamy/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/boshiamy/zorin-os-17-3-core-and-boshiamy/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -272,24 +290,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/zorin-os-17-3-core-and-boshiamy/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/boshiamy/zorin-os-16-3-core-and-boshiamy/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/linux/using-ubuntu-8-10-in-my-office/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -308,15 +308,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/using-gcin-with-boshiamy-on-fedora-core-4/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/linux/using-hp-photosmart-c4385-on-ubuntu-8-04/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -326,7 +317,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/apple/using-clang-in-visual-studio-code-on-macos-mojave/</loc>
+    <loc>https://jute.im/boshiamy/using-gcin-with-boshiamy-on-fedora-core-4/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -344,6 +335,15 @@
   </url>
   
   <url>
+    <loc>https://jute.im/apple/using-clang-in-visual-studio-code-on-macos-mojave/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/boshiamy/using-fcitx5-with-boshiamy-on-debian-11/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -353,7 +353,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/urkeyboard-ios-version-2-4-4-2/</loc>
+    <loc>https://jute.im/boshiamy/urkeyboard-and-boshiamy/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -362,7 +362,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/urkeyboard-and-boshiamy/</loc>
+    <loc>https://jute.im/boshiamy/urkeyboard-ios-version-2-4-4-2/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -389,7 +389,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/upgrade-to-manjaro-linux-22-1-0-from-manjaro-linux-22-0-5/</loc>
+    <loc>https://jute.im/linux/upgrade-to-ubuntu-22-04-2-lts-from-ubuntu-22-04-1-lts/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -398,7 +398,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/upgrade-to-ubuntu-22-04-2-lts-from-ubuntu-22-04-1-lts/</loc>
+    <loc>https://jute.im/linux/upgrade-to-manjaro-linux-22-1-0-from-manjaro-linux-22-0-5/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -425,7 +425,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/upgrade-to-fedora-37-from-fedora-35/</loc>
+    <loc>https://jute.im/linux/upgrade-to-linux-mint-22-from-linux-mint-22-beta/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -434,7 +434,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/upgrade-to-linux-mint-22-from-linux-mint-22-beta/</loc>
+    <loc>https://jute.im/linux/upgrade-to-fedora-37-from-fedora-35/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -479,7 +479,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/ubuntu-23-04-and-boshiamy/</loc>
+    <loc>https://jute.im/linux/ubuntu-22-10/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -488,7 +488,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/ubuntu-22-10/</loc>
+    <loc>https://jute.im/boshiamy/ubuntu-23-04-and-boshiamy/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -506,7 +506,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/ubuntu-20-04-3-lts/</loc>
+    <loc>https://jute.im/boshiamy/ubuntu-22-04-lts-and-official-boshiamy-ibus-table/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -515,7 +515,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/ubuntu-22-04-lts-and-official-boshiamy-ibus-table/</loc>
+    <loc>https://jute.im/linux/ubuntu-20-04-3-lts/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -533,15 +533,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/typingnote-and-boshiamy/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/boshiamy/ubuntu-20-04-3-lts-and-boshiamy-feat-ibus/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -551,7 +542,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/things-to-do-after-installing-mx-linux-mx-21/</loc>
+    <loc>https://jute.im/boshiamy/typingnote-and-boshiamy/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -561,6 +552,15 @@
   
   <url>
     <loc>https://jute.im/linux/things-to-do-after-installing-ubuntu-24-04-lts/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/linux/things-to-do-after-installing-mx-linux-mx-21/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -587,7 +587,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/google/switch-from-ios-18-3-to-android-15/</loc>
+    <loc>https://jute.im/google/switch-from-ios-15-5-to-android-12/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -596,7 +596,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/google/switch-from-ios-15-5-to-android-12/</loc>
+    <loc>https://jute.im/google/switch-from-ios-18-3-to-android-15/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -632,15 +632,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/slackware-15-0/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/linux/solus-4-4/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -651,6 +642,15 @@
   
   <url>
     <loc>https://jute.im/linux/solus-budgie-4-6/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/linux/slackware-15-0/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -695,7 +695,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/lifestyle/ringke-fusion-ipad-air-5-10-9/</loc>
+    <loc>https://jute.im/linux/rosa-linux-12-5/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -704,7 +704,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/rosa-linux-12-5/</loc>
+    <loc>https://jute.im/linux/risios-37-1-1/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -722,7 +722,16 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/risios-37-1-1/</loc>
+    <loc>https://jute.im/lifestyle/ringke-fusion-ipad-air-5-10-9/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/linux/pop_os-22-04-lts/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -749,34 +758,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/pop_os-22-04-lts/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/lifestyle/razer-basilisk-v3-pro/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/lifestyle/razer-blackwidow-v4-x/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/lifestyle/razer-huntsman-v3-pro-tenkeyless/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -794,7 +776,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/lifestyle/razer-ornata-v3-tenkeyless/</loc>
+    <loc>https://jute.im/lifestyle/razer-blackwidow-v4-x/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -812,7 +794,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/opening-boshiamy-on-linux/</loc>
+    <loc>https://jute.im/lifestyle/razer-huntsman-v3-pro-tenkeyless/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -821,7 +803,16 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/opensuse-11-1/</loc>
+    <loc>https://jute.im/lifestyle/razer-ornata-v3-tenkeyless/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/boshiamy/opening-boshiamy-on-linux/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -839,7 +830,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/opensuse-leap-16-0-beta/</loc>
+    <loc>https://jute.im/linux/opensuse-11-1/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -866,7 +857,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/opensuse-tumbleweed-snapshot20231018-and-boshiamy/</loc>
+    <loc>https://jute.im/linux/opensuse-leap-16-0-beta/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -875,7 +866,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/openvanilla-1-6-2-and-boshiamy-unix-table/</loc>
+    <loc>https://jute.im/boshiamy/opensuse-tumbleweed-snapshot20231018-and-boshiamy/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -894,6 +885,15 @@
   
   <url>
     <loc>https://jute.im/windows/palm-desktop-by-access-62-for-windows/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/boshiamy/openvanilla-1-6-2-and-boshiamy-unix-table/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -938,7 +938,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/nitrux-1-8-0/</loc>
+    <loc>https://jute.im/lifestyle/nintendo-switch-oled/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -947,7 +947,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/lifestyle/nintendo-switch-oled/</loc>
+    <loc>https://jute.im/linux/nitrux-1-8-0/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -965,7 +965,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/onmybias-ios-version/</loc>
+    <loc>https://jute.im/lifestyle/one-million-steps-above-60days/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -974,7 +974,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/lifestyle/one-million-steps-above-60days/</loc>
+    <loc>https://jute.im/boshiamy/onmybias-ios-version/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1001,7 +1001,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/my-review-of-installing-fcitx-with-boshiamy-table-on-linux/</loc>
+    <loc>https://jute.im/apple/my-review-of-using-apple-watch-series-10-jet-black-about-four-months/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1010,7 +1010,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/apple/my-review-of-using-apple-watch-series-10-jet-black-about-four-months/</loc>
+    <loc>https://jute.im/boshiamy/my-review-of-installing-fcitx-with-boshiamy-table-on-linux/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1028,15 +1028,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/windows/my-note-about-creating-installers-for-windows-with-nsis/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/lifestyle/my-first-experience-of-using-goingbus/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1046,7 +1037,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/manjaro-xfce-23-0-and-boshiamy/</loc>
+    <loc>https://jute.im/windows/my-note-about-creating-installers-for-windows-with-nsis/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1064,6 +1055,24 @@
   </url>
   
   <url>
+    <loc>https://jute.im/apple/more-important-things-for-me-than-the-versus-between-apple-m1-and-intel/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/boshiamy/manjaro-xfce-23-0-and-boshiamy/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/linux/migrating-from-xfce-to-gnome-on-arch-linux/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1073,7 +1082,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/apple/more-important-things-for-me-than-the-versus-between-apple-m1-and-intel/</loc>
+    <loc>https://jute.im/linux/mx-linux-mx-23/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1091,7 +1100,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/mx-linux-mx-23/</loc>
+    <loc>https://jute.im/github/my-blog-migration-history/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1118,15 +1127,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/github/my-blog-migration-history/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/linux/lmde-5/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1137,6 +1137,15 @@
   
   <url>
     <loc>https://jute.im/linux/lmde-6/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/lifestyle/mac-no-11-owner-wedding/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1172,15 +1181,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/lifestyle/mac-no-11-owner-wedding/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/boshiamy/manjaro-xfce-21-1-5-and-boshiamy/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1199,15 +1199,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/linux-mint-22-beta/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/linux/linux-mint-on-parallels-desktop-15/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1217,7 +1208,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/legacyos-2023/</loc>
+    <loc>https://jute.im/linux/linux-mint-22-beta/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1244,16 +1235,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/lime-ime-ios-version-and-boshiamy/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/linux/linux-lite-6-2/</loc>
+    <loc>https://jute.im/linux/legacyos-2023/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1271,7 +1253,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/linux-mint-21-1-and-boshiamy-feat-fcitx5-table-extra/</loc>
+    <loc>https://jute.im/boshiamy/lime-ime-ios-version-and-boshiamy/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1289,25 +1271,25 @@
   </url>
   
   <url>
+    <loc>https://jute.im/linux/linux-lite-6-2/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/boshiamy/linux-mint-21-1-and-boshiamy-feat-fcitx5-table-extra/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/boshiamy/linux-mint-22-and-boshiamy-feat-fcitx5-table-extra/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/apple/iphone-se-3/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/boshiamy/ixhiamy-3-rev-1-2-6/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1325,7 +1307,34 @@
   </url>
   
   <url>
+    <loc>https://jute.im/apple/iphone-se-3/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/boshiamy/ixhiamy-3/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/boshiamy/ixhiamy-3-rev-1-2-6/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/github/jute-im-maintenance-2026/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1352,15 +1361,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/github/jute-im-maintenance-2026/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/apple/iphone-16e/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1379,7 +1379,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/apple/ios-15-5/</loc>
+    <loc>https://jute.im/boshiamy/installing-zorin-os-16-core-and-boshiamy/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1406,7 +1406,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/installing-zorin-os-16-core-and-boshiamy/</loc>
+    <loc>https://jute.im/apple/ios-15-5/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1442,6 +1442,15 @@
   </url>
   
   <url>
+    <loc>https://jute.im/linux/installing-visual-studio-code-on-ubuntu-20-04-lts/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/linux/installing-virtualbox-6-1-26-on-fedora-34/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1460,7 +1469,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/installing-visual-studio-code-on-ubuntu-20-04-lts/</loc>
+    <loc>https://jute.im/windows/installing-visual-studio-code-on-windows-ep2/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1470,15 +1479,6 @@
   
   <url>
     <loc>https://jute.im/windows/installing-visual-studio-code-on-windows-ep1/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/windows/installing-visual-studio-code-on-windows-ep2/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1505,15 +1505,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/installing-yellow-dog-linux-step-2/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/linux/installing-yellow-dog-linux-step-1/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1524,6 +1515,15 @@
   
   <url>
     <loc>https://jute.im/linux/installing-yellow-dog-linux-step-3/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/linux/installing-yellow-dog-linux-step-2/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1550,6 +1550,15 @@
   </url>
   
   <url>
+    <loc>https://jute.im/linux/installing-ubuntu-8-10-using-wubi-on-windows-vista/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/linux/installing-ubuntu-8-04-using-wubi-on-windows-xp/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1560,15 +1569,6 @@
   
   <url>
     <loc>https://jute.im/linux/installing-ubuntu-8-10-using-wubi-on-windows-xp/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/linux/installing-ubuntu-8-10-using-wubi-on-windows-vista/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1604,6 +1604,15 @@
   </url>
   
   <url>
+    <loc>https://jute.im/boshiamy/installing-pop_os-21-04-and-boshiamy/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/linux/installing-pop_os-20-04-lts-on-asus-m32cd/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1622,16 +1631,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/installing-pop_os-21-04-and-boshiamy/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/boshiamy/installing-gcin-and-boshiamy-on-ubuntu-8-10/</loc>
+    <loc>https://jute.im/boshiamy/installing-ibus-table-for-boshiamy-on-ubuntu-20-04-lts/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1649,7 +1649,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/installing-ibus-table-for-boshiamy-on-ubuntu-20-04-lts/</loc>
+    <loc>https://jute.im/boshiamy/installing-gcin-and-boshiamy-on-ubuntu-8-10/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1685,6 +1685,15 @@
   </url>
   
   <url>
+    <loc>https://jute.im/boshiamy/installing-fcitx-5-with-boshiamy-on-fedora-41/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/boshiamy/installing-fcitx-5-with-boshiamy-on-fedora-34/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1695,15 +1704,6 @@
   
   <url>
     <loc>https://jute.im/boshiamy/installing-fcitx-with-boshiamy-table-on-opensuse-leap-15-3/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/boshiamy/installing-fcitx-5-with-boshiamy-on-fedora-41/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1757,7 +1757,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/installing-debian-11-and-boshiamy/</loc>
+    <loc>https://jute.im/apple/installing-clear-linux-on-usb-hdd-with-my-imac-retina-4k-2017/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1766,7 +1766,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/apple/installing-clear-linux-on-usb-hdd-with-my-imac-retina-4k-2017/</loc>
+    <loc>https://jute.im/boshiamy/installing-debian-11-and-boshiamy/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1802,7 +1802,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/installing-boshiamy-on-lubuntu-18-04/</loc>
+    <loc>https://jute.im/boshiamy/installing-boshiamy-table-for-fcitx-on-debian-10-10/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1811,7 +1811,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/installing-boshiamy-table-for-fcitx-on-debian-10-10/</loc>
+    <loc>https://jute.im/boshiamy/installing-boshiamy-on-lubuntu-18-04/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1829,7 +1829,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/apple/installing-arch-linux-on-my-mac-mini/</loc>
+    <loc>https://jute.im/boshiamy/installing-arch-linux-and-boshiamy/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1838,7 +1838,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/installing-arch-linux-and-boshiamy/</loc>
+    <loc>https://jute.im/apple/installing-arch-linux-on-my-mac-mini/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1865,7 +1865,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/windows/installing-and-setting-of-microsoft-garage-mouse-without-borders/</loc>
+    <loc>https://jute.im/linux/installing-and-running-contest-management-system/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1874,7 +1874,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/installing-and-running-contest-management-system/</loc>
+    <loc>https://jute.im/windows/installing-and-setting-of-microsoft-garage-mouse-without-borders/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1910,6 +1910,15 @@
   </url>
   
   <url>
+    <loc>https://jute.im/boshiamy/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/google/import-google-takeout-by-thunderbird-with-importexporttools-ng/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1928,25 +1937,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/install-chinese-input-method-on-linux-lite-6-6-feat-fcitx-5/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/boshiamy/ibus-with-boshiamy-on-mx-linux-mx-21/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/windows/ie-tab/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1964,7 +1955,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/apple/how-to-get-old-versions-of-macos/</loc>
+    <loc>https://jute.im/windows/ie-tab/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1974,6 +1965,15 @@
   
   <url>
     <loc>https://jute.im/boshiamy/ibus-with-boshiamy-on-legacyos-2023/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/apple/how-to-get-old-versions-of-macos/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2000,15 +2000,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/gufw-firewall-feat-manjaro/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/windows/google-toolbar-6-for-ie/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -2018,7 +2009,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/github/github-account-and-accessing-credential-manager/</loc>
+    <loc>https://jute.im/linux/gufw-firewall-feat-manjaro/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2036,7 +2027,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/windows/google-toolbar-5-for-ie/</loc>
+    <loc>https://jute.im/github/github-account-and-accessing-credential-manager/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2045,7 +2036,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/garuda-linux-kde-dr460nized-edition/</loc>
+    <loc>https://jute.im/windows/google-toolbar-5-for-ie/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2063,7 +2054,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/gcin-android-version-and-boshiamy/</loc>
+    <loc>https://jute.im/linux/garuda-linux-kde-dr460nized-edition/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2072,7 +2063,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/lifestyle/flashfire-sp3500-and-sp3600/</loc>
+    <loc>https://jute.im/boshiamy/gcin-android-version-and-boshiamy/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2091,6 +2082,15 @@
   
   <url>
     <loc>https://jute.im/boshiamy/freebsd-14-0-and-l10n/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/lifestyle/flashfire-sp3500-and-sp3600/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2126,7 +2126,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/apple/finally-i-upgraded-my-imac-to-macos-mojave/</loc>
+    <loc>https://jute.im/lifestyle/fitbit-charge-4/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2135,7 +2135,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/lifestyle/fitbit-charge-4/</loc>
+    <loc>https://jute.im/apple/finally-i-upgraded-my-imac-to-macos-mojave/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2153,7 +2153,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/fcitx5-with-fcitx5-table-extra-on-ubuntu-22-04-1-lts/</loc>
+    <loc>https://jute.im/linux/fcitx5-with-chewing-on-ubuntu-22-04-lts/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2162,7 +2162,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/fcitx5-with-chewing-on-ubuntu-22-04-lts/</loc>
+    <loc>https://jute.im/boshiamy/fcitx5-with-fcitx5-table-extra-on-ubuntu-22-04-1-lts/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2189,7 +2189,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/fedora-35-and-boshiamy-feat-fcitx5/</loc>
+    <loc>https://jute.im/linux/fedora-35-workstation/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2207,7 +2207,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/fedora-35-workstation/</loc>
+    <loc>https://jute.im/boshiamy/fedora-35-and-boshiamy-feat-fcitx5/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2217,15 +2217,6 @@
   
   <url>
     <loc>https://jute.im/boshiamy/fedora-38-and-boshiamy/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/linux/fedora-40/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2252,6 +2243,15 @@
   </url>
   
   <url>
+    <loc>https://jute.im/linux/fedora-40/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/windows/downgrade-back-to-windows-10/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -2270,25 +2270,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/windows/enable-ahci-on-windows-10-via-cmd/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/linux/elementary-os-7-1/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/linux/endeavouros-artemis-nova-22-9/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2315,7 +2297,16 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/fcitx5-with-boshiamy-and-chewing-on-archlabs-linux-2023-01-20/</loc>
+    <loc>https://jute.im/windows/enable-ahci-on-windows-10-via-cmd/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/linux/endeavouros-artemis-nova-22-9/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2334,6 +2325,15 @@
   
   <url>
     <loc>https://jute.im/boshiamy/fcitx5-with-boshiamy-and-chewing-on-endeavouros-artemis-nova-22-9/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/boshiamy/fcitx5-with-boshiamy-and-chewing-on-archlabs-linux-2023-01-20/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2369,15 +2369,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/linux/cachyos-desktop-linux-250422/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/linux/caprine/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -2405,7 +2396,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/apple/cp-value-of-protecting-product-for-iphone/</loc>
+    <loc>https://jute.im/lifestyle/cozzi-market/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2423,7 +2414,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/lifestyle/cozzi-market/</loc>
+    <loc>https://jute.im/linux/cachyos-desktop-linux-250422/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2432,16 +2423,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/boshiamyhelper-1-3-0/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/boshiamy/boshiamyhelper/</loc>
+    <loc>https://jute.im/apple/cp-value-of-protecting-product-for-iphone/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2459,7 +2441,16 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/boshiamy-and-mac/</loc>
+    <loc>https://jute.im/boshiamy/boshiamyhelper/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/boshiamy/boshiamyhelper-1-3-0/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2478,6 +2469,15 @@
   
   <url>
     <loc>https://jute.im/boshiamy/boshiamy-for-mac-os-x/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/boshiamy/boshiamy-and-mac/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2531,6 +2531,15 @@
   </url>
   
   <url>
+    <loc>https://jute.im/apple/apple-released-ios-18-3-and-should-i-upgrade-my-iphone/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/linux/archlabs-linux-2023-01-20/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -2541,15 +2550,6 @@
   
   <url>
     <loc>https://jute.im/linux/archcraft-2023-01-01/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/apple/apple-released-ios-18-3-and-should-i-upgrade-my-iphone/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2594,7 +2594,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/boshiamy/about-the-setting-of-ixhiamy-2-for-ios-and-ipados/</loc>
+    <loc>https://jute.im/lifestyle/acer-aspire-tc-1660-desktop-feat-cooler-master/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2603,7 +2603,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/lifestyle/acer-aspire-tc-1660-desktop-feat-cooler-master/</loc>
+    <loc>https://jute.im/boshiamy/about-the-setting-of-ixhiamy-2-for-ios-and-ipados/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2785,27 +2785,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/tags/android/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/tags/google/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/tags/software/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/tags/clearlinux/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -2841,6 +2820,20 @@
   </url>
   
   <url>
+    <loc>https://jute.im/tags/android/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/tags/google/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/tags/ios/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -2856,6 +2849,34 @@
   
   <url>
     <loc>https://jute.im/tags/upgrade/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/tags/software/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/tags/koreandrama/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/tags/netflix/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/tags/soapopera/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -2911,34 +2932,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/tags/koreandrama/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/tags/netflix/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/tags/soapopera/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/tags/fcitx5/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/tags/anime/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -2967,6 +2960,13 @@
   </url>
   
   <url>
+    <loc>https://jute.im/tags/fcitx5/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://jute.im/tags/iphone/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -2975,13 +2975,6 @@
   
   <url>
     <loc>https://jute.im/tags/debian/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://jute.im/tags/firmware/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3010,6 +3003,13 @@
   
   <url>
     <loc>https://jute.im/tags/endeavouros/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/tags/firmware/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3051,14 +3051,14 @@
   </url>
   
   <url>
-    <loc>https://jute.im/tags/nintendo/</loc>
+    <loc>https://jute.im/tags/freebsd/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://jute.im/tags/freebsd/</loc>
+    <loc>https://jute.im/tags/nintendo/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3170,14 +3170,14 @@
   </url>
   
   <url>
-    <loc>https://jute.im/tags/solus/</loc>
+    <loc>https://jute.im/tags/movie/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://jute.im/tags/movie/</loc>
+    <loc>https://jute.im/tags/solus/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3200,13 +3200,6 @@
   </url>
   
   <url>
-    <loc>https://jute.im/categories/google/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://jute.im/categories/apple/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -3221,7 +3214,7 @@
   </url>
   
   <url>
-    <loc>https://jute.im/categories/github/</loc>
+    <loc>https://jute.im/categories/google/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3229,6 +3222,13 @@
   
   <url>
     <loc>https://jute.im/categories/reviews/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://jute.im/categories/github/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
