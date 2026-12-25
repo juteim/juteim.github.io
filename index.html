@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
-
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next-jute.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next-jute.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next-jute.png">
@@ -16,10 +16,9 @@
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="一字一結，存記成我">
 <meta property="og:type" content="website">
@@ -53,7 +52,7 @@
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.umd.js" integrity="sha256-QnJV4HT5r8i89ovZGRD86iynZqHerEbT2xt69vDM36I=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
 <script src="/js/third-party/search/local-search.js" defer></script>
@@ -72,12 +71,15 @@
 
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4821894216366631" crossorigin="anonymous"></script>
+
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
+<link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"存記","description":"一字一結，存記成我","url":"https://jute.im"}</script>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
@@ -111,7 +113,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">73</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-guides"><a href="/guides/" rel="section"><i class="fa fa-compass fa-fw"></i>主題指南</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">65</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜尋
         </a>
@@ -185,7 +187,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">73</span>
+        <span class="site-state-item-count">65</span>
         <span class="site-state-item-name">標籤</span></a>
       </div>
   </nav>
@@ -286,7 +288,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>入手 Suzuki Swift 第 4 代之前，我去試車，只有試 Apple CarPlay，再看官網與網路上的分享，就認為 Apple CarPlay 與 Android Auto 已經都做成無線。然而，實際上好像不是這樣。<img src="/pics/unboxing/2026-12-09-alc-i7/alc-i7-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>入手 Suzuki Swift 第 4 代之前，我去試車，只有試 Apple CarPlay，再看官網與網路上的分享，就認為 Apple CarPlay 與 Android Auto 已經都做成無線。然而，實際上好像不是這樣。<img src="/pics/unboxing/2026-12-09-alc-i7/alc-i7-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/lifestyle/alc-i7/#more" rel="contents">
@@ -386,7 +388,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p><a href="/">jute.im</a> 的「jute」是黃麻，可以搓成麻繩，取「結繩記事」之意，今年也正式把網站定名為「存記」。寫了這麼多年，這條麻繩有些地方鬆了：放在 Flickr 上的圖片陸續失效，文章分類與標籤越分越細，反而顯得雜亂，連 Ubuntu 的標籤頁都會點出 404。<img src="/pics/github/2026-11-29-jute-im-maintenance-2026/jute-im-maintenance-2026-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p><a href="/">jute.im</a> 的「jute」是黃麻，可以搓成麻繩，取「結繩記事」之意，今年也正式把網站定名為「存記」。寫了這麼多年，這條麻繩有些地方鬆了：放在 Flickr 上的圖片陸續失效，文章分類與標籤越分越細，反而顯得雜亂，連 Ubuntu 的標籤頁都會點出 404。<img src="/pics/github/2026-11-29-jute-im-maintenance-2026/jute-im-maintenance-2026-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/github/jute-im-maintenance-2026/#more" rel="contents">
@@ -486,7 +488,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>2026-11-12，行易有限公司釋出嘸蝦米輸入法 PRO（Android 版）重要的更新，版本號為 v 3.1.2。<img src="/pics/boshiamy/2026-11-18-boshiamy-pro-android-version-3-1-2/boshiamy-pro-android-version-3-1-2-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>2026-11-12，行易有限公司釋出嘸蝦米輸入法 PRO（Android 版）重要的更新，版本號為 v 3.1.2。<img src="/pics/boshiamy/2026-11-18-boshiamy-pro-android-version-3-1-2/boshiamy-pro-android-version-3-1-2-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/boshiamy-pro-android-version-3-1-2/#more" rel="contents">
@@ -586,7 +588,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>本篇是紀錄我在 11 吋 iPad Air（M2）升級 Kaiboard 到 2.0.0 版後，服用嘸蝦米輸入法的設定流程與心得。<img src="/pics/boshiamy/2026-11-01-kaiboard-2-0-1-and-boshiamy-feat-ipad-air-11-inch-m2/kaiboard-2-0-1-and-boshiamy-feat-ipad-air-11-inch-m2-01.webp"><br>※如果您所使用的「Kaiboard」版本號是 2.0.0 之前的，可以走傳送門參考之前版本的文章：<a href="/boshiamy/kaiboard-and-boshiamy/">Kaiboard 與嘸蝦米輸入法</a>。</p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>本篇是紀錄我在 11 吋 iPad Air（M2）升級 Kaiboard 到 2.0.0 版後，服用嘸蝦米輸入法的設定流程與心得。<img src="/pics/boshiamy/2026-11-01-kaiboard-2-0-1-and-boshiamy-feat-ipad-air-11-inch-m2/kaiboard-2-0-1-and-boshiamy-feat-ipad-air-11-inch-m2-01.webp"><br>※如果您所使用的「Kaiboard」版本號是 2.0.0 之前的，可以走傳送門參考之前版本的文章：<a href="/boshiamy/kaiboard-and-boshiamy/">Kaiboard 與嘸蝦米輸入法</a>。</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/kaiboard-2-0-1-and-boshiamy-feat-ipad-air-11-inch-m2/#more" rel="contents">
@@ -686,7 +688,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>忘了多久之前，只要幫 <a href="/">jute.im</a> 推送更新文章，就會跳出錯誤訊息，由於沒有影響部落格運作，我就一直擺著沒有處理。<img src="/pics/github/2026-10-03-upgrade-next-version-to-8-29-0-feat-claude/upgrade-next-version-to-8-29-0-feat-claude-01.webp">中秋節連續幾天的假期，終於讓我提起勁來處理。</p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>忘了多久之前，只要幫 <a href="/">jute.im</a> 推送更新文章，就會跳出錯誤訊息，由於沒有影響部落格運作，我就一直擺著沒有處理。<img src="/pics/github/2026-10-03-upgrade-next-version-to-8-29-0-feat-claude/upgrade-next-version-to-8-29-0-feat-claude-01.webp">中秋節連續幾天的假期，終於讓我提起勁來處理。</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/github/upgrade-next-version-to-8-29-0-feat-claude/#more" rel="contents">
@@ -786,7 +788,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>「蝦米助手」是我在 Mobile01 看到的，這支鍵盤非常年輕，今天要分享的是後續釋出的 1.3.0 版之使用心得。<img src="/pics/boshiamy/2026-09-28-boshiamyhelper-1-3-0/boshiamyhelper-1-3-0-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>「蝦米助手」是我在 Mobile01 看到的，這支鍵盤非常年輕，今天要分享的是後續釋出的 1.3.0 版之使用心得。<img src="/pics/boshiamy/2026-09-28-boshiamyhelper-1-3-0/boshiamyhelper-1-3-0-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/boshiamyhelper-1-3-0/#more" rel="contents">
@@ -886,7 +888,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>「OnMyBias 米」, 一開始是我在 <a target="_blank" rel="noopener" href="https://www.facebook.com/groups/166192980489031/permalink/2540053293102976/">嘸蝦米社團 | 根據 Yabomish 的 MacOS 無蝦米輸入法，我把它移植到 Android 平台上，發布了 OnMyBias 輸入法 | Facebook</a> 看到的。除了是一支問世不久的鍵盤，目前更新速度很快，讓人意外的是 Android 平台上釋出不久，很快地就迎來 iOS 平台上的版本。<img src="/pics/boshiamy/2026-09-05-onmybias-ios-version/onmybias-ios-version-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>「OnMyBias 米」, 一開始是我在 <a target="_blank" rel="noopener" href="https://www.facebook.com/groups/166192980489031/permalink/2540053293102976/">嘸蝦米社團 | 根據 Yabomish 的 MacOS 無蝦米輸入法，我把它移植到 Android 平台上，發布了 OnMyBias 輸入法 | Facebook</a> 看到的。除了是一支問世不久的鍵盤，目前更新速度很快，讓人意外的是 Android 平台上釋出不久，很快地就迎來 iOS 平台上的版本。<img src="/pics/boshiamy/2026-09-05-onmybias-ios-version/onmybias-ios-version-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/onmybias-ios-version/#more" rel="contents">
@@ -986,7 +988,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Android 上嘸蝦米輸入法相關的鍵盤越來越多，今天，索性將我自己在 Android 上使用過的相關鍵盤的介面截圖下來，做個簡單的分享。<br><img src="/pics/boshiamy/2026-08-20-android-and-boshiamy/android-and-boshiamy-01.webp">※2026-08-20，加入「OnMyBias 米」的使用心得。</p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>Android 上嘸蝦米輸入法相關的鍵盤越來越多，今天，索性將我自己在 Android 上使用過的相關鍵盤的介面截圖下來，做個簡單的分享。<br><img src="/pics/boshiamy/2026-08-20-android-and-boshiamy/android-and-boshiamy-01.webp">※2026-08-20，加入「OnMyBias 米」的使用心得。</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/android-and-boshiamy/#more" rel="contents">
@@ -1086,7 +1088,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>「OnMyBias 米」是我在 <a target="_blank" rel="noopener" href="https://www.facebook.com/groups/166192980489031/permalink/2540053293102976/">嘸蝦米社團 | 根據 Yabomish 的 MacOS 無蝦米輸入法，我把它移植到 Android 平台上，發布了 OnMyBias 輸入法 | Facebook</a> 看到的，也是一支問世不久的鍵盤。<img src="/pics/boshiamy/2026-08-20-onmybias/onmybias-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>「OnMyBias 米」是我在 <a target="_blank" rel="noopener" href="https://www.facebook.com/groups/166192980489031/permalink/2540053293102976/">嘸蝦米社團 | 根據 Yabomish 的 MacOS 無蝦米輸入法，我把它移植到 Android 平台上，發布了 OnMyBias 輸入法 | Facebook</a> 看到的，也是一支問世不久的鍵盤。<img src="/pics/boshiamy/2026-08-20-onmybias/onmybias-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/onmybias/#more" rel="contents">
@@ -1186,7 +1188,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>UrKeyboard，算是非常老字號的輸入法工具，今天來分享一下使用這支鍵盤的心得。<img src="/pics/boshiamy/2026-08-19-urkeyboard-android-version-and-boshiamy/urkeyboard-android-version-and-boshiamy-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>UrKeyboard，算是非常老字號的輸入法工具，今天來分享一下使用這支鍵盤的心得。<img src="/pics/boshiamy/2026-08-19-urkeyboard-android-version-and-boshiamy/urkeyboard-android-version-and-boshiamy-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/urkeyboard-android-version-and-boshiamy/#more" rel="contents">

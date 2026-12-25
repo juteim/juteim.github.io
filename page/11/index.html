@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
-
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next-jute.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next-jute.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next-jute.png">
@@ -16,10 +16,9 @@
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="一字一結，存記成我">
 <meta property="og:type" content="website">
@@ -53,7 +52,7 @@
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.umd.js" integrity="sha256-QnJV4HT5r8i89ovZGRD86iynZqHerEbT2xt69vDM36I=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
 <script src="/js/third-party/search/local-search.js" defer></script>
@@ -72,12 +71,14 @@
 
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4821894216366631" crossorigin="anonymous"></script>
+
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
+<link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
@@ -111,7 +112,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">73</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-guides"><a href="/guides/" rel="section"><i class="fa fa-compass fa-fw"></i>主題指南</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">65</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜尋
         </a>
@@ -185,7 +186,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">73</span>
+        <span class="site-state-item-count">65</span>
         <span class="site-state-item-name">標籤</span></a>
       </div>
   </nav>
@@ -286,7 +287,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>客觀而言，MX Linux 在 DistroWatch 上維持在第 1 名已經好一段時間，顯示這支 Distro 有非常穩定的關注度；主觀來說，我是從 MX-21.3（傳說中的 Wildflower）開始使用的，從那時候起，我個人就對 MX Linux 的印象深刻，而且使用的經驗也多半是愉快的。<img src="/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>客觀而言，MX Linux 在 DistroWatch 上維持在第 1 名已經好一段時間，顯示這支 Distro 有非常穩定的關注度；主觀來說，我是從 MX-21.3（傳說中的 Wildflower）開始使用的，從那時候起，我個人就對 MX Linux 的印象深刻，而且使用的經驗也多半是愉快的。<img src="/pics/linux/2023-08-17-mx-linux-mx-23/mx-linux-mx-23-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/linux/mx-linux-mx-23/#more" rel="contents">
@@ -386,7 +387,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>假設，遇到一種狀況，就是同一部機器，想使用不同的帳號去更新、推送 GitHub 上面的內容，Windows 系統處理上算是比較方便的。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>假設，遇到一種狀況，就是同一部機器，想使用不同的帳號去更新、推送 GitHub 上面的內容，Windows 系統處理上算是比較方便的。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/github/github-account-and-accessing-credential-manager/#more" rel="contents">
@@ -486,7 +487,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>種種原因，我說服 mtmatt 讓 mtmatt.page 進駐 GitHub。</p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>種種原因，我說服 mtmatt 讓 mtmatt.page 進駐 GitHub。</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/github/mtmatt-page-on-github-feat-hexo/#more" rel="contents">
@@ -586,7 +587,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>就在 2023-07-16，迎來 Linux Mint 21.2，號稱 Victoria 這個新版本（以下，我會把 Linux Mint 21.2 與 Victoria 這 2 個名稱混搭使用）。<img src="/pics/linux/2023-07-29-linux-mint-21-2/linux-mint-21-2-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>就在 2023-07-16，迎來 Linux Mint 21.2，號稱 Victoria 這個新版本（以下，我會把 Linux Mint 21.2 與 Victoria 這 2 個名稱混搭使用）。<img src="/pics/linux/2023-07-29-linux-mint-21-2/linux-mint-21-2-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/linux/linux-mint-21-2/#more" rel="contents">
@@ -686,7 +687,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>當我正在撰寫本篇紀錄時，Solus 在 DistroWatch 上的「網頁參觀排名」是第 38 名。<img src="/pics/linux/2023-07-19-solus-4-4/solus-4-4-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>當我正在撰寫本篇紀錄時，Solus 在 DistroWatch 上的「網頁參觀排名」是第 38 名。<img src="/pics/linux/2023-07-19-solus-4-4/solus-4-4-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/linux/solus-4-4/#more" rel="contents">
@@ -786,7 +787,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Linux Mint 與 Manjaro 在 DistroWatch 上，分別佔據第 3、4 名的位置，而且，第 3 名與第 4 名之間的差距還有點大。<img src="/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>Linux Mint 與 Manjaro 在 DistroWatch 上，分別佔據第 3、4 名的位置，而且，第 3 名與第 4 名之間的差距還有點大。<img src="/pics/linux/2023-05-14-linux-mint-21-1-vs-manjaro-22-1-0/linux-mint-21-1-vs-manjaro-22-1-0-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/linux/linux-mint-21-1-vs-manjaro-22-1-0/#more" rel="contents">
@@ -886,7 +887,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Linux Mint 在 DistroWatch 上，一直保持在前段班的位置，儘管最近的一次 Long Term Support 版本發布已經是將近半年前的事（釋出日期：2022-12-20），仍引發我的興趣。<img src="/pics/boshiamy/2023-05-10-linux-mint-21-1-and-boshiamy-feat-fcitx5-table-extra/linux-mint-21-1-and-boshiamy-feat-fcitx5-table-extra-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>Linux Mint 在 DistroWatch 上，一直保持在前段班的位置，儘管最近的一次 Long Term Support 版本發布已經是將近半年前的事（釋出日期：2022-12-20），仍引發我的興趣。<img src="/pics/boshiamy/2023-05-10-linux-mint-21-1-and-boshiamy-feat-fcitx5-table-extra/linux-mint-21-1-and-boshiamy-feat-fcitx5-table-extra-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/linux-mint-21-1-and-boshiamy-feat-fcitx5-table-extra/#more" rel="contents">
@@ -986,7 +987,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p><img src="/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p><img src="/pics/linux/2023-05-09-gufw-firewall-feat-manjaro/gufw-firewall-feat-manjaro-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/linux/gufw-firewall-feat-manjaro/#more" rel="contents">
@@ -1086,7 +1087,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Fedora 38 目前在 DistroWatch 上的「網頁參觀排名」是第 5 名，上次開箱的 Fedora 37 在 DistroWatch 上的「網頁參觀排名」是第 6 名，又再爬了 1 個名次。<img src="/pics/boshiamy/2023-05-08-fedora-38-and-boshiamy/fedora-38-and-boshiamy-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>Fedora 38 目前在 DistroWatch 上的「網頁參觀排名」是第 5 名，上次開箱的 Fedora 37 在 DistroWatch 上的「網頁參觀排名」是第 6 名，又再爬了 1 個名次。<img src="/pics/boshiamy/2023-05-08-fedora-38-and-boshiamy/fedora-38-and-boshiamy-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/fedora-38-and-boshiamy/#more" rel="contents">
@@ -1186,7 +1187,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p><img src="/pics/linux/2023-04-22-upgrade-to-manjaro-linux-22-1-0-from-manjaro-linux-22-0-5/upgrade-to-manjaro-linux-22-1-0-from-manjaro-linux-22-0-5-01.webp"></p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p><img src="/pics/linux/2023-04-22-upgrade-to-manjaro-linux-22-1-0-from-manjaro-linux-22-0-5/upgrade-to-manjaro-linux-22-1-0-from-manjaro-linux-22-0-5-01.webp"></p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/linux/upgrade-to-manjaro-linux-22-1-0-from-manjaro-linux-22-0-5/#more" rel="contents">

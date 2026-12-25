@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
-
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next-jute.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next-jute.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next-jute.png">
@@ -16,10 +16,9 @@
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="前言今天，來回味一下，多年未再接觸的發行版：Red Hat。">
 <meta property="og:type" content="article">
@@ -39,7 +38,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-09.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-10.webp">
 <meta property="article:published_time" content="2024-06-01T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-05T00:01:53.062Z">
+<meta property="article:modified_time" content="2026-12-25T09:08:34.034Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="ibus">
 <meta property="article:tag" content="linux">
@@ -71,7 +70,7 @@
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.umd.js" integrity="sha256-QnJV4HT5r8i89ovZGRD86iynZqHerEbT2xt69vDM36I=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
 <script src="/js/third-party/search/local-search.js" defer></script>
@@ -90,12 +89,15 @@
 
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4821894216366631" crossorigin="anonymous"></script>
+
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
+<link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Red Hat Enterprise Linux 9.4","url":"https://jute.im/linux/red-hat-enterprise-linux-9-4/","datePublished":"2024-06-01T00:00:00.000Z","dateModified":"2026-12-25T09:08:34.034Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"前言今天，來回味一下，多年未再接觸的發行版：Red Hat。","image":"https://jute.im/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-01.webp"}</script>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
@@ -129,7 +131,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">73</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-guides"><a href="/guides/" rel="section"><i class="fa fa-compass fa-fw"></i>主題指南</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">65</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜尋
         </a>
@@ -180,7 +182,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">安裝過程</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E9%81%B8%E6%93%87%E3%80%8C%E5%9F%BA%E7%A4%8E%E7%92%B0%E5%A2%83%E3%80%8D%E8%88%87%E3%80%8C%E6%89%80%E9%81%B8%E7%92%B0%E5%A2%83%E7%9A%84%E9%A1%8D%E5%A4%96%E8%BB%9F%E9%AB%94%E3%80%8D"><span class="nav-number">2.1.</span> <span class="nav-text">選擇「基礎環境」與「所選環境的額外軟體」</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%95%9F%E7%94%A8-Root-%E5%B8%B3%E8%99%9F%EF%BC%9F"><span class="nav-number">2.2.</span> <span class="nav-text">啟用 Root 帳號？</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E8%99%95%E7%90%86%E4%B8%AD%E6%96%87%E8%BC%B8%E5%85%A5%E6%B3%95"><span class="nav-number">2.3.</span> <span class="nav-text">處理中文輸入法</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BF%83%E5%BE%97"><span class="nav-number">3.</span> <span class="nav-text">心得</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">4.</span> <span class="nav-text">後記</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">安裝過程</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%81%B8%E6%93%87%E3%80%8C%E5%9F%BA%E7%A4%8E%E7%92%B0%E5%A2%83%E3%80%8D%E8%88%87%E3%80%8C%E6%89%80%E9%81%B8%E7%92%B0%E5%A2%83%E7%9A%84%E9%A1%8D%E5%A4%96%E8%BB%9F%E9%AB%94%E3%80%8D"><span class="nav-number">2.1.</span> <span class="nav-text">選擇「基礎環境」與「所選環境的額外軟體」</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%95%9F%E7%94%A8-Root-%E5%B8%B3%E8%99%9F%EF%BC%9F"><span class="nav-number">2.2.</span> <span class="nav-text">啟用 Root 帳號？</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%99%95%E7%90%86%E4%B8%AD%E6%96%87%E8%BC%B8%E5%85%A5%E6%B3%95"><span class="nav-number">2.3.</span> <span class="nav-text">處理中文輸入法</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BF%83%E5%BE%97"><span class="nav-number">3.</span> <span class="nav-text">心得</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">4.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -204,7 +206,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">73</span>
+        <span class="site-state-item-count">65</span>
         <span class="site-state-item-name">標籤</span></a>
       </div>
   </nav>
@@ -224,6 +226,51 @@
     </div>
 
     
+        <div class="sidebar-inner sidebar-post-related">
+          <div class="animated">
+              <div class="links-of-blogroll-title"><i class="fa fa-signs-post fa-fw"></i>
+    相關文章
+  </div>
+  <ul class="popular-posts">
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/rosa-linux-12-5/" rel="bookmark">
+        <time class="popular-posts-time">2024-04-04</time>
+        <br>
+      來玩 ROSA Linux 12.5
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/centos-stream-9/" rel="bookmark">
+        <time class="popular-posts-time">2023-04-12</time>
+        <br>
+      來玩 CentOS Stream 9
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/pop_os-22-04-lts/" rel="bookmark">
+        <time class="popular-posts-time">2022-11-13</time>
+        <br>
+      來玩 Pop!_OS 22.04 LTS
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/garuda-linux-kde-dr460nized-edition/" rel="bookmark">
+        <time class="popular-posts-time">2022-04-14</time>
+        <br>
+      來玩 Garuda Linux（KDE Dr460nized Edition）
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/endeavouros-apollo-22-1/" rel="bookmark">
+        <time class="popular-posts-time">2022-04-13</time>
+        <br>
+      來玩 EndeavourOS Apollo 22.1
+      </a>
+    </li>
+  </ul>
+
+          </div>
+        </div>
   </aside>
 
 
@@ -305,19 +352,19 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>今天，來回味一下，多年未再接觸的發行版：Red Hat。<br><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-01.webp"></p>
+    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>今天，來回味一下，多年未再接觸的發行版：Red Hat。<br><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-01.webp"></p>
 <blockquote>
 <p>Red Hat Enterprise Linux（RHEL）是一個由Red Hat開發的商業市場導向的Linux發行版。<br>引用自 <a target="_blank" rel="noopener" href="https://zh.wikipedia.org/zh-tw/Red_Hat_Enterprise_Linux">Red Hat Enterprise Linux - 維基百科，自由的百科全書</a></p>
 </blockquote>
-<h3 id="安裝過程"><a href="#安裝過程" class="headerlink" title="安裝過程"></a>安裝過程</h3><h4 id="選擇「基礎環境」與「所選環境的額外軟體」"><a href="#選擇「基礎環境」與「所選環境的額外軟體」" class="headerlink" title="選擇「基礎環境」與「所選環境的額外軟體」"></a>選擇「基礎環境」與「所選環境的額外軟體」</h4><p>這次是在 VirtualBox 上試用，我想要將系統設定為「工作站」。<br><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-02.webp"></p>
-<h4 id="啟用-Root-帳號？"><a href="#啟用-Root-帳號？" class="headerlink" title="啟用 Root 帳號？"></a>啟用 Root 帳號？</h4><p>我沒有啟用 root 密碼（也就是「Root 帳號已停用」），而是新增一位使用者，並且「讓此使用者成為管理員」。<br><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-03.webp"><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-04.webp"></p>
-<h4 id="處理中文輸入法"><a href="#處理中文輸入法" class="headerlink" title="處理中文輸入法"></a>處理中文輸入法</h4><ol>
+<h2 id="安裝過程"><a href="#安裝過程" class="headerlink" title="安裝過程"></a>安裝過程</h2><h3 id="選擇「基礎環境」與「所選環境的額外軟體」"><a href="#選擇「基礎環境」與「所選環境的額外軟體」" class="headerlink" title="選擇「基礎環境」與「所選環境的額外軟體」"></a>選擇「基礎環境」與「所選環境的額外軟體」</h3><p>這次是在 VirtualBox 上試用，我想要將系統設定為「工作站」。<br><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-02.webp"></p>
+<h3 id="啟用-Root-帳號？"><a href="#啟用-Root-帳號？" class="headerlink" title="啟用 Root 帳號？"></a>啟用 Root 帳號？</h3><p>我沒有啟用 root 密碼（也就是「Root 帳號已停用」），而是新增一位使用者，並且「讓此使用者成為管理員」。<br><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-03.webp"><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-04.webp"></p>
+<h3 id="處理中文輸入法"><a href="#處理中文輸入法" class="headerlink" title="處理中文輸入法"></a>處理中文輸入法</h3><ol>
 <li><p>選擇以「工作站」做為「基礎環境」的關係，後續處理中文輸入法的部分，就簡單許多。</p>
 </li>
 <li><p>直接使用系統預設安裝的 iBus，把官方的嘸蝦米輸入法表格與圖像檔處理一下，就可以搞定，沒有想到，<code>ibus-table</code> 這支套件沒有跟著預設安裝一起裝進系統。所幸，這件事很好解決，下一道指令 <code>sudo dnf install ibus-table</code>，先搞定 <code>ibus-table</code>，再處理嘸蝦米輸入法官方表格與圖像檔。<br><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-05.webp"><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-06.webp"><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-07.webp"><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-08.webp"><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-09.webp"><img src="/pics/linux/2024-06-01-red-hat-enterprise-linux-9-4/red-hat-enterprise-linux-9-4-10.webp"></p>
 </li>
 </ol>
-<h3 id="心得"><a href="#心得" class="headerlink" title="心得"></a>心得</h3><ol>
+<h2 id="心得"><a href="#心得" class="headerlink" title="心得"></a>心得</h2><ol>
 <li><p>在 VirtualBox 上使用圖形介面，容易有小小的卡頓感，這個部分是我目前使用所有的 Linux 發行版中，在安裝之後，就立馬可以感受到的部分。我想，對於想要使用 VirtualBox 來做一些 Lab 的伙伴，多少要顧慮到這一點。</p>
 </li>
 <li><p>官方的說明文件非常豐富，遇到使用上的問題，基本上，我會試著先跑一趟 <a target="_blank" rel="noopener" href="https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/">Product Documentation for Red Hat Enterprise Linux 9 | Red Hat Customer Portal</a>，找資源與解法。</p>
@@ -325,7 +372,7 @@
 <li><p>這次的接觸、試用後，我會認為使用 Red Hat Enterprise Linux 需要一些基本功，如果是要管理 Red Hat Enterprise Linux，那麼基本功能夠越紮實是再好不過。</p>
 </li>
 </ol>
-<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
+<h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol>
 <li><p>本次安裝使用的 ISO 檔版本是 rhel-9.4-x86_64-dvd.iso。</p>
 </li>
 <li><p><a target="_blank" rel="noopener" href="https://www.redhat.com/zh-tw">Red Hat - We make open source technologies for the enterprise</a></p>
@@ -345,9 +392,43 @@
     
 
     <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>contact＠jute.im
+  </li>
+  <li class="post-copyright-link">
+      <strong>文章連結：</strong>
+      <a href="https://jute.im/linux/red-hat-enterprise-linux-9-4/" title="Red Hat Enterprise Linux 9.4">https://jute.im/linux/red-hat-enterprise-linux-9-4/</a>
+  </li>
+  <li class="post-copyright-license">
+      <strong>版權聲明： </strong>本網誌所有文章除特別聲明外，均採用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 許可協議。轉載請註明出處！
+  </li>
+</ul>
+</div>
+
+          <div class="followme">
+  <span>歡迎關注我的其它發布渠道</span>
+
+  <div class="social-list">
+
+      <div class="social-item">
+          <a target="_blank" class="social-link" href="/atom.xml">
+            <span class="icon">
+              <i class="fa fa-rss"></i>
+            </span>
+
+            <span class="label">RSS</span>
+          </a>
+      </div>
+  </div>
+</div>
+
           <div class="post-tags">
-              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/linux/" rel="tag"># linux</a>
+              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/ibus/" rel="tag"># ibus</a>
               <a href="/tags/virtualbox/" rel="tag"># virtualbox</a>
               <a href="/tags/redhat/" rel="tag"># redhat</a>

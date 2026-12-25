@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
-
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next-jute.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next-jute.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next-jute.png">
@@ -16,10 +16,9 @@
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="前言在近幾代的 Fedora 上面要安裝嘸蝦米輸入法，方法可以說是一致的，我甚至可以把之前的文章挖出來，然後，將版本號改掉就可以收工。">
 <meta property="og:type" content="article">
@@ -30,7 +29,7 @@
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2023-11-12-fedora-39-and-boshiamy/fedora-39-and-boshiamy-01.webp">
 <meta property="article:published_time" content="2023-11-12T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-05T03:13:21.967Z">
+<meta property="article:modified_time" content="2026-12-25T09:08:33.982Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="fcitx5">
 <meta property="article:tag" content="fcitx5-table-extra">
@@ -62,7 +61,7 @@
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.umd.js" integrity="sha256-QnJV4HT5r8i89ovZGRD86iynZqHerEbT2xt69vDM36I=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
 <script src="/js/third-party/search/local-search.js" defer></script>
@@ -81,12 +80,15 @@
 
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4821894216366631" crossorigin="anonymous"></script>
+
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
+<link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Fedora 39 與嘸蝦米","url":"https://jute.im/boshiamy/fedora-39-and-boshiamy/","datePublished":"2023-11-12T00:00:00.000Z","dateModified":"2026-12-25T09:08:33.982Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"前言在近幾代的 Fedora 上面要安裝嘸蝦米輸入法，方法可以說是一致的，我甚至可以把之前的文章挖出來，然後，將版本號改掉就可以收工。","image":"https://jute.im/pics/boshiamy/2023-11-12-fedora-39-and-boshiamy/fedora-39-and-boshiamy-01.webp"}</script>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
@@ -120,7 +122,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">73</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-guides"><a href="/guides/" rel="section"><i class="fa fa-compass fa-fw"></i>主題指南</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">65</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜尋
         </a>
@@ -171,7 +173,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Fcitx-5-%E6%90%AD%E9%85%8D%E5%98%B8%E8%9D%A6%E7%B1%B3%E7%9A%84%E5%AE%89%E8%A3%9D%E5%8F%83%E8%80%83%E3%80%90%E6%AD%A5%E9%A9%9F%E3%80%91"><span class="nav-number">2.</span> <span class="nav-text">Fcitx 5 搭配嘸蝦米的安裝參考【步驟】</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">3.</span> <span class="nav-text">後記</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Fcitx-5-%E6%90%AD%E9%85%8D%E5%98%B8%E8%9D%A6%E7%B1%B3%E7%9A%84%E5%AE%89%E8%A3%9D%E5%8F%83%E8%80%83%E3%80%90%E6%AD%A5%E9%A9%9F%E3%80%91"><span class="nav-number">2.</span> <span class="nav-text">Fcitx 5 搭配嘸蝦米的安裝參考【步驟】</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">3.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -195,7 +197,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">73</span>
+        <span class="site-state-item-count">65</span>
         <span class="site-state-item-name">標籤</span></a>
       </div>
   </nav>
@@ -215,6 +217,51 @@
     </div>
 
     
+        <div class="sidebar-inner sidebar-post-related">
+          <div class="animated">
+              <div class="links-of-blogroll-title"><i class="fa fa-signs-post fa-fw"></i>
+    相關文章
+  </div>
+  <ul class="popular-posts">
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/boshiamy/installing-fcitx-5-with-boshiamy-on-fedora-41/" rel="bookmark">
+        <time class="popular-posts-time">2024-12-27</time>
+        <br>
+      在 Fedora 41 上輕鬆安裝嘸蝦米 feat. Fcitx 5
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/boshiamy/fedora-38-and-boshiamy/" rel="bookmark">
+        <time class="popular-posts-time">2023-05-08</time>
+        <br>
+      Fedora 38 與嘸蝦米
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/boshiamy/installing-fcitx-5-with-boshiamy-on-fedora-34/" rel="bookmark">
+        <time class="popular-posts-time">2021-07-13</time>
+        <br>
+      在 Fedora 34 上輕鬆安裝嘸蝦米
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/boshiamy/my-review-of-installing-fcitx-with-boshiamy-table-on-linux/" rel="bookmark">
+        <time class="popular-posts-time">2025-12-21</time>
+        <br>
+      Linux 與嘸蝦米 feat. Fcitx
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/boshiamy/linux-mint-22-and-boshiamy-feat-fcitx5-table-extra/" rel="bookmark">
+        <time class="popular-posts-time">2024-07-29</time>
+        <br>
+      Linux Mint 22 與嘸蝦米 feat. fcitx5-table-extra
+      </a>
+    </li>
+  </ul>
+
+          </div>
+        </div>
   </aside>
 
 
@@ -296,8 +343,8 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>在近幾代的 Fedora 上面要安裝嘸蝦米輸入法，方法可以說是一致的，我甚至可以把之前的文章挖出來，然後，將版本號改掉就可以收工。</p>
-<h3 id="Fcitx-5-搭配嘸蝦米的安裝參考【步驟】"><a href="#Fcitx-5-搭配嘸蝦米的安裝參考【步驟】" class="headerlink" title="Fcitx 5 搭配嘸蝦米的安裝參考【步驟】"></a>Fcitx 5 搭配嘸蝦米的安裝參考【步驟】</h3><ol>
+    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在近幾代的 Fedora 上面要安裝嘸蝦米輸入法，方法可以說是一致的，我甚至可以把之前的文章挖出來，然後，將版本號改掉就可以收工。</p>
+<h2 id="Fcitx-5-搭配嘸蝦米的安裝參考【步驟】"><a href="#Fcitx-5-搭配嘸蝦米的安裝參考【步驟】" class="headerlink" title="Fcitx 5 搭配嘸蝦米的安裝參考【步驟】"></a>Fcitx 5 搭配嘸蝦米的安裝參考【步驟】</h2><ol>
 <li><p>下一道指令：<code>sudo dnf install fcitx5*</code></p>
 </li>
 <li><p>重新登入系統：<code>reboot</code>。</p>
@@ -311,7 +358,7 @@
 <li><p>習慣上，我會開啟瀏覽器或是文件編輯等可以試試看能否順利吃蝦的程式。</p>
 </li>
 </ol>
-<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
+<h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol>
 <li><p>本次安裝使用的 ISO 檔版本是 Fedora-Workstation-Live-x86_64-39-1.5.iso。</p>
 </li>
 <li><p><a target="_blank" rel="noopener" href="https://getfedora.org/">Fedora</a></p>
@@ -331,10 +378,44 @@
     
 
     <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>contact＠jute.im
+  </li>
+  <li class="post-copyright-link">
+      <strong>文章連結：</strong>
+      <a href="https://jute.im/boshiamy/fedora-39-and-boshiamy/" title="Fedora 39 與嘸蝦米">https://jute.im/boshiamy/fedora-39-and-boshiamy/</a>
+  </li>
+  <li class="post-copyright-license">
+      <strong>版權聲明： </strong>本網誌所有文章除特別聲明外，均採用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 許可協議。轉載請註明出處！
+  </li>
+</ul>
+</div>
+
+          <div class="followme">
+  <span>歡迎關注我的其它發布渠道</span>
+
+  <div class="social-list">
+
+      <div class="social-item">
+          <a target="_blank" class="social-link" href="/atom.xml">
+            <span class="icon">
+              <i class="fa fa-rss"></i>
+            </span>
+
+            <span class="label">RSS</span>
+          </a>
+      </div>
+  </div>
+</div>
+
           <div class="post-tags">
-              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/fedora/" rel="tag"># fedora</a>
               <a href="/tags/linux/" rel="tag"># linux</a>
+              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/fcitx5-table-extra/" rel="tag"># fcitx5-table-extra</a>
               <a href="/tags/fcitx5/" rel="tag"># fcitx5</a>
           </div>

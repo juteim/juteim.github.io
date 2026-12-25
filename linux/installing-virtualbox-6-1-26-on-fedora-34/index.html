@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
-
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next-jute.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next-jute.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next-jute.png">
@@ -16,10 +16,9 @@
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="前言我整理一下自己在 Fedora 34 上安裝 VirtualBox 6.1.26 安裝步驟。">
 <meta property="og:type" content="article">
@@ -32,7 +31,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2021-08-16-installing-virtualbox-6-1-26-on-fedora-34/installing-virtualbox-6-1-26-on-fedora-34-02.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2021-08-16-installing-virtualbox-6-1-26-on-fedora-34/installing-virtualbox-6-1-26-on-fedora-34-03.webp">
 <meta property="article:published_time" content="2021-08-16T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-19T08:18:14.526Z">
+<meta property="article:modified_time" content="2026-12-25T09:08:34.006Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="fedora">
 <meta property="article:tag" content="imac">
@@ -63,7 +62,7 @@
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.umd.js" integrity="sha256-QnJV4HT5r8i89ovZGRD86iynZqHerEbT2xt69vDM36I=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
 <script src="/js/third-party/search/local-search.js" defer></script>
@@ -82,12 +81,15 @@
 
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4821894216366631" crossorigin="anonymous"></script>
+
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
+<link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 Fedora 34 上安裝 VirtualBox 6.1.26","url":"https://jute.im/linux/installing-virtualbox-6-1-26-on-fedora-34/","datePublished":"2021-08-16T00:00:00.000Z","dateModified":"2026-12-25T09:08:34.006Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"前言我整理一下自己在 Fedora 34 上安裝 VirtualBox 6.1.26 安裝步驟。","image":"https://jute.im/pics/linux/2021-08-16-installing-virtualbox-6-1-26-on-fedora-34/installing-virtualbox-6-1-26-on-fedora-34-01.webp"}</script>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
@@ -121,7 +123,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">73</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-guides"><a href="/guides/" rel="section"><i class="fa fa-compass fa-fw"></i>主題指南</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">65</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜尋
         </a>
@@ -172,7 +174,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">安裝過程</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%8D%87%E7%B4%9A-Kernel"><span class="nav-number">2.1.</span> <span class="nav-text">升級 Kernel</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D-VirtualBox-%E8%88%87%E7%9B%B8%E9%97%9C%E5%A5%97%E4%BB%B6"><span class="nav-number">2.2.</span> <span class="nav-text">安裝 VirtualBox 與相關套件</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D-VirtualBox-Extension-Pack"><span class="nav-number">2.3.</span> <span class="nav-text">安裝 VirtualBox Extension Pack</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">3.</span> <span class="nav-text">後記</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">安裝過程</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8D%87%E7%B4%9A-Kernel"><span class="nav-number">2.1.</span> <span class="nav-text">升級 Kernel</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D-VirtualBox-%E8%88%87%E7%9B%B8%E9%97%9C%E5%A5%97%E4%BB%B6"><span class="nav-number">2.2.</span> <span class="nav-text">安裝 VirtualBox 與相關套件</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D-VirtualBox-Extension-Pack"><span class="nav-number">2.3.</span> <span class="nav-text">安裝 VirtualBox Extension Pack</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">3.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -196,7 +198,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">73</span>
+        <span class="site-state-item-count">65</span>
         <span class="site-state-item-name">標籤</span></a>
       </div>
   </nav>
@@ -216,6 +218,51 @@
     </div>
 
     
+        <div class="sidebar-inner sidebar-post-related">
+          <div class="animated">
+              <div class="links-of-blogroll-title"><i class="fa fa-signs-post fa-fw"></i>
+    相關文章
+  </div>
+  <ul class="popular-posts">
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/fedora-40/" rel="bookmark">
+        <time class="popular-posts-time">2024-05-03</time>
+        <br>
+      Fedora 40
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/centos-stream-9/" rel="bookmark">
+        <time class="popular-posts-time">2023-04-12</time>
+        <br>
+      來玩 CentOS Stream 9
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/risios-37-1-1/" rel="bookmark">
+        <time class="popular-posts-time">2023-01-27</time>
+        <br>
+      來玩 risiOS 37.1.1
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/boshiamy/fedora-38-and-boshiamy/" rel="bookmark">
+        <time class="popular-posts-time">2023-05-08</time>
+        <br>
+      Fedora 38 與嘸蝦米
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/boshiamy/installing-elementary-os-6-0-and-boshiamy/" rel="bookmark">
+        <time class="popular-posts-time">2021-08-17</time>
+        <br>
+      安裝 elementary OS 6.0 與嘸蝦米
+      </a>
+    </li>
+  </ul>
+
+          </div>
+        </div>
   </aside>
 
 
@@ -297,12 +344,12 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>我整理一下自己在 Fedora 34 上安裝 VirtualBox 6.1.26 安裝步驟。<img src="/pics/linux/2021-08-16-installing-virtualbox-6-1-26-on-fedora-34/installing-virtualbox-6-1-26-on-fedora-34-01.webp"></p>
-<h3 id="安裝過程"><a href="#安裝過程" class="headerlink" title="安裝過程"></a>安裝過程</h3><h4 id="升級-Kernel"><a href="#升級-Kernel" class="headerlink" title="升級 Kernel"></a>升級 Kernel</h4><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">sudo -i</span><br><span class="line">dnf check-update</span><br><span class="line">dnf update kernel</span><br><span class="line">reboot</span><br></pre></td></tr></table></figure>
+    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>我整理一下自己在 Fedora 34 上安裝 VirtualBox 6.1.26 安裝步驟。<img src="/pics/linux/2021-08-16-installing-virtualbox-6-1-26-on-fedora-34/installing-virtualbox-6-1-26-on-fedora-34-01.webp"></p>
+<h2 id="安裝過程"><a href="#安裝過程" class="headerlink" title="安裝過程"></a>安裝過程</h2><h3 id="升級-Kernel"><a href="#升級-Kernel" class="headerlink" title="升級 Kernel"></a>升級 Kernel</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">sudo -i</span><br><span class="line">dnf check-update</span><br><span class="line">dnf update kernel</span><br><span class="line">reboot</span><br></pre></td></tr></table></figure>
 
-<h4 id="安裝-VirtualBox-與相關套件"><a href="#安裝-VirtualBox-與相關套件" class="headerlink" title="安裝 VirtualBox 與相關套件"></a>安裝 VirtualBox 與相關套件</h4><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">wget https://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo</span><br><span class="line">sudo -i</span><br><span class="line">cp virtualbox.repo /etc/yum.repos.d/</span><br><span class="line">dnf update</span><br><span class="line">dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms qt5-qtx11extras libxkbcommon</span><br><span class="line">dnf install VirtualBox-6.1</span><br><span class="line">/usr/lib/virtualbox/vboxdrv.sh setup</span><br><span class="line">usermod -a -G vboxusers jute  # 視使用者名稱而定</span><br><span class="line">VirtualBox  # 我喜歡在 Terminal 下指令，因為可以觀察到一些訊息</span><br></pre></td></tr></table></figure>
+<h3 id="安裝-VirtualBox-與相關套件"><a href="#安裝-VirtualBox-與相關套件" class="headerlink" title="安裝 VirtualBox 與相關套件"></a>安裝 VirtualBox 與相關套件</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">wget https://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo</span><br><span class="line">sudo -i</span><br><span class="line">cp virtualbox.repo /etc/yum.repos.d/</span><br><span class="line">dnf update</span><br><span class="line">dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms qt5-qtx11extras libxkbcommon</span><br><span class="line">dnf install VirtualBox-6.1</span><br><span class="line">/usr/lib/virtualbox/vboxdrv.sh setup</span><br><span class="line">usermod -a -G vboxusers jute  # 視使用者名稱而定</span><br><span class="line">VirtualBox  # 我喜歡在 Terminal 下指令，因為可以觀察到一些訊息</span><br></pre></td></tr></table></figure>
 
-<h4 id="安裝-VirtualBox-Extension-Pack"><a href="#安裝-VirtualBox-Extension-Pack" class="headerlink" title="安裝 VirtualBox Extension Pack"></a>安裝 VirtualBox Extension Pack</h4><ol>
+<h3 id="安裝-VirtualBox-Extension-Pack"><a href="#安裝-VirtualBox-Extension-Pack" class="headerlink" title="安裝 VirtualBox Extension Pack"></a>安裝 VirtualBox Extension Pack</h3><ol>
 <li><p>先到官網把 VirtualBox Extension Pack 下載回來。</p>
 </li>
 <li><p>啟動 VirtualBox 後，點圖形介面上的「工具」，再點「喜好設定」。<img src="/pics/linux/2021-08-16-installing-virtualbox-6-1-26-on-fedora-34/installing-virtualbox-6-1-26-on-fedora-34-02.webp"></p>
@@ -310,7 +357,7 @@
 <li><p>點「擴充功能」，再點右邊有個綠色小十字的藍色按鈕，找到剛剛下載回來的 VirtualBox Extension Pack，把它加進來。<img src="/pics/linux/2021-08-16-installing-virtualbox-6-1-26-on-fedora-34/installing-virtualbox-6-1-26-on-fedora-34-03.webp"></p>
 </li>
 </ol>
-<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><p>其實，我一開始想得太簡單，直接就安裝 VirtualBox，想不到在圖形介面上，跳出 <code>Kernel driver not installed (rc=-1908)</code> 的訊息，我的 TroubleShooting 想法與過程大致是單純地把 Kernel 的部分更新。</p>
+<h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><p>其實，我一開始想得太簡單，直接就安裝 VirtualBox，想不到在圖形介面上，跳出 <code>Kernel driver not installed (rc=-1908)</code> 的訊息，我的 TroubleShooting 想法與過程大致是單純地把 Kernel 的部分更新。</p>
 
     </div>
 
@@ -319,6 +366,40 @@
     
 
     <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>contact＠jute.im
+  </li>
+  <li class="post-copyright-link">
+      <strong>文章連結：</strong>
+      <a href="https://jute.im/linux/installing-virtualbox-6-1-26-on-fedora-34/" title="在 Fedora 34 上安裝 VirtualBox 6.1.26">https://jute.im/linux/installing-virtualbox-6-1-26-on-fedora-34/</a>
+  </li>
+  <li class="post-copyright-license">
+      <strong>版權聲明： </strong>本網誌所有文章除特別聲明外，均採用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 許可協議。轉載請註明出處！
+  </li>
+</ul>
+</div>
+
+          <div class="followme">
+  <span>歡迎關注我的其它發布渠道</span>
+
+  <div class="social-list">
+
+      <div class="social-item">
+          <a target="_blank" class="social-link" href="/atom.xml">
+            <span class="icon">
+              <i class="fa fa-rss"></i>
+            </span>
+
+            <span class="label">RSS</span>
+          </a>
+      </div>
+  </div>
+</div>
+
           <div class="post-tags">
               <a href="/tags/fedora/" rel="tag"># fedora</a>
               <a href="/tags/imac/" rel="tag"># imac</a>

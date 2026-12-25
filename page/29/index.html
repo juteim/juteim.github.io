@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
-
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next-jute.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next-jute.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next-jute.png">
@@ -16,10 +16,9 @@
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="一字一結，存記成我">
 <meta property="og:type" content="website">
@@ -53,7 +52,7 @@
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.umd.js" integrity="sha256-QnJV4HT5r8i89ovZGRD86iynZqHerEbT2xt69vDM36I=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
 <script src="/js/third-party/search/local-search.js" defer></script>
@@ -72,12 +71,14 @@
 
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4821894216366631" crossorigin="anonymous"></script>
+
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
+<link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
@@ -111,7 +112,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">73</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-guides"><a href="/guides/" rel="section"><i class="fa fa-compass fa-fw"></i>主題指南</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">65</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜尋
         </a>
@@ -185,7 +186,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">73</span>
+        <span class="site-state-item-count">65</span>
         <span class="site-state-item-name">標籤</span></a>
       </div>
   </nav>
@@ -286,7 +287,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>或許，有伙伴們跟我一樣，都在等待 Fedora 9 正式釋出的那一刻…至少，我是如此，而且還整個把 Ubuntu 拋諸腦後，昨兒個魔獸世界闖盪一番<sup><a id="footnote-ref-1" href="#footnote-1" data-footnote-ref aria-describedby="footnote-label">1</a></sup>後，突然給我想到，呵！實在不得笑自己最近對很多資訊的玩意兒都慢半拍。</p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>或許，有伙伴們跟我一樣，都在等待 Fedora 9 正式釋出的那一刻…至少，我是如此，而且還整個把 Ubuntu 拋諸腦後，昨兒個魔獸世界闖盪一番<sup><a id="footnote-ref-1" href="#footnote-1" data-footnote-ref aria-describedby="footnote-label">1</a></sup>後，突然給我想到，呵！實在不得笑自己最近對很多資訊的玩意兒都慢半拍。</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/ubuntu-8-04-and-boshiamy/#more" rel="contents">
@@ -386,7 +387,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>嘸蝦米 6.0 問世，應該是在 Windows Vista 正式發行不久後的事兒，我記得自己在使用 Windows Vista RC1 的時候，還有嘸蝦米不相容的問題存在，那個時候的行易有限公司並沒有釋出相容的嘸蝦米版本。之後，即使我已經使用 Windows Vista 一段時間，仍舊以版本編號 5.7a 的嘸蝦米搭配網路上流傳的方式來解決中文輸入的問題。</p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>嘸蝦米 6.0 問世，應該是在 Windows Vista 正式發行不久後的事兒，我記得自己在使用 Windows Vista RC1 的時候，還有嘸蝦米不相容的問題存在，那個時候的行易有限公司並沒有釋出相容的嘸蝦米版本。之後，即使我已經使用 Windows Vista 一段時間，仍舊以版本編號 5.7a 的嘸蝦米搭配網路上流傳的方式來解決中文輸入的問題。</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/boshiamy-6-0/#more" rel="contents">
@@ -486,7 +487,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Windows Vista 再怎麼說，也問世一年多，時間過得真快，就某些部分對我來說，過得真慢…</p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>Windows Vista 再怎麼說，也問世一年多，時間過得真快，就某些部分對我來說，過得真慢…</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/windows/palm-desktop-by-access-62-for-windows/#more" rel="contents">
@@ -587,7 +588,7 @@
     
     <div class="post-body" itemprop="articleBody">
           <p>這是一篇閒聊的文章…</p>
-<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3>
+<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/boshiamy-and-mac/#more" rel="contents">
@@ -687,7 +688,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>先請教一個小小的問題：「各位成功將轉換嘸蝦米表格給 SCIM 之後，在輸入時有沒有任何問題？」相信是有的。</p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>先請教一個小小的問題：「各位成功將轉換嘸蝦米表格給 SCIM 之後，在輸入時有沒有任何問題？」相信是有的。</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/using-boshiamy-with-gcin-on-linux/#more" rel="contents">
@@ -787,7 +788,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>嘸蝦米輸入法的發明人劉重次先生已於 9 月 30 日辭世，同樣身為蝦米族，在發表本文之前默禱、感念劉先生…相信，有很多蝦米族轉入 Linux 或是 Mac OS X 之初，首要解決的問題，就是輸入法。</p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>嘸蝦米輸入法的發明人劉重次先生已於 9 月 30 日辭世，同樣身為蝦米族，在發表本文之前默禱、感念劉先生…相信，有很多蝦米族轉入 Linux 或是 Mac OS X 之初，首要解決的問題，就是輸入法。</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/opening-boshiamy-on-linux/#more" rel="contents">
@@ -988,7 +989,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>相信很多人老早就在使用gcin，我今天才開始用，搭配嘸蝦米，覺得很好用。</p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>相信很多人老早就在使用gcin，我今天才開始用，搭配嘸蝦米，覺得很好用。</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/boshiamy/using-gcin-with-boshiamy-on-fedora-core-4/#more" rel="contents">
@@ -1088,7 +1089,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>Fedora Core 4 PPC 是 Fedora 專案於 2005-06-13 釋出的版本，也是 Fedora 首度正式支援 PowerPC 架構的發行版。</p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>Fedora Core 4 PPC 是 Fedora 專案於 2005-06-13 釋出的版本，也是 Fedora 首度正式支援 PowerPC 架構的發行版。</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/linux/installing-fedora-core-4-ppc/#more" rel="contents">
@@ -1188,7 +1189,7 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>如果大家跟著前面幾篇的分享實做，很順利開門，看到黃狗背對著你，那麼，你已經進入圖形化的安裝畫面。</p>
+          <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>如果大家跟著前面幾篇的分享實做，很順利開門，看到黃狗背對著你，那麼，你已經進入圖形化的安裝畫面。</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/linux/installing-yellow-dog-linux-step-4/#more" rel="contents">

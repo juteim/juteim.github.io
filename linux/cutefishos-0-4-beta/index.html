@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
-
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next-jute.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next-jute.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next-jute.png">
@@ -16,10 +16,9 @@
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="前言又一支以 Ubuntu 為基礎的 Linux Distro：CutefishOS。">
 <meta property="og:type" content="article">
@@ -46,7 +45,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-16.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-17.webp">
 <meta property="article:published_time" content="2021-08-28T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-20T13:25:32.210Z">
+<meta property="article:modified_time" content="2026-12-25T09:08:33.972Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="linux">
 <meta property="article:tag" content="macos">
@@ -76,7 +75,7 @@
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.umd.js" integrity="sha256-QnJV4HT5r8i89ovZGRD86iynZqHerEbT2xt69vDM36I=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
 <script src="/js/third-party/search/local-search.js" defer></script>
@@ -95,12 +94,15 @@
 
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4821894216366631" crossorigin="anonymous"></script>
+
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
+<link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"體驗 CutefishOS 0.4 Beta","url":"https://jute.im/linux/cutefishos-0-4-beta/","datePublished":"2021-08-28T00:00:00.000Z","dateModified":"2026-12-25T09:08:33.972Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"前言又一支以 Ubuntu 為基礎的 Linux Distro：CutefishOS。","image":"https://jute.im/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-01.webp"}</script>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
@@ -134,7 +136,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">73</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-guides"><a href="/guides/" rel="section"><i class="fa fa-compass fa-fw"></i>主題指南</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">65</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜尋
         </a>
@@ -185,7 +187,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D-CutefishOS"><span class="nav-number">2.</span> <span class="nav-text">安裝 CutefishOS</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8%E5%BF%83%E5%BE%97"><span class="nav-number">3.</span> <span class="nav-text">使用心得</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">4.</span> <span class="nav-text">後記</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D-CutefishOS"><span class="nav-number">2.</span> <span class="nav-text">安裝 CutefishOS</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8%E5%BF%83%E5%BE%97"><span class="nav-number">3.</span> <span class="nav-text">使用心得</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">4.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -209,7 +211,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">73</span>
+        <span class="site-state-item-count">65</span>
         <span class="site-state-item-name">標籤</span></a>
       </div>
   </nav>
@@ -229,6 +231,51 @@
     </div>
 
     
+        <div class="sidebar-inner sidebar-post-related">
+          <div class="animated">
+              <div class="links-of-blogroll-title"><i class="fa fa-signs-post fa-fw"></i>
+    相關文章
+  </div>
+  <ul class="popular-posts">
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/installing-clear-linux-into-my-mac-mini-late-2014/" rel="bookmark">
+        <time class="popular-posts-time">2021-07-22</time>
+        <br>
+      把 Clear Linux 安裝到我的 Mac mini（2014 年末）
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/upgrade-to-linux-mint-22-from-linux-mint-22-beta/" rel="bookmark">
+        <time class="popular-posts-time">2024-07-27</time>
+        <br>
+      從 Linux Mint 22 Beta 版升級到正式版？
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/red-hat-enterprise-linux-9-4/" rel="bookmark">
+        <time class="popular-posts-time">2024-06-01</time>
+        <br>
+      Red Hat Enterprise Linux 9.4
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/fedora-40/" rel="bookmark">
+        <time class="popular-posts-time">2024-05-03</time>
+        <br>
+      Fedora 40
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/rosa-linux-12-5/" rel="bookmark">
+        <time class="popular-posts-time">2024-04-04</time>
+        <br>
+      來玩 ROSA Linux 12.5
+      </a>
+    </li>
+  </ul>
+
+          </div>
+        </div>
   </aside>
 
 
@@ -310,16 +357,16 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>又一支以 Ubuntu 為基礎的 Linux Distro：CutefishOS。</p>
+    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>又一支以 Ubuntu 為基礎的 Linux Distro：CutefishOS。</p>
 <div class="group-picture"><div class="group-picture-row"><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-01.webp"></div><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-02.webp"></div><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-03.webp"></div></div><div class="group-picture-row"><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-04.webp"></div><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-05.webp"></div><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-06.webp"></div></div><div class="group-picture-row"><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-07.webp"></div><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-08.webp"></div><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-09.webp"></div></div><div class="group-picture-row"><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-10.webp"></div><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-11.webp"></div><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-12.webp"></div></div><div class="group-picture-row"><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-13.webp"></div><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-14.webp"></div><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-15.webp"></div></div><div class="group-picture-row"><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-16.webp"></div><div class="group-picture-column"><img src="/pics/linux/2021-08-28-cutefishos-0-4-beta/cutefishos-0-4-beta-17.webp"></div></div></div>
 
-<h3 id="安裝-CutefishOS"><a href="#安裝-CutefishOS" class="headerlink" title="安裝 CutefishOS"></a>安裝 CutefishOS</h3><ol>
+<h2 id="安裝-CutefishOS"><a href="#安裝-CutefishOS" class="headerlink" title="安裝 CutefishOS"></a>安裝 CutefishOS</h2><ol>
 <li><p>硬體的設定：1 CPU、ICH9 晶片組、啟用 EFI、4GB RAM、128MB VRAM、20GB VDI HDD。</p>
 </li>
 <li><p>這篇貼文，大致上只會談到我在 Beta 版環境上的使用小小小心得，原因是我並沒有在 VirtualBox 安裝成功。</p>
 </li>
 </ol>
-<h3 id="使用心得"><a href="#使用心得" class="headerlink" title="使用心得"></a>使用心得</h3><ol>
+<h2 id="使用心得"><a href="#使用心得" class="headerlink" title="使用心得"></a>使用心得</h2><ol>
 <li><p>由於它的官網只有提供簡體中文與英文，我猜，這支 Distro 似乎是來自對岸的作品，同樣的，也立基在 Ubuntu 架構與特性，今天用 Live 體驗的 CutefishOS，它的 Slogan 是：Make a better Desktop OS. Focus on simplicity, beauty and practicality.</p>
 </li>
 <li><p>對我來說，與前不久提到的 Zorin OS 有點像，只是，我拿到的版本，它在外觀上比較專注在 macOS 上，可能還在 Beta 版的狀態下，因此，使用上跟 macOS 還是有一些差距，例如：點右上角的音量圖示，會跳出開關機、調 DarkMode 的設定出來，就顯得不夠直覺的。</p>
@@ -327,7 +374,7 @@
 <li><p>至於外觀上的模仿，究竟是好是壞，倒是滿見仁見智的：有些人會認為，對於習慣某些介面的伙伴，轉換使用比較無痛，或是說，至少引發一些人在使用上的興趣與動機；也有人會認為系統架構、設計理念不一樣，就是不太一樣，如果有比較深入的使用需求，再往裡面探一點，可能就會卡牆。</p>
 </li>
 </ol>
-<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><p>本次使用的 ISO 檔版本是 CutefishOS_Ubuntu_v0.4_Beta_Developer_edition.iso。</p>
+<h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><p>本次使用的 ISO 檔版本是 CutefishOS_Ubuntu_v0.4_Beta_Developer_edition.iso。</p>
 
     </div>
 
@@ -336,6 +383,40 @@
     
 
     <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>contact＠jute.im
+  </li>
+  <li class="post-copyright-link">
+      <strong>文章連結：</strong>
+      <a href="https://jute.im/linux/cutefishos-0-4-beta/" title="體驗 CutefishOS 0.4 Beta">https://jute.im/linux/cutefishos-0-4-beta/</a>
+  </li>
+  <li class="post-copyright-license">
+      <strong>版權聲明： </strong>本網誌所有文章除特別聲明外，均採用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 許可協議。轉載請註明出處！
+  </li>
+</ul>
+</div>
+
+          <div class="followme">
+  <span>歡迎關注我的其它發布渠道</span>
+
+  <div class="social-list">
+
+      <div class="social-item">
+          <a target="_blank" class="social-link" href="/atom.xml">
+            <span class="icon">
+              <i class="fa fa-rss"></i>
+            </span>
+
+            <span class="label">RSS</span>
+          </a>
+      </div>
+  </div>
+</div>
+
           <div class="post-tags">
               <a href="/tags/linux/" rel="tag"># linux</a>
               <a href="/tags/macos/" rel="tag"># macos</a>

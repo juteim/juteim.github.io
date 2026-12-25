@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
-
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next-jute.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next-jute.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next-jute.png">
@@ -16,10 +16,9 @@
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="前言macOS 又重新回到只支援自家處理器的路，無法使用 Bootcamp 的狀況下，我相信會有不少使用者會透過虛擬主機軟體去滿足自己使用上的需求，我使用的 Parallels Desktop 最後一個版本是第 15 版，但，我並沒有在上面安裝過 Linux。">
 <meta property="og:type" content="article">
@@ -32,7 +31,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2021-11-01-linux-mint-on-parallels-desktop-15/linux-mint-on-parallels-desktop-15-02.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2021-11-01-linux-mint-on-parallels-desktop-15/linux-mint-on-parallels-desktop-15-03.webp">
 <meta property="article:published_time" content="2021-11-01T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-06T04:28:02.790Z">
+<meta property="article:modified_time" content="2026-12-25T09:08:34.018Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="apple">
 <meta property="article:tag" content="fcitx-table-boshiamy">
@@ -68,7 +67,7 @@
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.umd.js" integrity="sha256-QnJV4HT5r8i89ovZGRD86iynZqHerEbT2xt69vDM36I=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
 <script src="/js/third-party/search/local-search.js" defer></script>
@@ -87,12 +86,15 @@
 
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4821894216366631" crossorigin="anonymous"></script>
+
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
+<link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 Parallels Desktop 15 上，安裝與使用 Linux Mint","url":"https://jute.im/linux/linux-mint-on-parallels-desktop-15/","datePublished":"2021-11-01T00:00:00.000Z","dateModified":"2026-12-25T09:08:34.018Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"前言macOS 又重新回到只支援自家處理器的路，無法使用 Bootcamp 的狀況下，我相信會有不少使用者會透過虛擬主機軟體去滿足自己使用上的需求，我使用的 Parallels Desktop 最後一個版本是第 15 版，但，我並沒有在上面安裝過 Linux。","image":"https://jute.im/pics/linux/2021-11-01-linux-mint-on-parallels-desktop-15/linux-mint-on-parallels-desktop-15-01.webp"}</script>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
@@ -126,7 +128,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">73</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-guides"><a href="/guides/" rel="section"><i class="fa fa-compass fa-fw"></i>主題指南</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">65</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜尋
         </a>
@@ -177,7 +179,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BF%AB%E9%80%9F%E5%9B%9E%E9%A1%A7"><span class="nav-number">2.</span> <span class="nav-text">快速回顧</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E5%98%B8%E8%9D%A6%E7%B1%B3"><span class="nav-number">3.</span> <span class="nav-text">安裝嘸蝦米</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#10-%E5%88%86%E9%90%98%E4%BD%BF%E7%94%A8%E5%BF%83%E5%BE%97"><span class="nav-number">4.</span> <span class="nav-text">10 分鐘使用心得</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">5.</span> <span class="nav-text">後記</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BF%AB%E9%80%9F%E5%9B%9E%E9%A1%A7"><span class="nav-number">2.</span> <span class="nav-text">快速回顧</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%89%E8%A3%9D%E5%98%B8%E8%9D%A6%E7%B1%B3"><span class="nav-number">3.</span> <span class="nav-text">安裝嘸蝦米</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#10-%E5%88%86%E9%90%98%E4%BD%BF%E7%94%A8%E5%BF%83%E5%BE%97"><span class="nav-number">4.</span> <span class="nav-text">10 分鐘使用心得</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">5.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -201,7 +203,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">73</span>
+        <span class="site-state-item-count">65</span>
         <span class="site-state-item-name">標籤</span></a>
       </div>
   </nav>
@@ -221,6 +223,51 @@
     </div>
 
     
+        <div class="sidebar-inner sidebar-post-related">
+          <div class="animated">
+              <div class="links-of-blogroll-title"><i class="fa fa-signs-post fa-fw"></i>
+    相關文章
+  </div>
+  <ul class="popular-posts">
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/boshiamy/installing-kde-neon-and-boshiamy/" rel="bookmark">
+        <time class="popular-posts-time">2022-01-16</time>
+        <br>
+      安裝 KDE neon 與嘸蝦米
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/boshiamy/installing-elementary-os-6-0-and-boshiamy/" rel="bookmark">
+        <time class="popular-posts-time">2021-08-17</time>
+        <br>
+      安裝 elementary OS 6.0 與嘸蝦米
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/installing-clear-linux-into-my-mac-mini-late-2014/" rel="bookmark">
+        <time class="popular-posts-time">2021-07-22</time>
+        <br>
+      把 Clear Linux 安裝到我的 Mac mini（2014 年末）
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/linux-mint-21-1-vs-manjaro-22-1-0/" rel="bookmark">
+        <time class="popular-posts-time">2023-05-14</time>
+        <br>
+      來一場 Linux Mint 21.1 與 Manjaro 22.1.0 之間的 PK
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/linux/pop_os-22-04-lts/" rel="bookmark">
+        <time class="popular-posts-time">2022-11-13</time>
+        <br>
+      來玩 Pop!_OS 22.04 LTS
+      </a>
+    </li>
+  </ul>
+
+          </div>
+        </div>
   </aside>
 
 
@@ -302,16 +349,16 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>macOS 又重新回到只支援自家處理器的路，無法使用 Bootcamp 的狀況下，我相信會有不少使用者會透過虛擬主機軟體去滿足自己使用上的需求，我使用的 <a target="_blank" rel="noopener" href="https://www.parallels.com/">Parallels Desktop</a> 最後一個版本是第 15 版，但，我並沒有在上面安裝過 Linux。</p>
+    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>macOS 又重新回到只支援自家處理器的路，無法使用 Bootcamp 的狀況下，我相信會有不少使用者會透過虛擬主機軟體去滿足自己使用上的需求，我使用的 <a target="_blank" rel="noopener" href="https://www.parallels.com/">Parallels Desktop</a> 最後一個版本是第 15 版，但，我並沒有在上面安裝過 Linux。</p>
 <p>這幾天姑且一試，發現 <a target="_blank" rel="noopener" href="https://www.parallels.com/">Parallels Desktop</a> 會挑 Distro，在 <a target="_blank" rel="noopener" href="https://www.parallels.com/">Parallels Desktop</a> 介面上有列出來的，比較可以正常讀到 ISO 檔，之所以會說比較可以，原因是 Manjaro Linux 的 ISO 檔（版本為 manjaro-xfce-21.1.5-211008-linux513.iso）讀到一半就卡住，我試了 2 次後，就決定暫時先放著，如果要再試，我可能會用比較舊的版本。</p>
 <p>就網路上的分享，Ubuntu 的契合度比較好，但，我今天想安裝有點一樣又有點不一樣的 Ubuntu 衍生版本：<a target="_blank" rel="noopener" href="https://linuxmint.com/">Linux Mint</a>。<img src="/pics/linux/2021-11-01-linux-mint-on-parallels-desktop-15/linux-mint-on-parallels-desktop-15-01.webp"></p>
-<h3 id="快速回顧"><a href="#快速回顧" class="headerlink" title="快速回顧"></a>快速回顧</h3><ol>
+<h2 id="快速回顧"><a href="#快速回顧" class="headerlink" title="快速回顧"></a>快速回顧</h2><ol>
 <li><p>圖形介面的安裝，我並沒有截安裝過程的畫面，印象中，幾乎都是在下一步的前提下完成。</p>
 </li>
 <li><p>一進入系統，我就想要試試 Parallels Toolbox，安裝上也滿順利的。<img src="/pics/linux/2021-11-01-linux-mint-on-parallels-desktop-15/linux-mint-on-parallels-desktop-15-02.webp"></p>
 </li>
 </ol>
-<h3 id="安裝嘸蝦米"><a href="#安裝嘸蝦米" class="headerlink" title="安裝嘸蝦米"></a>安裝嘸蝦米</h3><ol>
+<h2 id="安裝嘸蝦米"><a href="#安裝嘸蝦米" class="headerlink" title="安裝嘸蝦米"></a>安裝嘸蝦米</h2><ol>
 <li><p>Linux 內建 2 個輸入法：XIM 與 Fcitx 4，我觀察了一下，預設是 Fcitx 4。</p>
 </li>
 <li><p>只要在 Terminal 下一道指令，把嘸蝦米表格檔安裝進來，再重開機就可以使用。</p>
@@ -320,13 +367,13 @@
 <li><p>預設的輸入介面名為 Ubuntu，我個人認為，有點花俏。<br><img src="/pics/linux/2021-11-01-linux-mint-on-parallels-desktop-15/linux-mint-on-parallels-desktop-15-03.webp"></p>
 </li>
 </ol>
-<h3 id="10-分鐘使用心得"><a href="#10-分鐘使用心得" class="headerlink" title="10 分鐘使用心得"></a>10 分鐘使用心得</h3><ol>
+<h2 id="10-分鐘使用心得"><a href="#10-分鐘使用心得" class="headerlink" title="10 分鐘使用心得"></a>10 分鐘使用心得</h2><ol>
 <li><p>順：我是在 Mac mini（2014 年末）安裝，只有 8G 的記憶體，這樣的硬體，用 <a target="_blank" rel="noopener" href="https://www.parallels.com/">Parallels Desktop</a> 扛 Windows 10 有點吃力，但是跑 Linux Mint 卻遊刃有餘。</p>
 </li>
 <li><p>有點卡的地方：<a target="_blank" rel="noopener" href="https://www.parallels.com/">Parallels Desktop</a> 裡的系統，無法使用快速鍵，這個是我在切換輸入法時發現的，我最近常用的 VirtualBox 預設就會支援這個功能，所以換到 <a target="_blank" rel="noopener" href="https://www.parallels.com/">Parallels Desktop</a>，切換輸入法，我必須用滑鼠點，就變得有那麼點不順手。</p>
 </li>
 </ol>
-<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
+<h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol>
 <li><p>本次安裝使用的 ISO 檔版本是 linuxmint-20.2-cinnamon-64bit.iso。</p>
 </li>
 <li><p>最近，在網路上讀到一篇文章：<a target="_blank" rel="noopener" href="https://www.kocpc.com.tw/archives/410172">M1 Max 實測 25 款 3A 遊戲大作的效能表現，這結果很可以 - 電腦王阿達</a>，文中提到的那些遊戲，如果以現在的 PC 硬體而言，大概 2 萬 5 千元的桌上型電腦就可以達成，並且面對清單裡面的遊戲，PC 效能幾乎是綽綽有餘，換在 Mac 上，搭載 M1 Max 的 Apple Macbook Pro（2021）要價 104,900 元，再加上一套 Parallels Desktop，同樣的價格，可以買到一部也是怪獸級的 PC 筆電。說真的，如果有強烈的蘋果專屬軟體需求者（剪輯、Coding 等），就比較會覺得加上一套 Parallels Desktop，多少能夠玩一些遊戲，是也還不錯。但，如果有使用 Unreal Engine 開發遊戲需求的，應該就會做出不同的選擇吧！</p>
@@ -340,12 +387,46 @@
     
 
     <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>contact＠jute.im
+  </li>
+  <li class="post-copyright-link">
+      <strong>文章連結：</strong>
+      <a href="https://jute.im/linux/linux-mint-on-parallels-desktop-15/" title="在 Parallels Desktop 15 上，安裝與使用 Linux Mint">https://jute.im/linux/linux-mint-on-parallels-desktop-15/</a>
+  </li>
+  <li class="post-copyright-license">
+      <strong>版權聲明： </strong>本網誌所有文章除特別聲明外，均採用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 許可協議。轉載請註明出處！
+  </li>
+</ul>
+</div>
+
+          <div class="followme">
+  <span>歡迎關注我的其它發布渠道</span>
+
+  <div class="social-list">
+
+      <div class="social-item">
+          <a target="_blank" class="social-link" href="/atom.xml">
+            <span class="icon">
+              <i class="fa fa-rss"></i>
+            </span>
+
+            <span class="label">RSS</span>
+          </a>
+      </div>
+  </div>
+</div>
+
           <div class="post-tags">
-              <a href="/tags/windows/" rel="tag"># windows</a>
-              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/apple/" rel="tag"># apple</a>
               <a href="/tags/linux/" rel="tag"># linux</a>
               <a href="/tags/ubuntu/" rel="tag"># ubuntu</a>
+              <a href="/tags/windows/" rel="tag"># windows</a>
+              <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/virtualbox/" rel="tag"># virtualbox</a>
               <a href="/tags/fcitx-table-boshiamy/" rel="tag"># fcitx-table-boshiamy</a>
               <a href="/tags/macmini/" rel="tag"># macmini</a>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
-
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next-jute.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next-jute.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next-jute.png">
@@ -16,10 +16,9 @@
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="前言今天，我決定在 macOS 與 Linux 上都安裝與設定 zplug，並且以本篇貼文留下紀錄。">
 <meta property="og:type" content="article">
@@ -32,13 +31,12 @@
 <meta property="og:image" content="https://jute.im/pics/apple/2024-04-14-zplug/zplug-02.webp">
 <meta property="og:image" content="https://jute.im/pics/apple/2024-04-14-zplug/zplug-03.webp">
 <meta property="article:published_time" content="2024-04-14T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-06T04:28:00.569Z">
+<meta property="article:modified_time" content="2026-12-25T09:24:35.819Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="apple">
 <meta property="article:tag" content="linux">
 <meta property="article:tag" content="mac">
 <meta property="article:tag" content="macos">
-<meta property="article:tag" content="monterey">
 <meta property="article:tag" content="mxlinux">
 <meta property="article:tag" content="software">
 <meta name="twitter:card" content="summary">
@@ -66,7 +64,7 @@
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.umd.js" integrity="sha256-QnJV4HT5r8i89ovZGRD86iynZqHerEbT2xt69vDM36I=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
 <script src="/js/third-party/search/local-search.js" defer></script>
@@ -85,12 +83,15 @@
 
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4821894216366631" crossorigin="anonymous"></script>
+
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
+<link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"zplug","url":"https://jute.im/apple/zplug/","datePublished":"2024-04-14T00:00:00.000Z","dateModified":"2026-12-25T09:24:35.819Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"前言今天，我決定在 macOS 與 Linux 上都安裝與設定 zplug，並且以本篇貼文留下紀錄。","image":"https://jute.im/pics/apple/2024-04-14-zplug/zplug-01.webp"}</script>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
@@ -124,7 +125,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">73</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-guides"><a href="/guides/" rel="section"><i class="fa fa-compass fa-fw"></i>主題指南</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">65</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜尋
         </a>
@@ -175,7 +176,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%A8-macOS-Monterey-12-7-4-%E7%9A%84%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">在 macOS Monterey 12.7.4 的安裝過程</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%A8-MX-Linux-MX-23-2-%E7%9A%84%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">3.</span> <span class="nav-text">在 MX Linux MX-23.2 的安裝過程</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BB%B6%E4%BC%B8%E9%96%B1%E8%AE%80"><span class="nav-number">4.</span> <span class="nav-text">延伸閱讀</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9C%A8-macOS-Monterey-12-7-4-%E7%9A%84%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">在 macOS Monterey 12.7.4 的安裝過程</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9C%A8-MX-Linux-MX-23-2-%E7%9A%84%E5%AE%89%E8%A3%9D%E9%81%8E%E7%A8%8B"><span class="nav-number">3.</span> <span class="nav-text">在 MX Linux MX-23.2 的安裝過程</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BB%B6%E4%BC%B8%E9%96%B1%E8%AE%80"><span class="nav-number">4.</span> <span class="nav-text">延伸閱讀</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -199,7 +200,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">73</span>
+        <span class="site-state-item-count">65</span>
         <span class="site-state-item-name">標籤</span></a>
       </div>
   </nav>
@@ -219,6 +220,51 @@
     </div>
 
     
+        <div class="sidebar-inner sidebar-post-related">
+          <div class="animated">
+              <div class="links-of-blogroll-title"><i class="fa fa-signs-post fa-fw"></i>
+    相關文章
+  </div>
+  <ul class="popular-posts">
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/using-clang-in-visual-studio-code-on-macos-mojave/" rel="bookmark">
+        <time class="popular-posts-time">2022-01-22</time>
+        <br>
+      在 macOS mojave 上的 Visual Studio Code（VSCode）設定 C++ 的程式開發環境（IDE）
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/installing-pop_os-21-10-on-my-mac-mini/" rel="bookmark">
+        <time class="popular-posts-time">2021-12-25</time>
+        <br>
+      在我的 Mac mini 上安裝 Pop!_OS 21.10
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/fix-the-recovery-server-could-not-be-contacted-error-when-installing-macos-high-sierra/" rel="bookmark">
+        <time class="popular-posts-time">2024-03-17</time>
+        <br>
+      解決重新安裝 macOS High Sierra 時，卡關在「無法聯絡復原伺服器。」（更新日期：2025-01-11）
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/upgrade-to-macos-monterey-on-my-mac-mini-late-2014/" rel="bookmark">
+        <time class="popular-posts-time">2022-02-21</time>
+        <br>
+      把我 Mac mini（2014 年末）的系統升級到 macOS Monterey
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/about-the-multiboot-setting-on-my-imac/" rel="bookmark">
+        <time class="popular-posts-time">2021-08-13</time>
+        <br>
+      關於我的 iMac 上多重開機的設定
+      </a>
+    </li>
+  </ul>
+
+          </div>
+        </div>
   </aside>
 
 
@@ -300,9 +346,9 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>今天，我決定在 macOS 與 Linux 上都安裝與設定 zplug，並且以本篇貼文留下紀錄。<br><img src="/pics/apple/2024-04-14-zplug/zplug-01.webp"></p>
+    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>今天，我決定在 macOS 與 Linux 上都安裝與設定 zplug，並且以本篇貼文留下紀錄。<br><img src="/pics/apple/2024-04-14-zplug/zplug-01.webp"></p>
 <hr>
-<h3 id="在-macOS-Monterey-12-7-4-的安裝過程"><a href="#在-macOS-Monterey-12-7-4-的安裝過程" class="headerlink" title="在 macOS Monterey 12.7.4 的安裝過程"></a>在 macOS Monterey 12.7.4 的安裝過程</h3><ol>
+<h2 id="在-macOS-Monterey-12-7-4-的安裝過程"><a href="#在-macOS-Monterey-12-7-4-的安裝過程" class="headerlink" title="在 macOS Monterey 12.7.4 的安裝過程"></a>在 macOS Monterey 12.7.4 的安裝過程</h2><ol>
 <li><p>安裝 zplug、fzy 與 fzf。（我是透過 Homebrew 安裝）</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">brew install zplug fzy fzf</span><br></pre></td></tr></table></figure>
 </li>
@@ -314,7 +360,7 @@
 <li><p>powerlevel10k 的部分，會走一段設定流程，下圖是我自己設定完所顯示的樣子，如果設定完，未來想要再更改，可以下 <code>p10k configure</code> 這道指令，重新走一次設定流程。<br><img src="/pics/apple/2024-04-14-zplug/zplug-02.webp"></p>
 </li>
 </ol>
-<h3 id="在-MX-Linux-MX-23-2-的安裝過程"><a href="#在-MX-Linux-MX-23-2-的安裝過程" class="headerlink" title="在 MX Linux MX-23.2 的安裝過程"></a>在 MX Linux MX-23.2 的安裝過程</h3><ol>
+<h2 id="在-MX-Linux-MX-23-2-的安裝過程"><a href="#在-MX-Linux-MX-23-2-的安裝過程" class="headerlink" title="在 MX Linux MX-23.2 的安裝過程"></a>在 MX Linux MX-23.2 的安裝過程</h2><ol>
 <li><p>安裝 zsh、zplug、fzy 與 fzf。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo apt install zsh zplug fzy fzf</span><br></pre></td></tr></table></figure>
 </li>
@@ -330,7 +376,7 @@
 </li>
 </ol>
 <hr>
-<h3 id="延伸閱讀"><a href="#延伸閱讀" class="headerlink" title="延伸閱讀"></a>延伸閱讀</h3><ol>
+<h2 id="延伸閱讀"><a href="#延伸閱讀" class="headerlink" title="延伸閱讀"></a>延伸閱讀</h2><ol>
 <li><p><a target="_blank" rel="noopener" href="https://github.com/zplug/zplug">zplug&#x2F;zplug: :hibiscus: A next-generation plugin manager for zsh</a></p>
 </li>
 <li><p><a target="_blank" rel="noopener" href="https://www.jkg.tw/p2965/">zsh + zplug 快速部屬你的 Shell 工作環境 | jkgtw’s blog </a></p>
@@ -348,14 +394,47 @@
     
 
     <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>contact＠jute.im
+  </li>
+  <li class="post-copyright-link">
+      <strong>文章連結：</strong>
+      <a href="https://jute.im/apple/zplug/" title="zplug">https://jute.im/apple/zplug/</a>
+  </li>
+  <li class="post-copyright-license">
+      <strong>版權聲明： </strong>本網誌所有文章除特別聲明外，均採用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 許可協議。轉載請註明出處！
+  </li>
+</ul>
+</div>
+
+          <div class="followme">
+  <span>歡迎關注我的其它發布渠道</span>
+
+  <div class="social-list">
+
+      <div class="social-item">
+          <a target="_blank" class="social-link" href="/atom.xml">
+            <span class="icon">
+              <i class="fa fa-rss"></i>
+            </span>
+
+            <span class="label">RSS</span>
+          </a>
+      </div>
+  </div>
+</div>
+
           <div class="post-tags">
-              <a href="/tags/software/" rel="tag"># software</a>
               <a href="/tags/apple/" rel="tag"># apple</a>
               <a href="/tags/linux/" rel="tag"># linux</a>
               <a href="/tags/macos/" rel="tag"># macos</a>
+              <a href="/tags/software/" rel="tag"># software</a>
               <a href="/tags/mac/" rel="tag"># mac</a>
               <a href="/tags/mxlinux/" rel="tag"># mxlinux</a>
-              <a href="/tags/monterey/" rel="tag"># monterey</a>
           </div>
 
         

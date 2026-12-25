@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
-
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next-jute.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next-jute.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next-jute.png">
@@ -16,10 +16,9 @@
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="前言iPhone 上有一些音樂，想要備份到電腦上。這件事，一直以來，我都使用官方的 App 搞定。今天這一則，紀錄的是 iTunes 進行備份的過程。">
 <meta property="og:type" content="article">
@@ -38,12 +37,11 @@
 <meta property="og:image" content="https://jute.im/pics/apple/2025-05-10-backup-itunes-store-purchases-with-itunes-feat-windows-11/backup-itunes-store-purchases-with-itunes-feat-windows-11-08.webp">
 <meta property="og:image" content="https://jute.im/pics/apple/2025-05-10-backup-itunes-store-purchases-with-itunes-feat-windows-11/backup-itunes-store-purchases-with-itunes-feat-windows-11-09.webp">
 <meta property="article:published_time" content="2025-05-10T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-09T03:39:58.071Z">
+<meta property="article:modified_time" content="2026-12-25T09:24:35.688Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="apple">
 <meta property="article:tag" content="software">
 <meta property="article:tag" content="windows">
-<meta property="article:tag" content="windows11">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://jute.im/pics/apple/2025-05-10-backup-itunes-store-purchases-with-itunes-feat-windows-11/backup-itunes-store-purchases-with-itunes-feat-windows-11-01.webp">
 
@@ -69,7 +67,7 @@
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.umd.js" integrity="sha256-QnJV4HT5r8i89ovZGRD86iynZqHerEbT2xt69vDM36I=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
 <script src="/js/third-party/search/local-search.js" defer></script>
@@ -88,12 +86,15 @@
 
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4821894216366631" crossorigin="anonymous"></script>
+
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
+<link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"使用 iTunes 備份 iTunes Store 上的已購音樂 feat. Windows 11","url":"https://jute.im/apple/backup-itunes-store-purchases-with-itunes-feat-windows-11/","datePublished":"2025-05-10T00:00:00.000Z","dateModified":"2026-12-25T09:24:35.688Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"前言iPhone 上有一些音樂，想要備份到電腦上。這件事，一直以來，我都使用官方的 App 搞定。今天這一則，紀錄的是 iTunes 進行備份的過程。","image":"https://jute.im/pics/apple/2025-05-10-backup-itunes-store-purchases-with-itunes-feat-windows-11/backup-itunes-store-purchases-with-itunes-feat-windows-11-01.webp"}</script>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
@@ -127,7 +128,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">73</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-guides"><a href="/guides/" rel="section"><i class="fa fa-compass fa-fw"></i>主題指南</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">65</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">295</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜尋
         </a>
@@ -178,7 +179,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%8B%E8%BC%89%E8%88%87%E5%82%99%E4%BB%BD%E7%A8%8B%E5%BA%8F"><span class="nav-number">2.</span> <span class="nav-text">下載與備份程序</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#iPhone-%E6%88%96-iPad-%E7%AB%AF%E8%A6%81%E5%81%9A%E7%9A%84%E4%BA%8B%EF%BC%9A%E9%96%8B%E5%95%9F%E3%80%8C%E5%90%8C%E6%AD%A5%E8%B3%87%E6%96%99%E5%BA%AB%E3%80%8D"><span class="nav-number">2.1.</span> <span class="nav-text">iPhone 或 iPad 端要做的事：開啟「同步資料庫」</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#iTunes-%E7%AB%AF%E8%A6%81%E5%81%9A%E7%9A%84%E4%BA%8B"><span class="nav-number">2.2.</span> <span class="nav-text">iTunes 端要做的事</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#Windows-%E7%AB%AF%E8%A6%81%E5%81%9A%E7%9A%84%E4%BA%8B"><span class="nav-number">2.3.</span> <span class="nav-text">Windows 端要做的事</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">3.</span> <span class="nav-text">後記</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%8B%E8%BC%89%E8%88%87%E5%82%99%E4%BB%BD%E7%A8%8B%E5%BA%8F"><span class="nav-number">2.</span> <span class="nav-text">下載與備份程序</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#iPhone-%E6%88%96-iPad-%E7%AB%AF%E8%A6%81%E5%81%9A%E7%9A%84%E4%BA%8B%EF%BC%9A%E9%96%8B%E5%95%9F%E3%80%8C%E5%90%8C%E6%AD%A5%E8%B3%87%E6%96%99%E5%BA%AB%E3%80%8D"><span class="nav-number">2.1.</span> <span class="nav-text">iPhone 或 iPad 端要做的事：開啟「同步資料庫」</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#iTunes-%E7%AB%AF%E8%A6%81%E5%81%9A%E7%9A%84%E4%BA%8B"><span class="nav-number">2.2.</span> <span class="nav-text">iTunes 端要做的事</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Windows-%E7%AB%AF%E8%A6%81%E5%81%9A%E7%9A%84%E4%BA%8B"><span class="nav-number">2.3.</span> <span class="nav-text">Windows 端要做的事</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">3.</span> <span class="nav-text">後記</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -202,7 +203,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">73</span>
+        <span class="site-state-item-count">65</span>
         <span class="site-state-item-name">標籤</span></a>
       </div>
   </nav>
@@ -222,6 +223,51 @@
     </div>
 
     
+        <div class="sidebar-inner sidebar-post-related">
+          <div class="animated">
+              <div class="links-of-blogroll-title"><i class="fa fa-signs-post fa-fw"></i>
+    相關文章
+  </div>
+  <ul class="popular-posts">
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/zplug/" rel="bookmark">
+        <time class="popular-posts-time">2024-04-14</time>
+        <br>
+      zplug
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/upgrade-to-macos-monterey-on-my-mac-mini-late-2014/" rel="bookmark">
+        <time class="popular-posts-time">2022-02-21</time>
+        <br>
+      把我 Mac mini（2014 年末）的系統升級到 macOS Monterey
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/using-clang-in-visual-studio-code-on-macos-mojave/" rel="bookmark">
+        <time class="popular-posts-time">2022-01-22</time>
+        <br>
+      在 macOS mojave 上的 Visual Studio Code（VSCode）設定 C++ 的程式開發環境（IDE）
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/samba-server-on-my-mac-mini-feat-arch-linux/" rel="bookmark">
+        <time class="popular-posts-time">2021-09-12</time>
+        <br>
+      在我的 Mac mini 上，跳支森巴舞 feat. Arch Linux
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/about-the-multiboot-setting-on-my-imac/" rel="bookmark">
+        <time class="popular-posts-time">2021-08-13</time>
+        <br>
+      關於我的 iMac 上多重開機的設定
+      </a>
+    </li>
+  </ul>
+
+          </div>
+        </div>
   </aside>
 
 
@@ -303,14 +349,14 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>iPhone 上有一些音樂，想要備份到電腦上。這件事，一直以來，我都使用官方的 App 搞定。今天這一則，紀錄的是 iTunes 進行備份的過程。<img src="/pics/apple/2025-05-10-backup-itunes-store-purchases-with-itunes-feat-windows-11/backup-itunes-store-purchases-with-itunes-feat-windows-11-01.webp"></p>
-<h3 id="下載與備份程序"><a href="#下載與備份程序" class="headerlink" title="下載與備份程序"></a>下載與備份程序</h3><h4 id="iPhone-或-iPad-端要做的事：開啟「同步資料庫」"><a href="#iPhone-或-iPad-端要做的事：開啟「同步資料庫」" class="headerlink" title="iPhone 或 iPad 端要做的事：開啟「同步資料庫」"></a>iPhone 或 iPad 端要做的事：開啟「同步資料庫」</h4><ol>
+    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>iPhone 上有一些音樂，想要備份到電腦上。這件事，一直以來，我都使用官方的 App 搞定。今天這一則，紀錄的是 iTunes 進行備份的過程。<img src="/pics/apple/2025-05-10-backup-itunes-store-purchases-with-itunes-feat-windows-11/backup-itunes-store-purchases-with-itunes-feat-windows-11-01.webp"></p>
+<h2 id="下載與備份程序"><a href="#下載與備份程序" class="headerlink" title="下載與備份程序"></a>下載與備份程序</h2><h3 id="iPhone-或-iPad-端要做的事：開啟「同步資料庫」"><a href="#iPhone-或-iPad-端要做的事：開啟「同步資料庫」" class="headerlink" title="iPhone 或 iPad 端要做的事：開啟「同步資料庫」"></a>iPhone 或 iPad 端要做的事：開啟「同步資料庫」</h3><ol>
 <li><p>使用「同步資料庫」，有一個前提就是需要訂閱 Apple Music 或 iTunes Match。</p>
 </li>
 <li><p>開啟「同步資料庫」的方法，官網有說明可供參考：<a target="_blank" rel="noopener" href="https://support.apple.com/zh-tw/118285">透過訂閱 Apple Music 使用「同步資料庫」 - Apple 支援（台灣）</a><br><img src="/pics/apple/2025-05-10-backup-itunes-store-purchases-with-itunes-feat-windows-11/backup-itunes-store-purchases-with-itunes-feat-windows-11-02.webp"></p>
 </li>
 </ol>
-<h4 id="iTunes-端要做的事"><a href="#iTunes-端要做的事" class="headerlink" title="iTunes 端要做的事"></a>iTunes 端要做的事</h4><ol>
+<h3 id="iTunes-端要做的事"><a href="#iTunes-端要做的事" class="headerlink" title="iTunes 端要做的事"></a>iTunes 端要做的事</h3><ol>
 <li><p>工欲善其事，必先有工具：iTunes，可以直接從 Microsoft Store 直接下載及安裝。</p>
 </li>
 <li><p>登入自己的 iTunes Store，並且授權給眼前的電腦。<img src="/pics/apple/2025-05-10-backup-itunes-store-purchases-with-itunes-feat-windows-11/backup-itunes-store-purchases-with-itunes-feat-windows-11-03.webp"></p>
@@ -326,14 +372,14 @@
 <li><p>後續可以在 iTunes App 右上角，「搜尋工具列」右手邊，找到出現一個圈著驚嘆號的按鈕，點下去就可以把沒有下載到音樂檔，重新嘗試下載到電腦上（可能還是會有無法下載的檔案，但我個人的經驗是幾乎都能夠下載下來）。<img src="/pics/apple/2025-05-10-backup-itunes-store-purchases-with-itunes-feat-windows-11/backup-itunes-store-purchases-with-itunes-feat-windows-11-08.webp"></p>
 </li>
 </ol>
-<h4 id="Windows-端要做的事"><a href="#Windows-端要做的事" class="headerlink" title="Windows 端要做的事"></a>Windows 端要做的事</h4><ol>
+<h3 id="Windows-端要做的事"><a href="#Windows-端要做的事" class="headerlink" title="Windows 端要做的事"></a>Windows 端要做的事</h3><ol>
 <li><p>最後，下載後的音樂檔，以 Windows 而言，檔案位置預設可能會在下列 2 個路徑底下（會有這樣的差別，主要是使用者有沒有另外用 OneDrive 備份到雲端導致）。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">路徑(1)</span><br><span class="line">  %USERPROFILE%\OneDrive\Music\iTunes\iTunes Media\Music</span><br><span class="line"></span><br><span class="line">路徑(2)</span><br><span class="line">  %USERPROFILE%\Music\iTunes\iTunes Media\Music</span><br></pre></td></tr></table></figure>
 </li>
 <li><p>只要用關鍵字「.m4a」搜尋，就可以把檔案找出來。<img src="/pics/apple/2025-05-10-backup-itunes-store-purchases-with-itunes-feat-windows-11/backup-itunes-store-purchases-with-itunes-feat-windows-11-09.webp"></p>
 </li>
 </ol>
-<h3 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h3><ol>
+<h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol>
 <li><p>iTunes 曾經是蘋果音樂服務的重要 App，然而，隨著時代的發展，iTunes 的功能逐漸被削弱，Apple Music 這支 App 出現後，iTunes 所剩的功能已經不多。</p>
 </li>
 <li><p>除了 Windows 上的 iTunes 可以辦到，老 Mac 仍在使用 iTunes 的機器，也同樣可行。至於，取得 iTunes 的方法分述如下。<br>（1）在 Windows 上，具備 Microsoft Store 的 Windows，當然可以直接下載與安裝；沒有支援 Microsoft Store 的 Windows，就得自己跑一趟蘋果官網下載獨立的 iTunes 安裝程式。<br>（2）在 Mac 上，則是要找部裝有舊系統（如：macOS High Sierra）的老機器。</p>
@@ -349,11 +395,44 @@
     
 
     <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>contact＠jute.im
+  </li>
+  <li class="post-copyright-link">
+      <strong>文章連結：</strong>
+      <a href="https://jute.im/apple/backup-itunes-store-purchases-with-itunes-feat-windows-11/" title="使用 iTunes 備份 iTunes Store 上的已購音樂 feat. Windows 11">https://jute.im/apple/backup-itunes-store-purchases-with-itunes-feat-windows-11/</a>
+  </li>
+  <li class="post-copyright-license">
+      <strong>版權聲明： </strong>本網誌所有文章除特別聲明外，均採用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 許可協議。轉載請註明出處！
+  </li>
+</ul>
+</div>
+
+          <div class="followme">
+  <span>歡迎關注我的其它發布渠道</span>
+
+  <div class="social-list">
+
+      <div class="social-item">
+          <a target="_blank" class="social-link" href="/atom.xml">
+            <span class="icon">
+              <i class="fa fa-rss"></i>
+            </span>
+
+            <span class="label">RSS</span>
+          </a>
+      </div>
+  </div>
+</div>
+
           <div class="post-tags">
-              <a href="/tags/software/" rel="tag"># software</a>
-              <a href="/tags/windows/" rel="tag"># windows</a>
-              <a href="/tags/windows11/" rel="tag"># windows11</a>
               <a href="/tags/apple/" rel="tag"># apple</a>
+              <a href="/tags/windows/" rel="tag"># windows</a>
+              <a href="/tags/software/" rel="tag"># software</a>
           </div>
 
         
