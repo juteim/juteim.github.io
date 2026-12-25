@@ -29,7 +29,7 @@
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jute.im/pics/github/2026-12-25-jute-im-health-check-and-optimization-2026/jute-im-health-check-and-optimization-2026-01.webp">
 <meta property="article:published_time" content="2026-12-25T09:50:00.000Z">
-<meta property="article:modified_time" content="2026-12-25T10:09:41.954Z">
+<meta property="article:modified_time" content="2026-12-25T10:15:26.577Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="github">
 <meta property="article:tag" content="hexo">
@@ -82,7 +82,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"替綁緊的麻繩做一次健檢：jute.im 閱讀體驗與 SEO 精進紀錄","url":"https://jute.im/github/jute-im-health-check-and-optimization-2026/","datePublished":"2026-12-25T09:50:00.000Z","dateModified":"2026-12-25T10:09:41.954Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"延續 2026 年底的內部整理，這次請 AI 從讀者與搜尋引擎的視角實際體檢 jute.im，並逐步完成閱讀體驗、RSS 訂閱、SEO 結構化資料、AdSense 版位與主題指南的精進。","image":"https://jute.im/pics/github/2026-12-25-jute-im-health-check-and-optimization-2026/jute-im-health-check-and-optimization-2026-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"替綁緊的麻繩做一次健檢：jute.im 閱讀體驗與 SEO 精進紀錄","url":"https://jute.im/github/jute-im-health-check-and-optimization-2026/","datePublished":"2026-12-25T09:50:00.000Z","dateModified":"2026-12-25T10:15:26.577Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"延續 2026 年底的內部整理，這次請 AI 從讀者與搜尋引擎的視角實際體檢 jute.im，並逐步完成閱讀體驗、RSS 訂閱、SEO 結構化資料、AdSense 版位與主題指南的精進。","image":"https://jute.im/pics/github/2026-12-25-jute-im-health-check-and-optimization-2026/jute-im-health-check-and-optimization-2026-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -341,10 +341,8 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>十二月初的時候，我寫了一篇〈<a href="/github/jute-im-maintenance-2026/">重新綁緊這條麻繩：jute.im 內部整理紀錄</a>〉，把多年累積下來的分類、標籤、圖床與文章格式做了一次大掃除。那次像是替老屋重新拉直樑柱、清掉陳年雜物；但房子整理乾淨之後，住起來舒不舒服、初次來訪的客人找不找得到路，自己看久了反而容易盲區。</p>
-<span id="more"></span>
-
-<p>聖誕節這天，我請 Antigravity（Gemini）直接以「一般讀者」和「技術檢視者」的雙重身分實際瀏覽 <a href="/">jute.im</a>——從首頁、文章內頁、搜尋、分類標籤一路點到原始碼與 DOM 結構，幫我列出一份體檢清單，再一步一步對照 <code>D:\juteim\</code> 的原始碼動手修改。<img src="/pics/github/2026-12-25-jute-im-health-check-and-optimization-2026/jute-im-health-check-and-optimization-2026-01.webp" alt="Antigravity（Gemini）檢視 jute.im 後列出的部落格健檢與精進建議"></p>
+    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>十二月初的時候，我寫了一篇〈<a href="/github/jute-im-maintenance-2026/">重新綁緊這條麻繩：jute.im 內部整理紀錄</a>〉，把多年累積下來的分類、標籤、圖床與文章格式做了一次大掃除。那次像是替老屋重新拉直樑柱、清掉陳年雜物；但房子整理乾淨之後，住起來舒不舒服、初次來訪的客人找不找得到路，自己看久了反而容易盲區。<img src="/pics/github/2026-12-25-jute-im-health-check-and-optimization-2026/jute-im-health-check-and-optimization-2026-01.webp" alt="Antigravity（Gemini）檢視 jute.im 後列出的部落格健檢與精進建議"></p>
+<p>聖誕節這天，我請 Antigravity（Gemini）直接以「一般讀者」和「技術檢視者」的雙重身分實際瀏覽 <a href="/">jute.im</a>——從首頁、文章內頁、搜尋、分類標籤一路點到原始碼與 DOM 結構，幫我列出一份體檢清單，再一步一步對照 <code>D:\juteim\</code> 的原始碼動手修改。</p>
 <p>本篇依調整項目，紀錄這次健檢發現了什麼問題，以及我們怎麼逐項改善：<a href="#%E9%96%B1%E8%AE%80%E8%88%87%E4%BB%8B%E9%9D%A2%E9%AB%94%E9%A9%97">閱讀與介面體驗</a>、<a href="#%E8%A8%82%E9%96%B1%E8%88%87%E7%AB%99%E5%85%A7%E5%B0%8E%E6%B5%81">訂閱與站內導流</a>、<a href="#SEO-%E8%88%87%E6%96%87%E7%AB%A0%E7%B5%90%E6%A7%8B">SEO 與文章結構</a>、<a href="#AdSense-%E7%89%88%E4%BD%8D%E8%AA%BF%E6%95%B4">AdSense 版位調整</a>，以及<a href="#%E6%A8%99%E7%B1%A4%E7%B2%BE%E7%B0%A1%E8%88%87%E4%B8%BB%E9%A1%8C%E6%8C%87%E5%8D%97">標籤精簡與主題指南</a>。</p>
 <h2 id="閱讀與介面體驗"><a href="#閱讀與介面體驗" class="headerlink" title="閱讀與介面體驗"></a>閱讀與介面體驗</h2><h3 id="1-關閉-NexT-進場淡入動畫"><a href="#1-關閉-NexT-進場淡入動畫" class="headerlink" title="1. 關閉 NexT 進場淡入動畫"></a>1. 關閉 NexT 進場淡入動畫</h3><ul>
 <li>健檢時發現一個自己平常沒特別注意的現象：每次點開首頁或文章頁，標題與側邊欄先出現了，但文章主體（<code>.post-body</code>）會維持大約 1 秒的透明空白才淡入顯示，體感上會覺得網頁載入慢了一拍。</li>
