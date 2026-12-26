@@ -27,8 +27,9 @@
 <meta property="og:site_name" content="存記">
 <meta property="og:description" content="Linux 的 Distro 很多，今天筆記一下在 openSUSE 上啟用嘸蝦米的紀錄。 從系統設定去看，會以為 gcin 是內建的輸入法，但，我實際執行嘸蝦米官方的安裝檔時，系統會回應 gcin 不是預設的輸入法，而且無法從圖形介面跑出 gcin 的設定⋯">
 <meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://jute.im/pics/boshiamy/2021-07-09-installing-fcitx-with-boshiamy-table-on-opensuse-leap-15-3/installing-fcitx-with-boshiamy-table-on-opensuse-leap-15-3-01.webp">
 <meta property="article:published_time" content="2021-07-09T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-25T10:30:14.031Z">
+<meta property="article:modified_time" content="2026-12-26T01:30:44.557Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="fedora">
 <meta property="article:tag" content="linux">
@@ -36,6 +37,7 @@
 <meta property="article:tag" content="ubuntu">
 <meta property="article:tag" content="嘸蝦米">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://jute.im/pics/boshiamy/2021-07-09-installing-fcitx-with-boshiamy-table-on-opensuse-leap-15-3/installing-fcitx-with-boshiamy-table-on-opensuse-leap-15-3-01.webp">
 
 
 <link rel="canonical" href="https://jute.im/boshiamy/installing-fcitx-with-boshiamy-table-on-opensuse-leap-15-3/">
@@ -83,7 +85,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 openSUSE Leap 15.3 上輕鬆安裝嘸蝦米","url":"https://jute.im/boshiamy/installing-fcitx-with-boshiamy-table-on-opensuse-leap-15-3/","datePublished":"2021-07-09T00:00:00.000Z","dateModified":"2026-12-25T10:30:14.031Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"Linux 的 Distro 很多，今天筆記一下在 openSUSE 上啟用嘸蝦米的紀錄。 從系統設定去看，會以為 gcin 是內建的輸入法，但，我實際執行嘸蝦米官方的安裝檔時，系統會回應 gcin 不是預設的輸入法，而且無法從圖形介面跑出 gcin 的設定⋯"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 openSUSE Leap 15.3 上輕鬆安裝嘸蝦米","url":"https://jute.im/boshiamy/installing-fcitx-with-boshiamy-table-on-opensuse-leap-15-3/","datePublished":"2021-07-09T00:00:00.000Z","dateModified":"2026-12-26T01:30:44.557Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"Linux 的 Distro 很多，今天筆記一下在 openSUSE 上啟用嘸蝦米的紀錄。 從系統設定去看，會以為 gcin 是內建的輸入法，但，我實際執行嘸蝦米官方的安裝檔時，系統會回應 gcin 不是預設的輸入法，而且無法從圖形介面跑出 gcin 的設定⋯","image":"https://jute.im/pics/boshiamy/2021-07-09-installing-fcitx-with-boshiamy-table-on-opensuse-leap-15-3/installing-fcitx-with-boshiamy-table-on-opensuse-leap-15-3-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -323,7 +325,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>297</span>
+      <span>313</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -341,7 +343,7 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><p>Linux 的 Distro 很多，今天筆記一下在 openSUSE 上啟用嘸蝦米的紀錄。</p>
+    <div class="post-body" itemprop="articleBody"><p>Linux 的 Distro 很多，今天筆記一下在 openSUSE 上啟用嘸蝦米的紀錄。<img src="/pics/boshiamy/2021-07-09-installing-fcitx-with-boshiamy-table-on-opensuse-leap-15-3/installing-fcitx-with-boshiamy-table-on-opensuse-leap-15-3-01.webp" alt="想像一下，在 openSUSE Leap 15.3 上輕鬆安裝嘸蝦米"></p>
 <p>從系統設定去看，會以為 gcin 是內建的輸入法，但，我實際執行嘸蝦米官方的安裝檔時，系統會回應 gcin 不是預設的輸入法，而且無法從圖形介面跑出 gcin 的設定，登入登出也沒有什麼作用。</p>
 <p>但，就像在 Ubuntu 會用 apt-get，在 Fedora 會用 yum，在 openSUSE 就知道要找 YaST，而我自己的習慣，比較喜歡用 YaST 圖形介面模式去安裝套件。</p>
 <ol>
@@ -398,8 +400,8 @@
 </div>
 
           <div class="post-tags">
-              <a href="/tags/linux/" rel="tag"># linux</a>
               <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
+              <a href="/tags/linux/" rel="tag"># linux</a>
               <a href="/tags/fedora/" rel="tag"># fedora</a>
               <a href="/tags/ubuntu/" rel="tag"># ubuntu</a>
               <a href="/tags/opensuse/" rel="tag"># opensuse</a>
@@ -454,14 +456,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">221k</span>
+    <span title="總字數">222k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">9:13</span>
+    <span title="所需總閱讀時間">9:15</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

@@ -34,7 +34,7 @@
 <meta property="og:image" content="https://jute.im/pics/apple/2021-07-27-installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp/installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp-05.webp">
 <meta property="og:image" content="https://jute.im/pics/apple/2021-07-27-installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp/installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp-01.webp">
 <meta property="article:published_time" content="2021-07-27T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-25T10:30:14.039Z">
+<meta property="article:modified_time" content="2026-12-25T23:36:26.048Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="apple">
 <meta property="article:tag" content="hardware">
@@ -92,7 +92,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"用我的 iMac 把 Windows 10 安裝到 USB 外接硬碟上","url":"https://jute.im/apple/installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp/","datePublished":"2021-07-27T00:00:00.000Z","dateModified":"2026-12-25T10:30:14.039Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"在 Intel Mac 上，把系統安裝到外接硬碟（或是 SSD）裡，有幾個好處，我想到的大致如下： 減少一個發熱的來源：我的 Mac Mini 動不動就到 6、70 度，用軟體去降溫，就是把內建的風扇開到最大把熱排出去，而外接硬碟，就是讓發熱的硬碟跟主機能夠有一定的距離。","image":"https://jute.im/pics/apple/2021-07-27-installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp/installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"用我的 iMac 把 Windows 10 安裝到 USB 外接硬碟上","url":"https://jute.im/apple/installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp/","datePublished":"2021-07-27T00:00:00.000Z","dateModified":"2026-12-25T23:36:26.048Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"在 Intel Mac 上，把系統安裝到外接硬碟（或是 SSD）裡，有幾個好處，我想到的大致如下： 減少一個發熱的來源：我的 Mac Mini 動不動就到 6、70 度，用軟體去降溫，就是把內建的風扇開到最大把熱排出去，而外接硬碟，就是讓發熱的硬碟跟主機能夠有一定的距離。","image":"https://jute.im/pics/apple/2021-07-27-installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp/installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -363,17 +363,17 @@
 </ol>
 <p>這一篇，大概分享一下，如果要設定一個給自己的 Intel Mac 使用的 USB 外接儲存裝置的話，需要準備的軟硬體，以及我自己走過的程序。</p>
 <h2 id="軟硬體"><a href="#軟硬體" class="headerlink" title="軟硬體"></a>軟硬體</h2><ol>
-<li><p>軟體：（1）啟動切換（以前叫 Bootcamp）。（2）WinToUSB（Free 版僅支援到家用版）。（3）Windows 原版的 ISO 檔。</p>
+<li><p>軟體：<br>（1）啟動切換（以前叫 Bootcamp）。<br>（2）WinToUSB（Free 版僅支援到家用版）。<br>（3）Windows 原版的 ISO 檔。</p>
 </li>
-<li><p>硬體：（1）Windows 電腦 1 部：我是用 iMac（Retina 4K，21.5 英寸，2017），實際上 Intel Mac 或 Win PC 都可以，重點是裡頭要有 Windows。（2）外接硬碟 1 組：空間當然是越大越好，我是拿 1 顆老舊的硬碟，只有 120 GB。（3）隨身碟 1 支：建議至少 8 GB。</p>
+<li><p>硬體：<br>（1）Windows 電腦 1 部：我是用 iMac（Retina 4K，21.5 英寸，2017），實際上 Intel Mac 或 Win PC 都可以，重點是裡頭要有 Windows。<br>（2）外接硬碟 1 組：空間當然是越大越好，我是拿 1 顆老舊的硬碟，只有 120 GB。<br>（3）隨身碟 1 支：建議至少 8 GB。</p>
 </li>
 </ol>
 <h2 id="安裝流程"><a href="#安裝流程" class="headerlink" title="安裝流程"></a>安裝流程</h2><ol>
-<li><p>取得驅動程式：這裡要使用的是「啟動切換」。（1）點「動作」→「下載 Windows 支援軟體」（下圖）<img src="/pics/apple/2021-07-27-installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp/installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp-02.webp">（2）點完之後，給 Windows 支援軟體一個下載儲存的路徑與名稱，再放到預先準備的隨身碟上面（下圖）<img src="/pics/apple/2021-07-27-installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp/installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp-03.webp"></p>
+<li><p>取得驅動程式：這裡要使用的是「啟動切換」。<br>（1）點「動作」→「下載 Windows 支援軟體」（下圖）<img src="/pics/apple/2021-07-27-installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp/installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp-02.webp"><br>（2）點完之後，給 Windows 支援軟體一個下載儲存的路徑與名稱，再放到預先準備的隨身碟上面（下圖）<img src="/pics/apple/2021-07-27-installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp/installing-windows-10-on-usb-hdd-with-wintousb-and-bootcamp-03.webp"></p>
 </li>
-<li><p>使用 WinToUSB 把 Windows 10 預先安裝到外接硬碟上。（1）我比較建議另外找一台 Win PC 來處理，我自己是認為這樣比較好跟上面的程序：「取得驅動程式」一起跑。（2）這個步驟，因為 WinToUSB 有很多人用過，也有一些分享，所以，我就不再另外寫，建議搜尋文章來參考，或是直接連到我找到的這一篇來參考參考：<a target="_blank" rel="noopener" href="https://blog.xuite.net/yh96301/blog/582369087" title="WinToUSB將Windows安裝到USB外接硬碟 @ 軟體使用教學 :: 隨意窩 Xuite日誌">WinToUSB將Windows安裝到USB外接硬碟 @ 軟體使用教學 :: 隨意窩 Xuite日誌</a>（此為站外連結，若連結失效，敬請見諒）（步驟 1 至 11）。</p>
+<li><p>使用 WinToUSB 把 Windows 10 預先安裝到外接硬碟上。<br>（1）我比較建議另外找一台 Win PC 來處理，我自己是認為這樣比較好跟上面的程序：「取得驅動程式」一起跑。<br>（2）這個步驟，因為 WinToUSB 有很多人用過，也有一些分享，所以，我就不再另外寫，建議搜尋文章來參考，或是直接連到我找到的這一篇來參考參考：<a target="_blank" rel="noopener" href="https://blog.xuite.net/yh96301/blog/582369087" title="WinToUSB將Windows安裝到USB外接硬碟 @ 軟體使用教學 :: 隨意窩 Xuite日誌">WinToUSB將Windows安裝到USB外接硬碟 @ 軟體使用教學 :: 隨意窩 Xuite日誌</a>（此為站外連結，若連結失效，敬請見諒）（步驟 1 至 11）。</p>
 </li>
-<li><p>把外接硬碟接到 Mac 上，然後重新開機。（1）按住 Opt（Alt）鍵，進到啟動硬碟選擇的畫面（抱歉，原本貼上的圖檔已流失，我再找時間補上）。（2）選擇「EFI Boot」。</p>
+<li><p>把外接硬碟接到 Mac 上，然後重新開機。<br>（1）按住 Opt（Alt）鍵，進到啟動硬碟選擇的畫面（抱歉，原本貼上的圖檔已流失，我再找時間補上）。<br>（2）選擇「EFI Boot」。</p>
 </li>
 <li><p>進入 Windows 之前，會有一些設定，可以參考<a target="_blank" rel="noopener" href="https://blog.xuite.net/yh96301/blog/335743320" title="安裝Windows 10 @ 軟體使用教學 :: 隨意窩 Xuite日誌">安裝Windows 10 @ 軟體使用教學 :: 隨意窩 Xuite日誌</a>（此為站外連結，若連結失效，敬請見諒）的步驟 16 至 25。</p>
 </li>
@@ -484,14 +484,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">221k</span>
+    <span title="總字數">222k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">9:13</span>
+    <span title="所需總閱讀時間">9:15</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動
