@@ -232,24 +232,6 @@
       <name>contact＠jute.im</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
-    <category term="apple" scheme="https://jute.im/tags/apple/"/>
-    <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
-    <category term="ios" scheme="https://jute.im/tags/ios/"/>
-    <content>
-      <![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>自由開源的繁體中文輸入法：萊姆輸入法，近日迎來滿血回歸，本篇要分享的是 iOS 版使用幾個小時下來的感受。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-01.webp"></p><h2 id="使用嘸蝦米輸入法的相關設定"><a href="#使用嘸蝦米輸入法的相關設定" class="headerlink" title="使用嘸蝦米輸入法的相關設定"></a>使用嘸蝦米輸入法的相關設定</h2><ol><li><p>開啟「萊姆輸入法」。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-02.webp"></p></li><li><p>點按 App 介面底部的【輸入法】進入後，再點「管理輸入法」介面右下角的【安裝輸入法】。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-03.webp"></p></li><li><p>接著會進入「下載&#x2F;匯入輸入法」的介面，直接往下滑到「自建」，點【匯入 .cin&#x2F; .lime】，把自己手機上的 .cin 或 .lime 檔（也有人稱這個檔案為「碼表」或「表格檔」）匯入。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-04.webp"></p></li><li><p>匯入完成後，App 介面會停在「下載&#x2F;匯入輸入法」這裡。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-05.webp"></p></li><li><p>點一下左上角的【＜】按鈕，就可以從「已安裝的輸入法」確認是否完成匯入。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-06.webp"></p></li><li><p>我是完成匯入後，再設定系統「允許完整取用」萊姆輸入法。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-07.webp"></p></li></ol><h2 id="使用心得"><a href="#使用心得" class="headerlink" title="使用心得"></a>使用心得</h2><ol><li><p>免費。無廣告、無追蹤。自由開源的繁體中文輸入法，開發者直接開放原始碼給伙伴們。</p></li><li><p>鍵盤介面、按鍵配置大致合我的口味。<br>（1）鍵盤左下角有一個可以收取鍵盤的按鍵，我特別喜歡。<br>（2）解碼輸入的過程中，候選字那一列會跳出 emoji，這一點好像是其他輸入法沒有的（…也有可能是我自己少見多怪）。<br>（3）我注意上鍵盤左上角有個黑白的 😊 符號按鈕，應該是 emoji 的快捷鍵，點進去之後，會有幾組分類，但似乎不是所有的分類都能夠順利對應到，所以，點下去之後反而會跳到系統內建的「繁體注音」輸入法介面。同樣的功能，在 Android 版上面並沒有發生類似的狀況（下圖是我試著使用 Android 版的萊姆輸入法，點按 🐶 符號按鈕後呈現的畫面），相信 iOS 版後續也會改善。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-08.webp"><br>（4）鍵盤直立時，對我而言，「空白鍵」的寬度比較窄一點，需要花一點時間適應。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-09.webp"><br>（5）預設的「鍵盤外觀」配置，轉成橫向時的鍵盤大小對我而言有點太小而不就手，但系統提供「鍵盤大小」的設定（點按 App 介面的「喜好設定」，在「鍵盤外觀」裡面可以找到的設定選項），調到「大」或「特大」，對我來說比較好上手。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-10.webp"></p></li><li><p>鍵盤反應與入字速度穩定。</p></li><li><p>必須另外匯入表格檔（碼表）。</p></li><li><p>滿血回歸後，更新速度非常快，我寫完本篇時，已經更新到 6.1.37 版。而且，同時在 2 大行動裝置的作業系統上都有支援，我認為對於兩棲的蝦米伙伴是福音。</p></li><li><p>自由開源的繁體中文輸入法，開發者直接開放原始碼給伙伴們。</p></li></ol><h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol><li><p>本次截圖上的「萊姆輸入法」，是在我的 iPhone 13 運行，iOS 版本是 26.5.2，「萊姆輸入法」的版本是 6.1.36。</p></li><li><p><a href="https://lime-ime.github.io/limeime/">萊姆輸入法 LIME — 自由開源的繁體中文輸入法</a></p></li><li><p><a href="https://apps.apple.com/us/app/%E8%90%8A%E5%A7%86%E8%BC%B8%E5%85%A5%E6%B3%95/id6784694460">萊姆輸入法 App - App Store</a></p></li><li><p><a href="/boshiamy/ios-and-boshiamy/">iOS 與嘸蝦米</a></p></li><li><p><a href="/boshiamy/android-and-boshiamy/">Android 與嘸蝦米</a></p></li></ol>]]>
-    </content>
-    <id>https://jute.im/boshiamy/lime-ime-ios-version-and-boshiamy/</id>
-    <link href="https://jute.im/boshiamy/lime-ime-ios-version-and-boshiamy/"/>
-    <published>2026-07-27T00:00:00.000Z</published>
-    <summary>自由開源的繁體中文輸入法：萊姆輸入法，近日迎來滿血回歸，本篇要分享的是 iOS 版使用幾個小時下來的感受。 開啟「萊姆輸入法」。 點按 App 介面底部的【輸入法】進入後，再點「管理輸入法」介面右下角的【安裝輸入法】。 接著會進入「下載/匯入輸入法」的介面，直接往下滑到「自建」⋯</summary>
-    <title>萊姆輸入法（iOS 版）與嘸蝦米</title>
-    <updated>2026-12-25T23:36:26.195Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>contact＠jute.im</name>
-    </author>
-    <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
     <category term="android" scheme="https://jute.im/tags/android/"/>
     <category term="google" scheme="https://jute.im/tags/google/"/>
@@ -262,6 +244,24 @@
     <summary>自由開源的繁體中文輸入法：萊姆輸入法，近日迎來滿血回歸，本篇要分享的是 Android 版使用幾個小時下來的感受。 點按 App 介面底部的【輸入法】進入後，再點「管理輸入法」介面右下角的【安裝輸入法】。 接著會進入「下載/匯入輸入法」的介面，直接往下滑到「自建」⋯</summary>
     <title>萊姆輸入法（Android 版）與嘸蝦米</title>
     <updated>2026-12-25T10:30:14.050Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>contact＠jute.im</name>
+    </author>
+    <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
+    <category term="apple" scheme="https://jute.im/tags/apple/"/>
+    <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
+    <category term="ios" scheme="https://jute.im/tags/ios/"/>
+    <content>
+      <![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>自由開源的繁體中文輸入法：萊姆輸入法，近日迎來滿血回歸，本篇要分享的是 iOS 版使用幾個小時下來的感受。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-01.webp"></p><h2 id="使用嘸蝦米輸入法的相關設定"><a href="#使用嘸蝦米輸入法的相關設定" class="headerlink" title="使用嘸蝦米輸入法的相關設定"></a>使用嘸蝦米輸入法的相關設定</h2><ol><li><p>開啟「萊姆輸入法」。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-02.webp"></p></li><li><p>點按 App 介面底部的【輸入法】進入後，再點「管理輸入法」介面右下角的【安裝輸入法】。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-03.webp"></p></li><li><p>接著會進入「下載&#x2F;匯入輸入法」的介面，直接往下滑到「自建」，點【匯入 .cin&#x2F; .lime】，把自己手機上的 .cin 或 .lime 檔（也有人稱這個檔案為「碼表」或「表格檔」）匯入。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-04.webp"></p></li><li><p>匯入完成後，App 介面會停在「下載&#x2F;匯入輸入法」這裡。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-05.webp"></p></li><li><p>點一下左上角的【＜】按鈕，就可以從「已安裝的輸入法」確認是否完成匯入。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-06.webp"></p></li><li><p>我是完成匯入後，再設定系統「允許完整取用」萊姆輸入法。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-07.webp"></p></li></ol><h2 id="使用心得"><a href="#使用心得" class="headerlink" title="使用心得"></a>使用心得</h2><ol><li><p>免費。無廣告、無追蹤。自由開源的繁體中文輸入法，開發者直接開放原始碼給伙伴們。</p></li><li><p>鍵盤介面、按鍵配置大致合我的口味。<br>（1）鍵盤左下角有一個可以收取鍵盤的按鍵，我特別喜歡。<br>（2）解碼輸入的過程中，候選字那一列會跳出 emoji，這一點好像是其他輸入法沒有的（…也有可能是我自己少見多怪）。<br>（3）我注意上鍵盤左上角有個黑白的 😊 符號按鈕，應該是 emoji 的快捷鍵，點進去之後，會有幾組分類，但似乎不是所有的分類都能夠順利對應到，所以，點下去之後反而會跳到系統內建的「繁體注音」輸入法介面。同樣的功能，在 Android 版上面並沒有發生類似的狀況（下圖是我試著使用 Android 版的萊姆輸入法，點按 🐶 符號按鈕後呈現的畫面），相信 iOS 版後續也會改善。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-08.webp"><br>（4）鍵盤直立時，對我而言，「空白鍵」的寬度比較窄一點，需要花一點時間適應。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-09.webp"><br>（5）預設的「鍵盤外觀」配置，轉成橫向時的鍵盤大小對我而言有點太小而不就手，但系統提供「鍵盤大小」的設定（點按 App 介面的「喜好設定」，在「鍵盤外觀」裡面可以找到的設定選項），調到「大」或「特大」，對我來說比較好上手。<img src="/pics/boshiamy/2026-07-27-lime-ime-ios-version-and-boshiamy/lime-ime-ios-version-and-boshiamy-10.webp"></p></li><li><p>鍵盤反應與入字速度穩定。</p></li><li><p>必須另外匯入表格檔（碼表）。</p></li><li><p>滿血回歸後，更新速度非常快，我寫完本篇時，已經更新到 6.1.37 版。而且，同時在 2 大行動裝置的作業系統上都有支援，我認為對於兩棲的蝦米伙伴是福音。</p></li><li><p>自由開源的繁體中文輸入法，開發者直接開放原始碼給伙伴們。</p></li></ol><h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol><li><p>本次截圖上的「萊姆輸入法」，是在我的 iPhone 13 運行，iOS 版本是 26.5.2，「萊姆輸入法」的版本是 6.1.36。</p></li><li><p><a href="https://lime-ime.github.io/limeime/">萊姆輸入法 LIME — 自由開源的繁體中文輸入法</a></p></li><li><p><a href="https://apps.apple.com/us/app/%E8%90%8A%E5%A7%86%E8%BC%B8%E5%85%A5%E6%B3%95/id6784694460">萊姆輸入法 App - App Store</a></p></li><li><p><a href="/boshiamy/ios-and-boshiamy/">iOS 與嘸蝦米</a></p></li><li><p><a href="/boshiamy/android-and-boshiamy/">Android 與嘸蝦米</a></p></li></ol>]]>
+    </content>
+    <id>https://jute.im/boshiamy/lime-ime-ios-version-and-boshiamy/</id>
+    <link href="https://jute.im/boshiamy/lime-ime-ios-version-and-boshiamy/"/>
+    <published>2026-07-27T00:00:00.000Z</published>
+    <summary>自由開源的繁體中文輸入法：萊姆輸入法，近日迎來滿血回歸，本篇要分享的是 iOS 版使用幾個小時下來的感受。 開啟「萊姆輸入法」。 點按 App 介面底部的【輸入法】進入後，再點「管理輸入法」介面右下角的【安裝輸入法】。 接著會進入「下載/匯入輸入法」的介面，直接往下滑到「自建」⋯</summary>
+    <title>萊姆輸入法（iOS 版）與嘸蝦米</title>
+    <updated>2026-12-25T23:36:26.195Z</updated>
   </entry>
   <entry>
     <author>
