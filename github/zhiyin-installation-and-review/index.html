@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next-jute.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next-jute.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next-jute.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"jute.im","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"flat"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜尋...","empty":"我們無法找到任何有關 ${query} 的搜索結果","hits_time":"找到 ${hits} 個搜索結果（用時 ${time} 毫秒）","hits":"找到 ${hits} 個搜索結果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="「知音（Zhiyin）」是一套支援 macOS、Linux（IBus）與 Windows（PIME）的注音輸入法，支援只打首注音（例如 ㄨㄅㄓㄉ → 我不知道），並由本機端小型語言模型 Zhiyin 1 Motif 0.1B 依前文與個人用詞排序。本篇整理各平台安裝步驟、功能特色、隱私與移除方式，以及評測數據。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="知音輸入法（Zhiyin）：安裝流程與使用心得">
+<meta property="og:url" content="https://jute.im/github/zhiyin-installation-and-review/index.html">
+<meta property="og:site_name" content="存記">
+<meta property="og:description" content="「知音（Zhiyin）」是一套支援 macOS、Linux（IBus）與 Windows（PIME）的注音輸入法，支援只打首注音（例如 ㄨㄅㄓㄉ → 我不知道），並由本機端小型語言模型 Zhiyin 1 Motif 0.1B 依前文與個人用詞排序。本篇整理各平台安裝步驟、功能特色、隱私與移除方式，以及評測數據。">
+<meta property="og:locale" content="zh_TW">
+<meta property="article:published_time" content="2026-12-26T00:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-26T13:19:12.068Z">
+<meta property="article:author" content="contact＠jute.im">
+<meta property="article:tag" content="github">
+<meta property="article:tag" content="linux">
+<meta property="article:tag" content="macos">
+<meta property="article:tag" content="software">
+<meta property="article:tag" content="windows">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://jute.im/github/zhiyin-installation-and-review/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-TW","comments":true,"permalink":"https://jute.im/github/zhiyin-installation-and-review/","path":"github/zhiyin-installation-and-review/","title":"知音輸入法（Zhiyin）：安裝流程與使用心得"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>知音輸入法（Zhiyin）：安裝流程與使用心得 | 存記</title>
+  
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-288D1TV94T"></script>
+  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"G-288D1TV94T","only_pageview":false,"measure_protocol_api_secret":null}</script>
+  <script src="/js/third-party/analytics/google-analytics.js" defer></script>
+
+
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.umd.js" integrity="sha256-QnJV4HT5r8i89ovZGRD86iynZqHerEbT2xt69vDM36I=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+  <script src="/js/third-party/fancybox.js" defer></script>
+
+
+
+  
+
+
+
+
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4821894216366631" crossorigin="anonymous"></script>
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"知音輸入法（Zhiyin）：安裝流程與使用心得","url":"https://jute.im/github/zhiyin-installation-and-review/","datePublished":"2026-12-26T00:00:00.000Z","dateModified":"2026-12-26T13:19:12.068Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"「知音（Zhiyin）」是一套支援 macOS、Linux（IBus）與 Windows（PIME）的注音輸入法，支援只打首注音（例如 ㄨㄅㄓㄉ → 我不知道），並由本機端小型語言模型 Zhiyin 1 Motif 0.1B 依前文與個人用詞排序。本篇整理各平台安裝步驟、功能特色、隱私與移除方式，以及評測數據。"}</script>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切換導航欄" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">存記</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">存字．記事</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜尋" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首頁</a></li><li class="menu-item menu-item-guides"><a href="/guides/" rel="section"><i class="fa fa-compass fa-fw"></i>主題指南</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>關於</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>標籤<span class="badge">65</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分類<span class="badge">8</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>歸檔<span class="badge">297</span></a></li><li class="menu-item menu-item-privacy"><a href="/privacy/" rel="section"><i class="fa fa-shield-alt fa-fw"></i>隱私權政策</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>網站地圖</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜尋
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜尋..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目錄
+        </li>
+        <li class="sidebar-nav-overview">
+          本站概要
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%8B%E8%BC%89%E8%88%87%E5%AE%89%E8%A3%9D"><span class="nav-number">2.</span> <span class="nav-text">下載與安裝</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#macOS%EF%BC%88Apple-Silicon%EF%BC%8CmacOS-14-%E4%BB%A5%E4%B8%8A%EF%BC%89"><span class="nav-number">2.1.</span> <span class="nav-text">macOS（Apple Silicon，macOS 14 以上）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Linux%EF%BC%88x86-64%EF%BC%8CIBus%EF%BC%89"><span class="nav-number">2.2.</span> <span class="nav-text">Linux（x86_64，IBus）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Windows%EF%BC%88x64%EF%BC%8CPIME%EF%BC%89"><span class="nav-number">2.3.</span> <span class="nav-text">Windows（x64，PIME）</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD"><span class="nav-number">3.</span> <span class="nav-text">核心功能</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%9A%B1%E7%A7%81%E8%88%87%E6%9C%AC%E6%A9%9F%E8%B3%87%E6%96%99"><span class="nav-number">4.</span> <span class="nav-text">隱私與本機資料</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%A7%BB%E9%99%A4%E6%96%B9%E5%BC%8F"><span class="nav-number">5.</span> <span class="nav-text">移除方式</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%A9%95%E6%B8%AC%E6%91%98%E8%A6%81"><span class="nav-number">6.</span> <span class="nav-text">評測摘要</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8%E5%BF%83%E5%BE%97"><span class="nav-number">7.</span> <span class="nav-text">使用心得</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BE%8C%E8%A8%98"><span class="nav-number">8.</span> <span class="nav-text">後記</span></a></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">contact＠jute.im</p>
+  <div class="site-description" itemprop="description">一字一結，存記成我</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">297</span>
+          <span class="site-state-item-name">文章</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">8</span>
+        <span class="site-state-item-name">分類</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">65</span>
+        <span class="site-state-item-name">標籤</span></a>
+      </div>
+  </nav>
+</div>
+
+<div class="sidebar-inner" style="margin-top: 12px;">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-4821894216366631"
+       data-ad-slot="5237393196"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+  <script data-pjax>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+        </div>
+      </div>
+    </div>
+
+    
+        <div class="sidebar-inner sidebar-post-related">
+          <div class="animated">
+              <div class="links-of-blogroll-title"><i class="fa fa-signs-post fa-fw"></i>
+    相關文章
+  </div>
+  <ul class="popular-posts">
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/zplug/" rel="bookmark">
+        <time class="popular-posts-time">2024-04-14</time>
+        <br>
+      zplug
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/about-the-multiboot-setting-on-my-imac/" rel="bookmark">
+        <time class="popular-posts-time">2021-08-13</time>
+        <br>
+      關於我的 iMac 上多重開機的設定
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/apple/installing-clear-linux-on-usb-hdd-with-my-imac-retina-4k-2017/" rel="bookmark">
+        <time class="popular-posts-time">2021-07-25</time>
+        <br>
+      用我的 iMac 把 Clear Linux 安裝到 USB 外接硬碟上
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/github/github-account-and-accessing-credential-manager/" rel="bookmark">
+        <time class="popular-posts-time">2023-08-06</time>
+        <br>
+      使用「存取認證管理員」進行 GitHub 認證帳號切換
+      </a>
+    </li>
+    <li class="popular-posts-item">
+      <a class="popular-posts-link" href="/github/install-hexo-and-start-blogging-on-github/" rel="bookmark">
+        <time class="popular-posts-time">2021-07-18</time>
+        <br>
+      安裝與使用 Hexo 在 GitHub 上撰寫部落格
+      </a>
+    </li>
+  </ul>
+
+          </div>
+        </div>
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-TW">
+    <link itemprop="mainEntityOfPage" href="https://jute.im/github/zhiyin-installation-and-review/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="contact＠jute.im">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="存記">
+      <meta itemprop="description" content="一字一結，存記成我">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="知音輸入法（Zhiyin）：安裝流程與使用心得 | 存記">
+      <meta itemprop="description" content="「知音（Zhiyin）」是一套支援 macOS、Linux（IBus）與 Windows（PIME）的注音輸入法，支援只打首注音（例如 ㄨㄅㄓㄉ → 我不知道），並由本機端小型語言模型 Zhiyin 1 Motif 0.1B 依前文與個人用詞排序。本篇整理各平台安裝步驟、功能特色、隱私與移除方式，以及評測數據。">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          知音輸入法（Zhiyin）：安裝流程與使用心得
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">發表於</span>
+
+      <time title="創建時間：2026-12-26 08:00:00" itemprop="dateCreated datePublished" datetime="2026-12-26T08:00:00+08:00">2026-12-26</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分類於</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/github/" itemprop="url" rel="index"><span itemprop="name">github</span></a>
+        </span>
+    </span>
+
+  
+    <span class="post-meta-break"></span>
+    <span class="post-meta-item" title="文章字數">
+      <span class="post-meta-item-icon">
+        <i class="far fa-file-word"></i>
+      </span>
+      <span class="post-meta-item-text">文章字數：</span>
+      <span>2.2k</span>
+    </span>
+    <span class="post-meta-item" title="所需閱讀時間">
+      <span class="post-meta-item-icon">
+        <i class="far fa-clock"></i>
+      </span>
+      <span class="post-meta-item-text">所需閱讀時間 &asymp;</span>
+      <span>6 分鐘</span>
+    </span>
+</div>
+
+            <div class="post-description">「知音（Zhiyin）」是一套支援 macOS、Linux（IBus）與 Windows（PIME）的注音輸入法，支援只打首注音（例如 ㄨㄅㄓㄉ → 我不知道），並由本機端小型語言模型 Zhiyin 1 Motif 0.1B 依前文與個人用詞排序。本篇整理各平台安裝步驟、功能特色、隱私與移除方式，以及評測數據。</div>
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>「知音（Zhiyin）」是一套採大千配置的跨平台注音輸入法，支援 macOS、Linux（IBus）與 Windows（PIME）。它的核心特色是每個字可以只打第一個注音（例如 <code>ㄨㄅㄓㄉ</code> 會得到「我不知道」），再由本機執行的小型語言模型「Zhiyin 1 Motif 0.1B」依游標前的前文與個人用詞即時排序。</p>
+<p>（待補：放上主圖截圖，建議路徑格式如下）</p>
+<p><code>![](/pics/github/2026-12-26-zhiyin-installation-and-review/zhiyin-installation-and-review-01.webp)</code></p>
+<p>本篇依序整理：<a href="#%E4%B8%8B%E8%BC%89%E8%88%87%E5%AE%89%E8%A3%9D">下載與安裝</a>、<a href="#%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD">核心功能</a>、<a href="#%E9%9A%B1%E7%A7%81%E8%88%87%E6%9C%AC%E6%A9%9F%E8%B3%87%E6%96%99">隱私與本機資料</a>、<a href="#%E7%A7%BB%E9%99%A4%E6%96%B9%E5%BC%8F">移除方式</a>、<a href="#%E8%A9%95%E6%B8%AC%E6%91%98%E8%A6%81">評測摘要</a>、<a href="#%E4%BD%BF%E7%94%A8%E5%BF%83%E5%BE%97">使用心得</a>，以及<a href="#%E5%BE%8C%E8%A8%98">後記</a>。</p>
+<h2 id="下載與安裝"><a href="#下載與安裝" class="headerlink" title="下載與安裝"></a>下載與安裝</h2><p>各平台皆可前往 GitHub Releases（待補：Releases 最新版本連結）下載最新版本。</p>
+<h3 id="macOS（Apple-Silicon，macOS-14-以上）"><a href="#macOS（Apple-Silicon，macOS-14-以上）" class="headerlink" title="macOS（Apple Silicon，macOS 14 以上）"></a>macOS（Apple Silicon，macOS 14 以上）</h3><ol>
+<li><p>下載 <code>Zhiyin-&lt;版本&gt;.pkg</code>，按兩下安裝（安裝包已由 Apple 公證）。</p>
+</li>
+<li><p>安裝完成後，輸入法選單裡就會出現「知音」（macOS 26 會先打開「系統設定」請使用者確認）。若沒有出現，可到【系統設定】→【鍵盤】→【輸入方式】→【編輯】→【＋】→【中文（繁體）】加入「知音」。安裝程式會自動刷新鍵盤設定快取，通常不需要登出；若仍找不到或換過安裝位置，再登出並重新登入即可。</p>
+</li>
+<li><p>第一次打字時，語言模型需要幾秒鐘載入，這段時間會先只依詞頻排序。之後每次登入都會在背景預先載入（系統會通知「知音」加入了背景項目，也可在【系統設定】→【一般】→【登入項目】關閉，關掉後僅第一次打字時需稍等一下）。</p>
+</li>
+</ol>
+<h3 id="Linux（x86-64，IBus）"><a href="#Linux（x86-64，IBus）" class="headerlink" title="Linux（x86_64，IBus）"></a>Linux（x86_64，IBus）</h3><ol>
+<li><p>先安裝 IBus 與 Python GI，以 Ubuntu／Debian 為例：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install ibus python3-gi gir1.2-ibus-1.0</span><br></pre></td></tr></table></figure>
+</li>
+<li><p>下載 <code>zhiyin-&lt;版本&gt;-linux-x86_64.tar.gz</code>，解壓縮後執行 <code>./install.sh</code>：會安裝到 <code>/opt/zhiyin</code>、向 IBus 註冊，並啟用排序服務 <code>zhiyin-engine.service</code>。</p>
+</li>
+<li><p>在桌面的【設定】→【鍵盤】→【輸入來源】加入「中文（台灣）」→「知音」。</p>
+</li>
+</ol>
+<h3 id="Windows（x64，PIME）"><a href="#Windows（x64，PIME）" class="headerlink" title="Windows（x64，PIME）"></a>Windows（x64，PIME）</h3><ol>
+<li><p>先安裝 PIME 輸入法框架（待補：EasyIME&#x2F;PIME Releases 連結）。</p>
+</li>
+<li><p>下載 <code>Zhiyin-&lt;版本&gt;-windows-x64.zip</code>，完整解壓縮後按兩下 <code>install.bat</code>：會安裝到 <code>C:\Program Files\Zhiyin</code>、向 PIME 註冊，並設定登入時自動啟動。</p>
+</li>
+<li><p>重新啟動 PIME（或重新登入 Windows），再於 Windows 的語言設定加入「知音 (Zhiyin)」。</p>
+</li>
+</ol>
+<h2 id="核心功能"><a href="#核心功能" class="headerlink" title="核心功能"></a>核心功能</h2><ol>
+<li><p>只打首注音也行：每個字可以只打第一個注音、打完整，或混著打，例如 <code>ㄌㄧㄠˇㄐ</code>、<code>ㄌㄐ</code>、<code>ㄌㄧㄠˇㄐㄧㄝˇ</code> 都能得到「了解」。若首選不對，補上最後一個字的注音，或使用 <code>Shift + 1..4</code>、<code>Tab</code>／方向鍵選字（每頁四個）。</p>
+</li>
+<li><p>依前文排序：透過本機端執行的 <a target="_blank" rel="noopener" href="https://huggingface.co/mtmattqq/Zhiyin-1-Motif-0.1B">Zhiyin 1 Motif 0.1B</a>（1 億參數、8 位元量化）依游標前的文字為候選詞打分，再加上個人詞頻與最近送出的詞，邊用邊學。</p>
+</li>
+<li><p>詞庫外的說法：詞庫裡沒有的詞（例如「這個字」）會自動以多個詞組合。不打聲調時，還會透過 PTT 字 n-gram 讀出按鍵最通順的幾種字串，補上詞庫與組詞找不到的說法。</p>
+</li>
+<li><p>按反了也找得到：相鄰兩個鍵按反時（例如把 <code>ㄐㄧ</code> 打成 <code>ㄧㄐ</code>、把 <code>ㄇㄣ˙</code> 打成 <code>ㄇ˙ㄣ</code>），仍會被找出來，並排在完全符合的候選之後。</p>
+</li>
+<li><p>不用切換就能打英文：按鍵剛好拼出英文句子、指令或技術字串時，也會出現在候選裡，例如 <code>i dont know</code> → <code>I don&#39;t know</code>、<code>git commit -m</code>、<code>utf-8</code>、<code>llama.cpp</code>；平時夾在中文裡寫過的英文術語（例如 <code>rust</code>、<code>kernel</code>）亦同。按 <code>Shift + 字母</code> 則會直接開始一個英文字（例如 <code>Rust</code>、<code>DMA</code>），直到空白、標點或 Enter 為止。</p>
+</li>
+<li><p>標點符號選字（macOS）：預設關閉，按標點鍵會直接輸入。在輸入法選單打開「標點符號選字」後，按標點鍵（含 <code>Shift + 9</code>、<code>Shift + 0</code> 的 <code>（</code>、<code>）</code>）會列出內建繁體中文標點與名稱（每組最多九個，例如 <code>Shift + ,</code> 有 <code>，</code>、<code>、</code>、全形空格、<code>《</code>、<code>〈</code>、<code>＜</code>，<code>Shift + .</code> 有 <code>。</code>、<code>⋯⋯</code> 等）。按 Enter 會先確認標點、再按一次才送給 app，在聊天視窗打完標點多按一次 Enter 也不會誤送訊息；可用 <code>Tab</code>／方向鍵、滑鼠或上排數字鍵選取（「用數字鍵選標點」預設開啟，關掉後數字鍵會直接開始下一個注音詞），繼續打字會先收下目前標點，按 <code>Esc</code>、<code>Backspace</code> 或 <code>Fn + Delete</code> 則取消。</p>
+</li>
+</ol>
+<h2 id="隱私與本機資料"><a href="#隱私與本機資料" class="headerlink" title="隱私與本機資料"></a>隱私與本機資料</h2><ol>
+<li><p>全本機執行、平常不連網：語言模型、詞庫與 PTT 字 n-gram 皆包含在安裝包內。只有在 macOS 上手動點擊「檢查更新」，或自行開啟「每日自動檢查更新」（預設關閉）時，才會連線至 GitHub 查詢最新版本號。</p>
+</li>
+<li><p>個人詞頻存放位置（僅存於本機，除非自行以 <code>sync.py</code> 指定同步資料夾）：</p>
+<ul>
+<li>macOS：<code>~/Library/Application Support/Zhiyin/model.json</code></li>
+<li>Linux：<code>~/.local/share/zhiyin</code></li>
+<li>Windows：<code>%LOCALAPPDATA%\Zhiyin</code></li>
+</ul>
+</li>
+<li><p>「參考畫面上的字」（僅 macOS，預設關閉）：需在輸入法選單開啟並授予「輔助使用」權限。開啟後，在空的輸入框開始打字時會讀取目前視窗輸入框上方最多 1,400 字（例如對方剛傳來的訊息），讓相關詞彙排前面一點。內容僅留於記憶體、下次讀取時替換，10 分鐘後不再使用，不寫檔、不進打字紀錄也不上網；密碼欄位與常見密碼管理 app（系統密碼與鑰匙圈、1Password、Bitwarden、KeePassXC、Dashlane、LastPass、Enpass）皆不讀取，其他 app 也可在選單選「不要讀」。</p>
+<p>要注意的是，Chrome 與 Electron 打造的 app（如 Discord、VS Code）被讀取過後，會持續維護輔助功能用的畫面資料，多佔用一些記憶體直到重開該 app。</p>
+</li>
+<li><p>打字紀錄（預設關閉）：主要提供開發者搭配原始碼裡的 <code>ime/log_report.py</code> 分析打字習慣，一般使用者不需要開啟。macOS 上可用以下指令開關或查看狀態：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">Z=<span class="string">&quot;/Library/Input Methods/Zhiyin.app/Contents/Resources&quot;</span></span><br><span class="line"><span class="string">&quot;<span class="variable">$Z</span>/python/bin/python3&quot;</span> -I -B <span class="string">&quot;<span class="variable">$Z</span>/engine/ime/settings.py&quot;</span> <span class="built_in">log</span> on    <span class="comment"># 或 log off、status</span></span><br></pre></td></tr></table></figure></li>
+</ol>
+<h2 id="移除方式"><a href="#移除方式" class="headerlink" title="移除方式"></a>移除方式</h2><table>
+<thead>
+<tr>
+<th align="left">系統</th>
+<th align="left">執行指令</th>
+<th align="left">一併刪除學到的詞</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">macOS</td>
+<td align="left"><code>&quot;/Library/Input Methods/Zhiyin.app/Contents/Resources/uninstall.sh&quot;</code></td>
+<td align="left">加上 <code>--purge</code></td>
+</tr>
+<tr>
+<td align="left">Linux</td>
+<td align="left"><code>/opt/zhiyin/uninstall.sh</code></td>
+<td align="left">加上 <code>--purge</code></td>
+</tr>
+<tr>
+<td align="left">Windows</td>
+<td align="left"><code>&quot;C:\Program Files\Zhiyin\uninstall.bat&quot;</code></td>
+<td align="left">加上 <code>-Purge</code></td>
+</tr>
+</tbody></table>
+<p>不加參數時，學到的詞與設定會保留下來，方便下次安裝沿用；若有開啟同步（<code>sync.py</code>），學到的詞位於同步資料夾內，移除時不會動到它，需自行刪除。最後再到系統輸入法設定將「知音」移除（若仍在列表中）。</p>
+<h2 id="評測摘要"><a href="#評測摘要" class="headerlink" title="評測摘要"></a>評測摘要</h2><p><code>0.2.1</code> 換上 Zhiyin 1 Motif 0.1B 之前，在 360 個未用於訓練與調參的句子上（維基百科、PTT、台灣新聞與對話各 90 句），與 <code>0.1</code> 版使用的 <code>Qwen3-0.6B-Base</code> 比較整句輸入的首選正確率：</p>
+<table>
+<thead>
+<tr>
+<th align="left">打法</th>
+<th align="right">Qwen3-0.6B-Base</th>
+<th align="right">Zhiyin 1 Motif 0.1B</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">打聲調，沒有前文</td>
+<td align="right">76.7%</td>
+<td align="right">80.8%</td>
+</tr>
+<tr>
+<td align="left">打聲調，有前文</td>
+<td align="right">83.3%</td>
+<td align="right">86.1%</td>
+</tr>
+<tr>
+<td align="left">不打聲調，沒有前文</td>
+<td align="right">50.0%</td>
+<td align="right">57.5%</td>
+</tr>
+<tr>
+<td align="left">不打聲調，有前文</td>
+<td align="right">63.9%</td>
+<td align="right">68.9%</td>
+</tr>
+<tr>
+<td align="left">送出延遲 p50／p95（打聲調、沒有前文）</td>
+<td align="right">244／613 ms</td>
+<td align="right">94／226 ms</td>
+</tr>
+<tr>
+<td align="left">排序服務記憶體用量最高時</td>
+<td align="right">764 MB</td>
+<td align="right">505 MB</td>
+</tr>
+</tbody></table>
+<p>與 <code>0.2.0</code> 的模型相比，整句輸入持平，逐鍵輸入短詞（PTT 與維基百科各 100 題、四種打法）多對 17 題、多錯 4 題（Linux、Windows 用的 llama.cpp 上多錯 2 題），以只打首注音進步最多。不過單看維基百科句子、打聲調又沒有前文時，仍略遜於 0.6B（70.0% 對 76.7%）。</p>
+<h2 id="使用心得"><a href="#使用心得" class="headerlink" title="使用心得"></a>使用心得</h2><p>（待補：以下依站上既有風格預留段落，填上你的實際體驗後就可以直接發布）</p>
+<ol>
+<li><p>安裝與上手難易度：<br>（待補：在哪些平台實測、安裝流程與首次載入模型的體感）</p>
+</li>
+<li><p>只打首注音與依前文排序的體感：<br>（待補：日常打字使用 <code>ㄨㄅㄓㄉ</code> 這類首注音簡拼的順手程度、選字準確度與學習效果）</p>
+</li>
+<li><p>中英混打與「按反了也找得到」：<br>（待補：實際輸入技術詞、指令或手滑按反時的表現）</p>
+</li>
+<li><p>效能、延遲與記憶體佔用：<br>（待補：Apple Silicon 或 Windows／Linux 下的實際流暢度、記憶體與背景載入感受）</p>
+</li>
+<li><p>標點符號選字與「參考畫面上的字」（macOS）：<br>（待補：是否有開啟這兩項功能、對聊天或寫文章的幫助）</p>
+</li>
+<li><p>目前比較不習慣或後續想調整的地方：<br>（待補：例如特定情境選字、書面語長句，或各平台的使用差異）</p>
+</li>
+</ol>
+<h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol>
+<li><p>測試環境紀錄：（待補：例如作業系統版本、硬體機型，以及使用的知音輸入法版本）。</p>
+</li>
+<li><p>資料與授權：詞庫採用 McBopomofo（MIT）；評測語料為 UD Chinese GSD（CC BY-SA 4.0）；現代詞庫與評測語料採用 <a target="_blank" rel="noopener" href="https://huggingface.co/datasets/yuhuanstudio/PTT-pretrain-zhtw">PTT-pretrain-zhtw</a>（僅供學術研究與個人學習，不得商用）；語言模型為 <a target="_blank" rel="noopener" href="https://huggingface.co/mtmattqq/Zhiyin-1-Motif-0.1B">Zhiyin 1 Motif 0.1B</a>（由 Qwen3-0.6B-Base 與 Qwen3-4B-Base 剪枝與蒸餾訓練，GPL-3.0-or-later），知音原始碼則採 MIT 授權。</p>
+</li>
+<li><p><a target="_blank" rel="noopener" href="https://github.com/mtmatt/zhiyin">mtmatt&#x2F;zhiyin｜GitHub</a></p>
+</li>
+<li><p><a target="_blank" rel="noopener" href="https://huggingface.co/mtmattqq/Zhiyin-1-Motif-0.1B">Zhiyin 1 Motif 0.1B｜Hugging Face</a></p>
+</li>
+</ol>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>contact＠jute.im
+  </li>
+  <li class="post-copyright-link">
+      <strong>文章連結：</strong>
+      <a href="https://jute.im/github/zhiyin-installation-and-review/" title="知音輸入法（Zhiyin）：安裝流程與使用心得">https://jute.im/github/zhiyin-installation-and-review/</a>
+  </li>
+  <li class="post-copyright-license">
+      <strong>版權聲明： </strong>本網誌所有文章除特別聲明外，均採用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 許可協議。轉載請註明出處！
+  </li>
+</ul>
+</div>
+
+          <div class="followme">
+  <span>歡迎關注我的其它發布管道</span>
+
+  <div class="social-list">
+
+      <div class="social-item">
+          <a target="_blank" class="social-link" href="/atom.xml">
+            <span class="icon">
+              <i class="fa fa-rss"></i>
+            </span>
+
+            <span class="label">RSS</span>
+          </a>
+      </div>
+  </div>
+</div>
+
+          <div class="post-tags">
+              <a href="/tags/software/" rel="tag"># software</a>
+              <a href="/tags/linux/" rel="tag"># linux</a>
+              <a href="/tags/macos/" rel="tag"># macos</a>
+              <a href="/tags/windows/" rel="tag"># windows</a>
+              <a href="/tags/github/" rel="tag"># github</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/github/jute-im-health-check-and-optimization-2026/" rel="prev" title="替綁緊的麻繩做一次健檢：jute.im 閱讀體驗與 SEO 精進紀錄">
+                  <i class="fa fa-angle-left"></i> 替綁緊的麻繩做一次健檢：jute.im 閱讀體驗與 SEO 精進紀錄
+                </a>
+            </div>
+            <div class="post-nav-item">
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+    
+  
+  <div class="comments giscus-container">
+  </div>
+  
+  
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 2005 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">contact＠jute.im</span>
+  </div>
+<div class="wordcount">
+  <span class="post-meta-item">
+    <span class="post-meta-item-icon">
+      <i class="fa fa-chart-line"></i>
+    </span>
+      <span>總字數：</span>
+    <span title="總字數">224k</span>
+  </span>
+  <span class="post-meta-item">
+    <span class="post-meta-item-icon">
+      <i class="fa fa-coffee"></i>
+    </span>
+      <span>所需總閱讀時間 &asymp;</span>
+    <span title="所需總閱讀時間">9:21</span>
+  </span>
+</div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="回到頂端">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+<script class="next-config" data-name="giscus" type="application/json">{"enable":true,"repo":"juteim/juteim.github.io","repo_id":"R_kgDONdXvjw","category":"Announcements","category_id":"DIC_kwDONdXvj84DMBhe","mapping":"pathname","strict":0,"reactions_enabled":1,"emit_metadata":1,"theme":"preferred_color_scheme","lang":"zh-TW","crossorigin":"anonymous","input_position":"bottom","loading":"lazy"}</script>
+
+<script>
+document.addEventListener('page:loaded', () => {
+  if (!CONFIG.page.comments) return;
+
+  NexT.utils.loadComments('.giscus-container')
+    .then(() => NexT.utils.getScript('https://giscus.app/client.js', {
+      attributes: {
+        async                   : true,
+        crossOrigin             : 'anonymous',
+        'data-repo'             : CONFIG.giscus.repo,
+        'data-repo-id'          : CONFIG.giscus.repo_id,
+        'data-category'         : CONFIG.giscus.category,
+        'data-category-id'      : CONFIG.giscus.category_id,
+        'data-mapping'          : CONFIG.giscus.mapping,
+        'data-strict'           : CONFIG.giscus.strict,
+        'data-reactions-enabled': CONFIG.giscus.reactions_enabled,
+        'data-emit-metadata'    : CONFIG.giscus.emit_metadata,
+        'data-theme'            : CONFIG.giscus.theme,
+        'data-lang'             : CONFIG.giscus.lang,
+        'data-input-position'   : CONFIG.giscus.input_position,
+        'data-loading'          : CONFIG.giscus.loading
+      },
+      parentNode: document.querySelector('.giscus-container')
+    }));
+});
+</script>
+
+</body>
+</html>
