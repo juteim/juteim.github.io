@@ -31,7 +31,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2021-08-16-installing-virtualbox-6-1-26-on-fedora-34/installing-virtualbox-6-1-26-on-fedora-34-02.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2021-08-16-installing-virtualbox-6-1-26-on-fedora-34/installing-virtualbox-6-1-26-on-fedora-34-03.webp">
 <meta property="article:published_time" content="2021-08-16T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-25T10:30:14.039Z">
+<meta property="article:modified_time" content="2026-12-27T01:21:13.920Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="fedora">
 <meta property="article:tag" content="imac">
@@ -86,7 +86,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 Fedora 34 上安裝 VirtualBox 6.1.26","url":"https://jute.im/linux/installing-virtualbox-6-1-26-on-fedora-34/","datePublished":"2021-08-16T00:00:00.000Z","dateModified":"2026-12-25T10:30:14.039Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"我整理一下自己在 Fedora 34 上安裝 VirtualBox 6.1.26 安裝步驟。 先到官網把 VirtualBox Extension Pack 下載回來。 啟動 VirtualBox 後，點圖形介面上的「工具」，再點「喜好設定」。 點「擴充功能」⋯","image":"https://jute.im/pics/linux/2021-08-16-installing-virtualbox-6-1-26-on-fedora-34/installing-virtualbox-6-1-26-on-fedora-34-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 Fedora 34 上安裝 VirtualBox 6.1.26","url":"https://jute.im/linux/installing-virtualbox-6-1-26-on-fedora-34/","datePublished":"2021-08-16T00:00:00.000Z","dateModified":"2026-12-27T01:21:13.920Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"我整理一下自己在 Fedora 34 上安裝 VirtualBox 6.1.26 安裝步驟。 先到官網把 VirtualBox Extension Pack 下載回來。 啟動 VirtualBox 後，點圖形介面上的「工具」，再點「喜好設定」。 點「擴充功能」⋯","image":"https://jute.im/pics/linux/2021-08-16-installing-virtualbox-6-1-26-on-fedora-34/installing-virtualbox-6-1-26-on-fedora-34-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -327,7 +327,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>258</span>
+      <span>268</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -345,7 +345,7 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>我整理一下自己在 Fedora 34 上安裝 VirtualBox 6.1.26 安裝步驟。<img src="/pics/linux/2021-08-16-installing-virtualbox-6-1-26-on-fedora-34/installing-virtualbox-6-1-26-on-fedora-34-01.webp"></p>
+    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>我整理一下自己在 Fedora 34 上安裝 VirtualBox 6.1.26 安裝步驟。<img src="/pics/linux/2021-08-16-installing-virtualbox-6-1-26-on-fedora-34/installing-virtualbox-6-1-26-on-fedora-34-01.webp" alt="Fedora 34 以 VirtualBox 6.1.26 安裝 elementary OS 6"></p>
 <h2 id="安裝過程"><a href="#安裝過程" class="headerlink" title="安裝過程"></a>安裝過程</h2><h3 id="升級-Kernel"><a href="#升級-Kernel" class="headerlink" title="升級 Kernel"></a>升級 Kernel</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">sudo -i</span><br><span class="line">dnf check-update</span><br><span class="line">dnf update kernel</span><br><span class="line">reboot</span><br></pre></td></tr></table></figure>
 
 <h3 id="安裝-VirtualBox-與相關套件"><a href="#安裝-VirtualBox-與相關套件" class="headerlink" title="安裝 VirtualBox 與相關套件"></a>安裝 VirtualBox 與相關套件</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">wget https://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo</span><br><span class="line">sudo -i</span><br><span class="line">cp virtualbox.repo /etc/yum.repos.d/</span><br><span class="line">dnf update</span><br><span class="line">dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms qt5-qtx11extras libxkbcommon</span><br><span class="line">dnf install VirtualBox-6.1</span><br><span class="line">/usr/lib/virtualbox/vboxdrv.sh setup</span><br><span class="line">usermod -a -G vboxusers jute  # 視使用者名稱而定</span><br><span class="line">VirtualBox  # 我喜歡在 Terminal 下指令，因為可以觀察到一些訊息</span><br></pre></td></tr></table></figure>
@@ -457,14 +457,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">222k</span>
+    <span title="總字數">227k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">9:15</span>
+    <span title="所需總閱讀時間">9:28</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

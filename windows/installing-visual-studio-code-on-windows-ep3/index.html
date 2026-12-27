@@ -38,7 +38,7 @@
 <meta property="og:image" content="https://jute.im/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-09.webp">
 <meta property="og:image" content="https://jute.im/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-01.webp">
 <meta property="article:published_time" content="2021-08-30T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-25T10:30:14.039Z">
+<meta property="article:modified_time" content="2026-12-27T01:21:13.943Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="software">
 <meta property="article:tag" content="vscode">
@@ -92,7 +92,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 Windows 10 上安裝 Visual Studio Code EP3","url":"https://jute.im/windows/installing-visual-studio-code-on-windows-ep3/","datePublished":"2021-08-30T00:00:00.000Z","dateModified":"2026-12-25T10:30:14.039Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"寫程式，設定好 IDE，可以增加自己的效率，今天來紀錄一下安裝 Visual Studio Code（又稱 VSCode），設定 C++ 的程式設計環境。","image":"https://jute.im/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 Windows 10 上安裝 Visual Studio Code EP3","url":"https://jute.im/windows/installing-visual-studio-code-on-windows-ep3/","datePublished":"2021-08-30T00:00:00.000Z","dateModified":"2026-12-27T01:21:13.943Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"寫程式，設定好 IDE，可以增加自己的效率，今天來紀錄一下安裝 Visual Studio Code（又稱 VSCode），設定 C++ 的程式設計環境。","image":"https://jute.im/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -333,7 +333,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>565</span>
+      <span>595</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -351,7 +351,7 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>寫程式，設定好 IDE，可以增加自己的效率，今天來紀錄一下安裝 Visual Studio Code（又稱 VSCode），設定 C++ 的程式設計環境。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-01.webp"></p>
+    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>寫程式，設定好 IDE，可以增加自己的效率，今天來紀錄一下安裝 Visual Studio Code（又稱 VSCode），設定 C++ 的程式設計環境。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-01.webp" alt="Windows 10 的 VSCode 執行 helloworld.cpp，終端機輸出 Hello C++ World"></p>
 <h3 id="我找了個從沒有安裝過的-Windows-10-上面完成安裝的，安裝後把紀錄大致分成幾個部分。"><a href="#我找了個從沒有安裝過的-Windows-10-上面完成安裝的，安裝後把紀錄大致分成幾個部分。" class="headerlink" title="我找了個從沒有安裝過的 Windows 10 上面完成安裝的，安裝後把紀錄大致分成幾個部分。"></a>我找了個從沒有安裝過的 Windows 10 上面完成安裝的，安裝後把紀錄大致分成幾個部分。</h3><p>EP 1：<a href="/windows/installing-visual-studio-code-on-windows-ep1/" title="安裝 Visual Studio Code 主程式">安裝 Visual Studio Code 主程式</a><br>EP 2：<a href="/windows/installing-visual-studio-code-on-windows-ep2/" title="安裝 MSYS2 與 MinGW">安裝 MSYS2 與 MinGW</a><br>EP 3：<a href="/windows/installing-visual-studio-code-on-windows-ep3/" title="設定程式設計專案路徑，安裝 Visual Studio Code 語言套件與 C++ 相關套件">設定程式設計專案路徑，安裝 Visual Studio Code 語言套件與 C++ 相關套件</a></p>
 <h2 id="設定程式設計專案路徑"><a href="#設定程式設計專案路徑" class="headerlink" title="設定程式設計專案路徑"></a>設定程式設計專案路徑</h2><ol>
 <li><p>建立一個新的專案，只要下幾道指令就可以搞定，我的經驗是路徑命名要用英文，不要用中文。</p>
@@ -376,7 +376,7 @@
 </li>
 <li><p>執行後，先跳出這個訊息。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-09.webp"></p>
 </li>
-<li><p>再按一次[Enter]，走到這裡應該就是沒有問題了。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-01.webp"></p>
+<li><p>再按一次[Enter]，走到這裡應該就是沒有問題了。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-01.webp" alt="Windows 10 的 VSCode 執行 helloworld.cpp，終端機輸出 Hello C++ World"></p>
 </li>
 </ol>
 <h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><p>Have fun. Enjoy coding.</p>
@@ -423,8 +423,8 @@
 </div>
 
           <div class="post-tags">
-              <a href="/tags/windows/" rel="tag"># windows</a>
               <a href="/tags/software/" rel="tag"># software</a>
+              <a href="/tags/windows/" rel="tag"># windows</a>
               <a href="/tags/vscode/" rel="tag"># vscode</a>
           </div>
 
@@ -477,14 +477,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">222k</span>
+    <span title="總字數">227k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">9:15</span>
+    <span title="所需總閱讀時間">9:28</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

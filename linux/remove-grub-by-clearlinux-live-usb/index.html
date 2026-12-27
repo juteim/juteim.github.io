@@ -31,7 +31,7 @@
 <meta property="og:image" content="https://jute.im/pics/linux/2021-10-23-remove-grub-by-clearlinux-live-usb/remove-grub-by-clearlinux-live-usb-02.webp">
 <meta property="og:image" content="https://jute.im/pics/linux/2021-10-23-remove-grub-by-clearlinux-live-usb/remove-grub-by-clearlinux-live-usb-03.webp">
 <meta property="article:published_time" content="2021-10-23T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-25T23:36:26.521Z">
+<meta property="article:modified_time" content="2026-12-27T01:21:14.265Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="linux">
 <meta property="article:tag" content="ubuntu">
@@ -85,7 +85,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"使用 ClearLinux Live USB 刪除 GRUB","url":"https://jute.im/linux/remove-grub-by-clearlinux-live-usb/","datePublished":"2021-10-23T00:00:00.000Z","dateModified":"2026-12-25T23:36:26.521Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"使用 diskmgmt + diskpart 把 GRUB 移除掉，算是在 Windows 10 可用且好用的方法，不過，相同的方式，來到 Windows 11 時，會遭遇安全性的問題（其實，較新版本的 Windows 10 也會）。 我認為⋯","image":"https://jute.im/pics/linux/2021-10-23-remove-grub-by-clearlinux-live-usb/remove-grub-by-clearlinux-live-usb-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"使用 ClearLinux Live USB 刪除 GRUB","url":"https://jute.im/linux/remove-grub-by-clearlinux-live-usb/","datePublished":"2021-10-23T00:00:00.000Z","dateModified":"2026-12-27T01:21:14.265Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"使用 diskmgmt + diskpart 把 GRUB 移除掉，算是在 Windows 10 可用且好用的方法，不過，相同的方式，來到 Windows 11 時，會遭遇安全性的問題（其實，較新版本的 Windows 10 也會）。 我認為⋯","image":"https://jute.im/pics/linux/2021-10-23-remove-grub-by-clearlinux-live-usb/remove-grub-by-clearlinux-live-usb-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -326,7 +326,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>500</span>
+      <span>525</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -344,7 +344,7 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>使用 diskmgmt + diskpart 把 GRUB 移除掉，算是在 Windows 10 可用且好用的方法，不過，相同的方式，來到 Windows 11 時，會遭遇安全性的問題（其實，較新版本的 Windows 10 也會）。<a href="/pics/linux/2021-10-23-remove-grub-by-clearlinux-live-usb/remove-grub-by-clearlinux-live-usb-01.webp"><img src="/pics/linux/2021-10-23-remove-grub-by-clearlinux-live-usb/remove-grub-by-clearlinux-live-usb-01.webp"></a></p>
+    <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>使用 diskmgmt + diskpart 把 GRUB 移除掉，算是在 Windows 10 可用且好用的方法，不過，相同的方式，來到 Windows 11 時，會遭遇安全性的問題（其實，較新版本的 Windows 10 也會）。<a href="/pics/linux/2021-10-23-remove-grub-by-clearlinux-live-usb/remove-grub-by-clearlinux-live-usb-01.webp"><img src="/pics/linux/2021-10-23-remove-grub-by-clearlinux-live-usb/remove-grub-by-clearlinux-live-usb-01.webp" alt="Windows 以 DiskPart 指派磁碟機代號 Z 後，檔案總管顯示無權存取資料夾"></a></p>
 <p>我認為，直接以 Linux 來處理不失為一個節省時間的方法，今天的紀錄，主要就是透過 Linux 的 Live USB 把 GRUB 處理掉。</p>
 <h2 id="過程"><a href="#過程" class="headerlink" title="過程"></a>過程</h2><ol>
 <li><p>記住在 Windows 上面，使用 diskmgmt + diskpart 找到的 SYSTEM 分割區的特性，例如：容量大小等。</p>
@@ -463,14 +463,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">222k</span>
+    <span title="總字數">227k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">9:15</span>
+    <span title="所需總閱讀時間">9:28</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動
