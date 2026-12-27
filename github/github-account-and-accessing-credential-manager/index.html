@@ -40,7 +40,7 @@
 <meta property="og:image" content="https://jute.im/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-11.webp">
 <meta property="og:image" content="https://jute.im/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-01.webp">
 <meta property="article:published_time" content="2023-08-06T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-27T01:21:13.760Z">
+<meta property="article:modified_time" content="2026-12-27T08:20:08.546Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="github">
 <meta property="article:tag" content="windows">
@@ -93,7 +93,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"使用「存取認證管理員」進行 GitHub 認證帳號切換","url":"https://jute.im/github/github-account-and-accessing-credential-manager/","datePublished":"2023-08-06T00:00:00.000Z","dateModified":"2026-12-27T01:21:13.760Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"假設，遇到一種狀況，就是同一部機器，想使用不同的帳號去更新、推送 GitHub 上面的內容，Windows 系統處理上算是比較方便的。 本篇貼文，就是紀錄我們在 Windows 上⋯","image":"https://jute.im/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"使用「存取認證管理員」進行 GitHub 認證帳號切換","url":"https://jute.im/github/github-account-and-accessing-credential-manager/","datePublished":"2023-08-06T00:00:00.000Z","dateModified":"2026-12-27T08:20:08.546Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"假設，遇到一種狀況，就是同一部機器，想使用不同的帳號去更新、推送 GitHub 上面的內容，Windows 系統處理上算是比較方便的。 本篇貼文，就是紀錄我們在 Windows 上⋯","image":"https://jute.im/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -334,14 +334,14 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>549</span>
+      <span>746</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
         <i class="far fa-clock"></i>
       </span>
       <span class="post-meta-item-text">所需閱讀時間 &asymp;</span>
-      <span>1 分鐘</span>
+      <span>2 分鐘</span>
     </span>
 </div>
 
@@ -355,29 +355,29 @@
     <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>假設，遇到一種狀況，就是同一部機器，想使用不同的帳號去更新、推送 GitHub 上面的內容，Windows 系統處理上算是比較方便的。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-01.webp" alt="Windows 控制台的「認證管理員」，選取「Windows 認證」"></p>
 <p>本篇貼文，就是紀錄我們在 Windows 上，可以使用 Microsoft 的「存取認證管理員」（即 Accessing Credential Manager）來處理上述狀況。</p>
 <h2 id="過程紀錄"><a href="#過程紀錄" class="headerlink" title="過程紀錄"></a>過程紀錄</h2><ol>
-<li><p>下面這張圖呈現的是 mtmatt.page 剛做完更新。由於我們要切換帳號，記得先從預設瀏覽器把原本登入 GitHub.com 的帳號也一併登出。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-02.webp"></p>
+<li><p>下面這張圖呈現的是 mtmatt.page 剛做完更新。由於我們要切換帳號，記得先從預設瀏覽器把原本登入 GitHub.com 的帳號也一併登出。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-02.webp" alt="命令提示字元顯示 mtmatt.page 推送完成，最後一行為 Deploy done: git"></p>
 </li>
-<li><p>接下來，要更新 jute.im 的話，以 Windows 11 而言，就是點出「開始」功能表，再進入「設定」，用「認證」這個關鍵字，把「管理 Windows 認證」呼喚出來。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-03.webp"></p>
+<li><p>接下來，要更新 jute.im 的話，以 Windows 11 而言，就是點出「開始」功能表，再進入「設定」，用「認證」這個關鍵字，把「管理 Windows 認證」呼喚出來。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-03.webp" alt="Windows 11 的「開始」功能表，以紅字 1、2 標示先點「開始」再點「設定」"></p>
 </li>
-<li><p>見到下圖，就表示呼喚成功。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-04.webp"></p>
+<li><p>見到下圖，就表示呼喚成功。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-04.webp" alt="在 Windows 11「設定」搜尋「認證」，結果列出「管理 Windows 認證」"></p>
 </li>
-<li><p>很快地，就能夠找到 GitHub 帳號認證。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-05.webp"></p>
+<li><p>很快地，就能夠找到 GitHub 帳號認證。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-05.webp" alt="認證管理員的「Windows 認證」，以紅字標示 GitHub 帳號所在的項目"></p>
 </li>
-<li><p>確認一下要移除的帳號（目前還是 mtmatt.page）後，再進行移除。這裡，只是把本機上的 Windows 認證移除掉，並不會讓 GitHub 上的帳號也跟著被移除，請放心處理。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-06.webp"></p>
+<li><p>確認一下要移除的帳號（目前還是 mtmatt.page）後，再進行移除。這裡，只是把本機上的 Windows 認證移除掉，並不會讓 GitHub 上的帳號也跟著被移除，請放心處理。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-06.webp" alt="展開 GitHub 認證項目，按「移除」前先確認使用者名稱為 mtMattPage"></p>
 </li>
-<li><p>移除後，就切換到 jute.im 的本機資料夾裡面，執行 <code>hexo cl &amp; hexo g &amp; hexo d</code>。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-07.webp"></p>
+<li><p>移除後，就切換到 jute.im 的本機資料夾裡面，執行 <code>hexo cl &amp; hexo g &amp; hexo d</code>。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-07.webp" alt="命令提示字元切換到 juteim 資料夾，輸入 hexo cl &amp; hexo g &amp; hexo d"></p>
 </li>
-<li><p>原則上，執行到一半，就會跳出「GitHub Sign in」的視窗。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-08.webp"></p>
+<li><p>原則上，執行到一半，就會跳出「GitHub Sign in」的視窗。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-08.webp" alt="執行 hexo d 的過程中，跳出 Connect to GitHub 登入視窗"></p>
 </li>
-<li><p>因為要切換帳號，因此改用 jute.im 的帳號登入。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-09.webp"></p>
+<li><p>因為要切換帳號，因此改用 jute.im 的帳號登入。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-09.webp" alt="GitHub 登入視窗，可選擇 Sign in with your browser 或 Sign in with a code"></p>
 </li>
-<li><p>選擇「Sign in with your browser」，點下後，畫面會帶到系統的預設瀏覽器，開啟以下的頁面。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-10.webp"></p>
+<li><p>選擇「Sign in with your browser」，點下後，畫面會帶到系統的預設瀏覽器，開啟以下的頁面。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-10.webp" alt="瀏覽器開啟 GitHub 登入頁面，供 Git Credential Manager 認證使用"></p>
 </li>
 <li><p>基本上，走到這邊，正確成功登入後，就沒有問題。</p>
 </li>
 </ol>
 <h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol>
-<li><p>如果，出現下圖，部署（Deploy）後，卻在最後出現紅底標註「FATAL」後面那一大段錯誤訊息，就表示沒有成功，而且只差臨門一腳。遇到這樣的狀況，有可能是原本瀏覽器內的 GitHub.com 裡的帳號沒有登出造成，只要先登出，再重新執行一次 <code>hexo d</code>，應該就沒有問題。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-11.webp"></p>
+<li><p>如果，出現下圖，部署（Deploy）後，卻在最後出現紅底標註「FATAL」後面那一大段錯誤訊息，就表示沒有成功，而且只差臨門一腳。遇到這樣的狀況，有可能是原本瀏覽器內的 GitHub.com 裡的帳號沒有登出造成，只要先登出，再重新執行一次 <code>hexo d</code>，應該就沒有問題。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-11.webp" alt="hexo d 推送失敗，出現 The requested URL returned error: 403 與 Spawn failed"></p>
 </li>
 <li><p>考量到我們後續切換帳號有可能會來得頻繁一點，所以，我們就設定一個捷徑，方便後續使用。<img src="/pics/github/2023-08-06-github-account-and-accessing-credential-manager/github-account-and-accessing-credential-manager-01.webp" alt="Windows 控制台的「認證管理員」，選取「Windows 認證」"></p>
 </li>
@@ -478,14 +478,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">255k</span>
+    <span title="總字數">260k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">10:37</span>
+    <span title="所需總閱讀時間">10:49</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

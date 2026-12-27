@@ -52,7 +52,7 @@
 <meta property="og:image" content="https://jute.im/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-23.webp">
 <meta property="og:image" content="https://jute.im/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-24.webp">
 <meta property="article:published_time" content="2022-01-22T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-27T01:21:14.453Z">
+<meta property="article:modified_time" content="2026-12-27T08:20:08.628Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="apple">
 <meta property="article:tag" content="mac">
@@ -108,7 +108,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 macOS mojave 上的 Visual Studio Code（VSCode）設定 C++ 的程式開發環境（IDE）","url":"https://jute.im/apple/using-clang-in-visual-studio-code-on-macos-mojave/","datePublished":"2022-01-22T00:00:00.000Z","dateModified":"2026-12-27T01:21:14.453Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"Visual Studio Code（又稱 VSCode），在三大平台都能夠使用，今天這一則貼文是紀錄在 macOS mojave 上安裝 VSCode，設定一個可以進行 C++ 程式設計 IDE 的過程。","image":"https://jute.im/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 macOS mojave 上的 Visual Studio Code（VSCode）設定 C++ 的程式開發環境（IDE）","url":"https://jute.im/apple/using-clang-in-visual-studio-code-on-macos-mojave/","datePublished":"2022-01-22T00:00:00.000Z","dateModified":"2026-12-27T08:20:08.628Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"Visual Studio Code（又稱 VSCode），在三大平台都能夠使用，今天這一則貼文是紀錄在 macOS mojave 上安裝 VSCode，設定一個可以進行 C++ 程式設計 IDE 的過程。","image":"https://jute.im/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -349,14 +349,14 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>866</span>
+      <span>1.3k</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
         <i class="far fa-clock"></i>
       </span>
       <span class="post-meta-item-text">所需閱讀時間 &asymp;</span>
-      <span>2 分鐘</span>
+      <span>3 分鐘</span>
     </span>
 </div>
 
@@ -382,18 +382,18 @@
 </li>
 </ol>
 <h2 id="安裝-Clang"><a href="#安裝-Clang" class="headerlink" title="安裝 Clang"></a>安裝 Clang</h2><ol>
-<li><p>系統上若還沒有 Clang 的話，可以直接開啟 Terminal，執行 gcc 這個指令，macOS 就會跳出一個對話框，然後跟著對話框走，應該就可以安裝完 Clang（不曉得算不算是一個偷懶的做法）。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-02.webp"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-03.webp"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-04.webp"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-05.webp"></p>
+<li><p>系統上若還沒有 Clang 的話，可以直接開啟 Terminal，執行 gcc 這個指令，macOS 就會跳出一個對話框，然後跟著對話框走，應該就可以安裝完 Clang（不曉得算不算是一個偷懶的做法）。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-02.webp" alt="終端機執行 gcc 後，跳出安裝命令列開發者工具的對話框"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-03.webp" alt="命令列工具的許可協議視窗，右下角有「不同意」與「同意」按鈕"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-04.webp" alt="正在安裝命令列開發者工具，剩餘時間大約 1 分鐘 2 秒"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-05.webp" alt="命令列開發者工具安裝完成，顯示「已安裝此軟體。」"></p>
 </li>
-<li><p>再下一道指令：<code>clang --version</code>，確認一下 Clang 是不是確實有安裝進來。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-06.webp"></p>
+<li><p>再下一道指令：<code>clang --version</code>，確認一下 Clang 是不是確實有安裝進來。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-06.webp" alt="終端機執行 clang --version，顯示 Apple LLVM version 10.0.1"></p>
 </li>
 </ol>
 <h2 id="安裝-VSCode-主程式"><a href="#安裝-VSCode-主程式" class="headerlink" title="安裝 VSCode 主程式"></a>安裝 VSCode 主程式</h2><ol>
-<li><p>跑一趟官網，下載 VSCode 主程式，我建議下載 Universal 版（M1 與 Intel 處理器皆可服用的版本）。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-07.webp"></p>
+<li><p>跑一趟官網，下載 VSCode 主程式，我建議下載 Universal 版（M1 與 Intel 處理器皆可服用的版本）。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-07.webp" alt="Visual Studio Code 官網首頁，提供 Download Mac Universal 按鈕"></p>
 </li>
-<li><p>從官網載回來的是 Zip 檔，直接解壓，並放到「應用程式」的資料夾裡。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-08.webp"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-09.webp"></p>
+<li><p>從官網載回來的是 Zip 檔，直接解壓，並放到「應用程式」的資料夾裡。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-08.webp" alt="從 Dock 的下載項目打開 VSCode-darwin-universal.zip"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-09.webp" alt="在 Finder 把解壓後的 Visual Studio Code 拖曳到「應用程式」"></p>
 </li>
-<li><p>設定 VSCode 主程式，可以在 Terminal 透過 Command Line 啟動：<br>  （1）先開啟 VSCode 主程式，這時系統會丟出一個與安全性有關的問題，請點「打開」。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-10.webp"></p>
-<p>  （2）進入主程式後，在鍵盤上按下組合鍵：Cmd（⌘）+Shift+P，後跳出 Command Palette，官網建議餵 Command Palette 關鍵字：「shell command」，實際上我只打「shell」就讓「Shell Command: Install ‘code’ command in PATH」跳出來，看到後，不用客氣地給它點下去。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-11.webp"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-12.webp"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-13.webp"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-14.webp"></p>
+<li><p>設定 VSCode 主程式，可以在 Terminal 透過 Command Line 啟動：<br>  （1）先開啟 VSCode 主程式，這時系統會丟出一個與安全性有關的問題，請點「打開」。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-10.webp" alt="macOS 詢問是否打開從 Internet 下載的 Visual Studio Code，可按「打開」"></p>
+<p>  （2）進入主程式後，在鍵盤上按下組合鍵：Cmd（⌘）+Shift+P，後跳出 Command Palette，官網建議餵 Command Palette 關鍵字：「shell command」，實際上我只打「shell」就讓「Shell Command: Install ‘code’ command in PATH」跳出來，看到後，不用客氣地給它點下去。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-11.webp" alt="VSCode 命令選擇區輸入 shell，選取 Install &#39;code&#39; command in PATH"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-12.webp" alt="VSCode 提示將透過 osascript 取得管理者權限，以安裝 shell 命令"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-13.webp" alt="macOS 要求輸入使用者密碼，允許 osascript 進行更動"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-14.webp" alt="VSCode 顯示 Shell command &#39;code&#39; successfully installed in PATH"></p>
 </li>
 </ol>
 <h2 id="設定程式設計專案路徑"><a href="#設定程式設計專案路徑" class="headerlink" title="設定程式設計專案路徑"></a>設定程式設計專案路徑</h2><ol>
@@ -401,17 +401,17 @@
 </li>
 <li><p>我要設定 C++ 的程式設計專案路徑，我下的指令如下：</p>
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">mkdir -p cpp/helloWorld</span><br><span class="line">cd cpp/helloWorld</span><br><span class="line">code .</span><br></pre></td></tr></table></figure>
-<p> <img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-15.webp"></p>
+<p> <img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-15.webp" alt="終端機建立並進入 cpp&#x2F;helloWorld 資料夾，再輸入 code . 開啟 VSCode"></p>
 </li>
 </ol>
 <h2 id="安裝-Visual-Studio-Code-語言套件與-C-相關套件"><a href="#安裝-Visual-Studio-Code-語言套件與-C-相關套件" class="headerlink" title="安裝 Visual Studio Code 語言套件與 C++ 相關套件"></a>安裝 Visual Studio Code 語言套件與 C++ 相關套件</h2><ol>
-<li><p>下完 <code>code .</code> 這個指令後，就會跳出 VSCode 主程式，勾選「Trust the …」，點下「Yes, I trust…」那個按鈕。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-16.webp"></p>
+<li><p>下完 <code>code .</code> 這個指令後，就會跳出 VSCode 主程式，勾選「Trust the …」，點下「Yes, I trust…」那個按鈕。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-16.webp" alt="VSCode 詢問是否信任此資料夾的檔案作者，選取 Yes, I trust the authors"></p>
 </li>
-<li><p>一進入程式，程式的右下角就會出現「安裝語言套件…」，而且會對應到使用者的系統語言設定，可以不安裝，但如果對中文比較熟悉的人，倒是可以安裝並重新啟動 VSCode。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-17.webp"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-18.webp"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-19.webp"></p>
+<li><p>一進入程式，程式的右下角就會出現「安裝語言套件…」，而且會對應到使用者的系統語言設定，可以不安裝，但如果對中文比較熟悉的人，倒是可以安裝並重新啟動 VSCode。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-17.webp" alt="VSCode 右下角提示安裝中文（繁體）語言套件，按鈕為「安裝並重新啟動」"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-18.webp" alt="VSCode 正在安裝中文（繁體）語言套件"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-19.webp" alt="VSCode 重新啟動後，介面已改為繁體中文"></p>
 </li>
-<li><p>找從程式介面左側，從上數下來的第 5 個圖示，在搜尋框打「C++」，把 C&#x2F;C++ for Visual Studio Code 的套件找出來安裝。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-20.webp"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-21.webp"></p>
+<li><p>找從程式介面左側，從上數下來的第 5 個圖示，在搜尋框打「C++」，把 C&#x2F;C++ for Visual Studio Code 的套件找出來安裝。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-20.webp" alt="在 VSCode 延伸模組搜尋 c++，第一個結果為 Microsoft 的 C&#x2F;C++"><img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-21.webp" alt="VSCode 正在安裝 C&#x2F;C++ Extension Pack 延伸模組套件"></p>
 </li>
-<li><p>按下組合鍵：Cmd（⌘）+Shift+P，啟動「C&#x2F;C++: Edit Configurations（UI）」，去完成 C&#x2F;C++ Configurations，我選用「c++14」。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-22.webp"></p>
+<li><p>按下組合鍵：Cmd（⌘）+Shift+P，啟動「C&#x2F;C++: Edit Configurations（UI）」，去完成 C&#x2F;C++ Configurations，我選用「c++14」。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-22.webp" alt="VSCode 的 C&#x2F;C++ Configurations 頁面，C++ 標準選用 c++14"></p>
 </li>
 </ol>
 <h2 id="測試-VSCode"><a href="#測試-VSCode" class="headerlink" title="測試 VSCode"></a>測試 VSCode</h2><ol>
@@ -419,9 +419,9 @@
 </li>
 <li><p>寫一段程式碼測試看看，或是拿官方給的程式碼，複製貼上，再按「Cmd（⌘）+S」，接著再按「F5」，程式會請我們選取環境，我選「C++（GDB&#x2F;LLDB）」。</p>
 </li>
-<li><p>再選「clang++ -建置…」。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-23.webp"></p>
+<li><p>再選「clang++ -建置…」。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-23.webp" alt="VSCode 選取組態的選單，選取「clang++ - 建置及偵錯使用中的檔案」"></p>
 </li>
-<li><p>執行完，可在下方分割視窗裡，看到 4 個項目，請點一下最右邊「端終機」旁的「+」號（mojave 預設是 bash），找到方才「啟動偵錯」後的檔案，通常會有 3 個，可以去執行沒有副檔名的那一個檔案，看看輸出結果。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-24.webp"></p>
+<li><p>執行完，可在下方分割視窗裡，看到 4 個項目，請點一下最右邊「端終機」旁的「+」號（mojave 預設是 bash），找到方才「啟動偵錯」後的檔案，通常會有 3 個，可以去執行沒有副檔名的那一個檔案，看看輸出結果。（下圖）<img src="/pics/apple/2022-01-22-using-clang-in-visual-studio-code-on-macos-mojave/using-clang-in-visual-studio-code-on-macos-mojave-24.webp" alt="在 VSCode 終端機執行 .&#x2F;main，輸出結果為 5050"></p>
 </li>
 </ol>
 <h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><p>Have fun. Enjoy coding.</p>
@@ -468,10 +468,10 @@
 </div>
 
           <div class="post-tags">
-              <a href="/tags/apple/" rel="tag"># apple</a>
-              <a href="/tags/mac/" rel="tag"># mac</a>
-              <a href="/tags/macos/" rel="tag"># macos</a>
               <a href="/tags/software/" rel="tag"># software</a>
+              <a href="/tags/apple/" rel="tag"># apple</a>
+              <a href="/tags/macos/" rel="tag"># macos</a>
+              <a href="/tags/mac/" rel="tag"># mac</a>
               <a href="/tags/vscode/" rel="tag"># vscode</a>
           </div>
 
@@ -524,14 +524,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">255k</span>
+    <span title="總字數">260k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">10:37</span>
+    <span title="所需總閱讀時間">10:49</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

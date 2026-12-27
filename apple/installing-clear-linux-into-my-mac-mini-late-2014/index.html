@@ -34,7 +34,7 @@
 <meta property="og:image" content="https://jute.im/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-05.webp">
 <meta property="og:image" content="https://jute.im/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-06.webp">
 <meta property="article:published_time" content="2021-07-22T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-27T01:21:13.853Z">
+<meta property="article:modified_time" content="2026-12-27T08:20:08.560Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="apple">
 <meta property="article:tag" content="clearlinux">
@@ -94,7 +94,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"把 Clear Linux 安裝到我的 Mac mini（2014 年末）","url":"https://jute.im/apple/installing-clear-linux-into-my-mac-mini-late-2014/","datePublished":"2021-07-22T00:00:00.000Z","dateModified":"2026-12-27T01:21:13.853Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"Mac mini（2014 年末）這一部機器，我剛入手的時候，主要拿來上網、文書處理以及製作網路用圖片，系統版本一路從 OS X Yosemite 到 macOS Mojave，效能就是越來越不好，即使降刷版本到 OS X El Capitan 也快不到多少。 況且，有不少程式⋯","image":"https://jute.im/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"把 Clear Linux 安裝到我的 Mac mini（2014 年末）","url":"https://jute.im/apple/installing-clear-linux-into-my-mac-mini-late-2014/","datePublished":"2021-07-22T00:00:00.000Z","dateModified":"2026-12-27T08:20:08.560Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"Mac mini（2014 年末）這一部機器，我剛入手的時候，主要拿來上網、文書處理以及製作網路用圖片，系統版本一路從 OS X Yosemite 到 macOS Mojave，效能就是越來越不好，即使降刷版本到 OS X El Capitan 也快不到多少。 況且，有不少程式⋯","image":"https://jute.im/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -334,14 +334,14 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>910</span>
+      <span>1k</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
         <i class="far fa-clock"></i>
       </span>
       <span class="post-meta-item-text">所需閱讀時間 &asymp;</span>
-      <span>2 分鐘</span>
+      <span>3 分鐘</span>
     </span>
 </div>
 
@@ -360,9 +360,9 @@
 <p>蘋果有不少零件都是使用 Broadcom 的，包括：讀卡機、網路卡等，這一點我認為即使不是跑超高速網路（Gigabit Ethernet）也沒有關係，只要能夠上網就好；無線網路就算抓不到，我也不打算去處理；藍牙也是可有可無，都無關緊要。</p>
 <p>安裝之前，我做了 2 件事。</p>
 <ol>
-<li><p>把系統上的 iCloud 先登出。<img src="/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-02.webp"></p>
+<li><p>把系統上的 iCloud 先登出。<img src="/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-02.webp" alt="macOS 的 iCloud 設定畫面，已登出並顯示 Apple ID 登入欄位"></p>
 </li>
-<li><p>把硬碟裡面的資料全備出來，同時看一下硬碟空間概況，因為…，我其實有點想要安裝成雙系統，後來覺得切來切去也不方便，也就作罷。<img src="/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-03.webp"></p>
+<li><p>把硬碟裡面的資料全備出來，同時看一下硬碟空間概況，因為…，我其實有點想要安裝成雙系統，後來覺得切來切去也不方便，也就作罷。<img src="/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-03.webp" alt="終端機執行 df -h，Mac mini 內建硬碟已用 495Gi，外接硬碟已用 551Gi"></p>
 </li>
 </ol>
 <p>至於選用 Linux Distro 的部分，我想在 Clear Linux 與 Ubuntu 20.04 兩者之間，實際在 Mac mini 上面安裝測試過後，才做出決定，我比較的點分別如下：</p>
@@ -377,7 +377,7 @@
 </li>
 </ol>
 <p>綜合以上，我就選用 Clear Linux。</p>
-<p><img src="/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-04.webp"><img src="/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-05.webp"></p>
+<p><img src="/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-04.webp" alt="Clear Linux 的概覽畫面，同時開啟軟體中心、系統監控與 Chrome"><img src="/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-05.webp" alt="Clear Linux 的應用程式清單，已安裝 GIMP、Htop、Inkscape 與 Steam 等程式"></p>
 <p>目前在系統上安裝了幾個程式，分別是：</p>
 <ol>
 <li><p>Ungoogled Chromium</p>
@@ -394,7 +394,7 @@
 <p>LibreOffice 還沒有安裝，原因是我想撐到非得開 Office 的檔案時，再來處理。再說，要安裝的話，用 swupd 滿快就可以搞定的。</p>
 <p>至於嘸蝦米呢？</p>
 <p>在 Clear Linux 上面，我直接選用 iBus 的官方表格來服用。</p>
-<p><img src="/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-06.webp"></p>
+<p><img src="/pics/apple/2021-07-22-installing-clear-linux-into-my-mac-mini-late-2014/installing-clear-linux-into-my-mac-mini-late-2014-06.webp" alt="Clear Linux 的鍵盤設定，輸入來源已加入「中文（嘸蝦米-繁）」"></p>
 
     </div>
 
@@ -440,12 +440,12 @@
           <div class="post-tags">
               <a href="/tags/linux/" rel="tag"># linux</a>
               <a href="/tags/apple/" rel="tag"># apple</a>
-              <a href="/tags/macos/" rel="tag"># macos</a>
               <a href="/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/" rel="tag"># 嘸蝦米</a>
               <a href="/tags/clearlinux/" rel="tag"># clearlinux</a>
+              <a href="/tags/macos/" rel="tag"># macos</a>
               <a href="/tags/ubuntu/" rel="tag"># ubuntu</a>
-              <a href="/tags/ibus/" rel="tag"># ibus</a>
               <a href="/tags/virtualbox/" rel="tag"># virtualbox</a>
+              <a href="/tags/ibus/" rel="tag"># ibus</a>
               <a href="/tags/macmini/" rel="tag"># macmini</a>
           </div>
 
@@ -498,14 +498,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">255k</span>
+    <span title="總字數">260k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">10:37</span>
+    <span title="所需總閱讀時間">10:49</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動
