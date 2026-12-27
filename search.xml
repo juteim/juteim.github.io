@@ -14201,7 +14201,7 @@ Video on [最狂輔助職業【話術士】世界最強戰團聽我號令｜Muse
 <li><p>目前比較不習慣或希望後續調整的地方：按 <code>Shift</code> 鍵切換中英文輸入有時會失效，只能用滑鼠點擊切換，希望未來有機會優化。</p>
 </li>
 </ol>
-<h2 id="官方說明文件（Gemini-整理版）"><a href="#官方說明文件（Gemini-整理版）" class="headerlink" title="官方說明文件（Gemini 整理版）"></a>官方說明文件（Gemini 整理版）</h2><h3 id="下載與安裝"><a href="#下載與安裝" class="headerlink" title="下載與安裝"></a>下載與安裝</h3><p>各平台皆可前往 GitHub Releases（<a href="https://github.com/mtmatt/zhiyin/releases/">https://github.com/mtmatt/zhiyin/releases/</a>）下載最新版本。</p>
+<h2 id="官方說明文件"><a href="#官方說明文件" class="headerlink" title="官方說明文件"></a>官方說明文件</h2><h3 id="下載與安裝"><a href="#下載與安裝" class="headerlink" title="下載與安裝"></a>下載與安裝</h3><p>各平台皆可前往 GitHub Releases（<a href="https://github.com/mtmatt/zhiyin/releases/">https://github.com/mtmatt/zhiyin/releases/</a>）下載最新版本。</p>
 <h4 id="macOS（Apple-Silicon，macOS-14-以上）"><a href="#macOS（Apple-Silicon，macOS-14-以上）" class="headerlink" title="macOS（Apple Silicon，macOS 14 以上）"></a>macOS（Apple Silicon，macOS 14 以上）</h4><ol>
 <li><p>下載 <code>Zhiyin-&lt;版本&gt;.pkg</code>，按兩下安裝（安裝包已由 Apple 公證）。</p>
 </li>
