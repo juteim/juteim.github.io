@@ -14089,7 +14089,7 @@ Video on [最狂輔助職業【話術士】世界最強戰團聽我號令｜Muse
 </li>
 </ol>
 <h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol>
-<li><p>測試環境。<br>（1）作業系統版本：Windows 11 專業版 26H2（OS 組建 26300.10251）。<br>（2）硬體：11th Gen Intel(R) Core(TM) i7-11700F @ 2.50GHz、32.0 GB RAM。<br>（3）知音輸入法版本：Zhiyin-0.3.0-windows-x64.zip（含安裝與排除 Bug）、Zhiyin-0.3.1-windows-x64.zip。</p>
+<li><p>測試環境。<br>（1）作業系統版本：Windows 11 專業版 26H2（OS 組建 26300.10251）。<br>（2）硬體：11th Gen Intel(R) Core(TM) i7-11700F @ 2.50GHz、32.0 GB RAM。<br>（3）「知音（Zhiyin）」版本：Zhiyin-0.3.0-windows-x64.zip（含安裝與排除 Bug）、Zhiyin-0.3.1-windows-x64.zip。</p>
 </li>
 <li><p>資料與授權：詞庫採用 McBopomofo（MIT）；評測語料為 UD Chinese GSD（CC BY-SA 4.0）；現代詞庫與評測語料採用 <a href="https://huggingface.co/datasets/yuhuanstudio/PTT-pretrain-zhtw">PTT-pretrain-zhtw</a>（僅供學術研究與個人學習，不得商用）；語言模型為 <a href="https://huggingface.co/mtmattqq/Zhiyin-1-Motif-0.1B">Zhiyin 1 Motif 0.1B</a>（由 Qwen3-0.6B-Base 與 Qwen3-4B-Base 剪枝與蒸餾訓練，GPL-3.0-or-later），知音原始碼則採 MIT 授權。</p>
 </li>
