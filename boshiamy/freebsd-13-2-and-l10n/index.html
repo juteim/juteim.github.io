@@ -40,7 +40,7 @@
 <meta property="og:image" content="https://jute.im/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-11.webp">
 <meta property="og:image" content="https://jute.im/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-12.webp">
 <meta property="article:published_time" content="2023-10-21T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-27T01:21:13.737Z">
+<meta property="article:modified_time" content="2026-12-27T02:34:25.115Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="fcitx5">
 <meta property="article:tag" content="freebsd">
@@ -96,7 +96,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"FreeBSD 13.2 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5）","url":"https://jute.im/boshiamy/freebsd-13-2-and-l10n/","datePublished":"2023-10-21T00:00:00.000Z","dateModified":"2026-12-27T01:21:13.737Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"這幾天，心血來潮找小惡魔玩。 本次安裝是在 VirtualBox 上進行。 可能是最近才安裝過 Slackware，安裝 FreeBSD 的過程，同樣有一種親切感。 安裝的過程一樣都是英文，我也沒有特別去看看是不是也支援其他語系介面。","image":"https://jute.im/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"FreeBSD 13.2 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5）","url":"https://jute.im/boshiamy/freebsd-13-2-and-l10n/","datePublished":"2023-10-21T00:00:00.000Z","dateModified":"2026-12-27T02:34:25.115Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"這幾天，心血來潮找小惡魔玩。 本次安裝是在 VirtualBox 上進行。 可能是最近才安裝過 Slackware，安裝 FreeBSD 的過程，同樣有一種親切感。 安裝的過程一樣都是英文，我也沒有特別去看看是不是也支援其他語系介面。","image":"https://jute.im/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -337,14 +337,14 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>892</span>
+      <span>1.1k</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
         <i class="far fa-clock"></i>
       </span>
       <span class="post-meta-item-text">所需閱讀時間 &asymp;</span>
-      <span>2 分鐘</span>
+      <span>3 分鐘</span>
     </span>
 </div>
 
@@ -363,7 +363,7 @@
 </li>
 <li><p>安裝的過程一樣都是英文，我也沒有特別去看看是不是也支援其他語系介面。</p>
 </li>
-<li><p>安裝畫面來到「Distribution Select」這個介面時，記得選擇將「ports」與「src」安裝進來。<img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-02.webp"></p>
+<li><p>安裝畫面來到「Distribution Select」這個介面時，記得選擇將「ports」與「src」安裝進來。<img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-02.webp" alt="FreeBSD 安裝程式的 Distribution Select 畫面，已勾選 ports 與 src"></p>
 </li>
 <li><p>由於我是打算拿來當桌面系統使用，所以硬碟規劃的部分，就讓系統的預設去跑。</p>
 </li>
@@ -384,7 +384,7 @@
 <li><p>登入使用者後，下 <code>startx</code> 進入 X Window。</p>
 </li>
 </ol>
-<h2 id="設定音效卡"><a href="#設定音效卡" class="headerlink" title="設定音效卡"></a>設定音效卡</h2><p><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-03.webp"></p>
+<h2 id="設定音效卡"><a href="#設定音效卡" class="headerlink" title="設定音效卡"></a>設定音效卡</h2><p><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-03.webp" alt="FreeBSD 13.2 終端機執行 dmesg 與 mixer，顯示音效卡資訊與各項音量"></p>
 <ol>
 <li><p>FreeBSD 似乎沒有在 VirtualBox 上，將音效卡模組（Sound card module）載入。</p>
 </li>
@@ -417,9 +417,9 @@
 </li>
 <li><p>重新啟動系統，讓中文語系與中文輸入法框架（即 Fcitx 5）生效。</p>
 </li>
-<li><p>新酷音輸入法在預設的輸入法裡面。<br><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-04.webp"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-05.webp"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-06.webp"></p>
+<li><p>新酷音輸入法在預設的輸入法裡面。<br><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-04.webp" alt="FreeBSD 13.2 的 Mousepad 編輯器，切換輸入法後游標旁顯示新酷音圖示"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-05.webp" alt="Mousepad 編輯器以新酷音輸入法輸入，組字區顯示「新酷音輸入」與注音"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-06.webp" alt="Mousepad 編輯器以新酷音完成輸入「新酷音輸入法」"></p>
 </li>
-<li><p>嘸蝦米輸入法則是要另外手動添加。<br><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-07.webp"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-08.webp"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-09.webp"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-10.webp"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-11.webp"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-12.webp"></p>
+<li><p>嘸蝦米輸入法則是要另外手動添加。<br><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-07.webp" alt="FreeBSD 桌面右上角的 Fcitx 選單，選取「設定」"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-08.webp" alt="Fcitx 設定視窗的可用輸入法清單，選取嘸蝦米"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-09.webp" alt="Fcitx 設定視窗的目前輸入法已加入嘸蝦米"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-10.webp" alt="右上角的 Fcitx 選單已列出嘸蝦米，目前使用新酷音"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-11.webp" alt="Mousepad 編輯器切換輸入法後，游標旁顯示嘸蝦米圖示"><img src="/pics/bsd/2023-10-21-freebsd-13-2-and-l10n/freebsd-13-2-and-l10n-12.webp" alt="Mousepad 編輯器以嘸蝦米輸入 wu，候選字第 1 個為「法」"></p>
 </li>
 </ol>
 <h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol>
@@ -539,14 +539,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">227k</span>
+    <span title="總字數">238k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">9:28</span>
+    <span title="所需總閱讀時間">9:54</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

@@ -33,7 +33,7 @@
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2022-01-31-ibus-with-boshiamy-on-mx-linux-mx-21/ibus-with-boshiamy-on-mx-linux-mx-21-04.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2022-01-31-ibus-with-boshiamy-on-mx-linux-mx-21/ibus-with-boshiamy-on-mx-linux-mx-21-05.webp">
 <meta property="article:published_time" content="2022-01-31T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-27T01:21:13.787Z">
+<meta property="article:modified_time" content="2026-12-27T02:34:25.136Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="ibus">
 <meta property="article:tag" content="linux">
@@ -88,7 +88,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"MX Linux MX-21 上用 iBus 搭配嘸蝦米","url":"https://jute.im/boshiamy/ibus-with-boshiamy-on-mx-linux-mx-21/","datePublished":"2022-01-31T00:00:00.000Z","dateModified":"2026-12-27T01:21:13.787Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"雖然，我對於系統能夠直接安裝嘸蝦米輸入法有所期待，也寫了不少篇在各個 Linux Distro（發行版）上透過「fcitx（4或5）+嘸蝦米表格檔」的方式，讓有需求的夥伴，能夠快速地使用嘸蝦米輸入法。 但是，這樣是不是妥適，我個人仍有所存疑，究竟對行易有限公司的嘸蝦米有沒有侵權⋯","image":"https://jute.im/pics/boshiamy/2022-01-31-ibus-with-boshiamy-on-mx-linux-mx-21/ibus-with-boshiamy-on-mx-linux-mx-21-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"MX Linux MX-21 上用 iBus 搭配嘸蝦米","url":"https://jute.im/boshiamy/ibus-with-boshiamy-on-mx-linux-mx-21/","datePublished":"2022-01-31T00:00:00.000Z","dateModified":"2026-12-27T02:34:25.136Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"雖然，我對於系統能夠直接安裝嘸蝦米輸入法有所期待，也寫了不少篇在各個 Linux Distro（發行版）上透過「fcitx（4或5）+嘸蝦米表格檔」的方式，讓有需求的夥伴，能夠快速地使用嘸蝦米輸入法。 但是，這樣是不是妥適，我個人仍有所存疑，究竟對行易有限公司的嘸蝦米有沒有侵權⋯","image":"https://jute.im/pics/boshiamy/2022-01-31-ibus-with-boshiamy-on-mx-linux-mx-21/ibus-with-boshiamy-on-mx-linux-mx-21-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -329,7 +329,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>718</span>
+      <span>799</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -357,9 +357,9 @@
 <h2 id="從-Fcitx-4-轉換到-iBus"><a href="#從-Fcitx-4-轉換到-iBus" class="headerlink" title="從 Fcitx 4 轉換到 iBus"></a>從 Fcitx 4 轉換到 iBus</h2><ol>
 <li><p>移除 Fcitx 4，後安裝 iBus。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">sudo apt remove fcitx*</span><br><span class="line">sudo apt install ibus*</span><br></pre></td></tr></table></figure>
-<p><img src="/pics/boshiamy/2022-01-31-ibus-with-boshiamy-on-mx-linux-mx-21/ibus-with-boshiamy-on-mx-linux-mx-21-02.webp"><img src="/pics/boshiamy/2022-01-31-ibus-with-boshiamy-on-mx-linux-mx-21/ibus-with-boshiamy-on-mx-linux-mx-21-03.webp"></p>
+<p><img src="/pics/boshiamy/2022-01-31-ibus-with-boshiamy-on-mx-linux-mx-21/ibus-with-boshiamy-on-mx-linux-mx-21-02.webp" alt="MX Linux 終端機執行 sudo apt install ibus*，列出符合的套件"><img src="/pics/boshiamy/2022-01-31-ibus-with-boshiamy-on-mx-linux-mx-21/ibus-with-boshiamy-on-mx-linux-mx-21-03.webp" alt="安裝 iBus 前的確認訊息，將新安裝 164 個套件"></p>
 </li>
-<li><p><code>sudo vim /etc/enviroment</code> 寫入以下內容：</p>
+<li><p><code>sudo vim /etc/environment</code> 寫入以下內容：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">GTK_IM_MODULE=ibus</span><br><span class="line">QT_IM_MODULE=ibus</span><br><span class="line">XMODIFIERS=@im=ibus</span><br></pre></td></tr></table></figure>
 </li>
 <li><p>至行易有限公司下載官方表格檔。</p>
@@ -368,7 +368,7 @@
 <li><p>點出開始功能表，使用關鍵字「start」，找出「工作階段與啟動」這個設定介面。在「應用程式自動啟動」新增「ibus-daemon -dx」指令，名稱與敘述我分別隨便命名為 ibusStart 與 Start iBus。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo reboot</span><br></pre></td></tr></table></figure>
 </li>
-<li><p>重開機後，輸入法平台就變成 iBus，再做一些設定，就可以用官方的輸入法表格檔。<br>（下圖）因為 macOS 使用比較久的一點關係，我已習慣用 Ctrl+Space 切換輸入法，來到 Linux，用一樣的設定會比較直覺一點，因此，這一個設定不是每個人都會用到。<img src="/pics/boshiamy/2022-01-31-ibus-with-boshiamy-on-mx-linux-mx-21/ibus-with-boshiamy-on-mx-linux-mx-21-04.webp"><br>（下圖）在系統上只留嘸蝦米輸入法，也是個人習慣問題。<img src="/pics/boshiamy/2022-01-31-ibus-with-boshiamy-on-mx-linux-mx-21/ibus-with-boshiamy-on-mx-linux-mx-21-05.webp"></p>
+<li><p>重開機後，輸入法平台就變成 iBus，再做一些設定，就可以用官方的輸入法表格檔。<br>（下圖）因為 macOS 使用比較久的一點關係，我已習慣用 Ctrl+Space 切換輸入法，來到 Linux，用一樣的設定會比較直覺一點，因此，這一個設定不是每個人都會用到。<img src="/pics/boshiamy/2022-01-31-ibus-with-boshiamy-on-mx-linux-mx-21/ibus-with-boshiamy-on-mx-linux-mx-21-04.webp" alt="IBus 偏好設定的鍵盤快捷鍵視窗，將切換輸入法設為 Control+space"><br>（下圖）在系統上只留嘸蝦米輸入法，也是個人習慣問題。<img src="/pics/boshiamy/2022-01-31-ibus-with-boshiamy-on-mx-linux-mx-21/ibus-with-boshiamy-on-mx-linux-mx-21-05.webp" alt="IBus 偏好設定的輸入法清單，有「中文－嘸蝦米－繁」與英語（美式）"></p>
 </li>
 </ol>
 <h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol>
@@ -477,14 +477,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">227k</span>
+    <span title="總字數">238k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">9:28</span>
+    <span title="所需總閱讀時間">9:54</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

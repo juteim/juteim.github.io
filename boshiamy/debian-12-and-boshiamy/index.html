@@ -49,7 +49,7 @@
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-19.webp">
 <meta property="og:image" content="https://jute.im/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-20.webp">
 <meta property="article:published_time" content="2023-08-31T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-27T01:21:13.617Z">
+<meta property="article:modified_time" content="2026-12-27T02:17:26.424Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="debian">
 <meta property="article:tag" content="fcitx5">
@@ -106,7 +106,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Debian 12 與嘸蝦米","url":"https://jute.im/boshiamy/debian-12-and-boshiamy/","datePublished":"2023-08-31T00:00:00.000Z","dateModified":"2026-12-27T01:21:13.617Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"Fcitx 5 是 Debian 12 預先安裝好的中文輸入法，目前，無法在 Debian 12 上直接透過 apt install fcitx5-table-extra fcitx5-table-other 把其他的中文輸入法安裝進來。","image":"https://jute.im/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Debian 12 與嘸蝦米","url":"https://jute.im/boshiamy/debian-12-and-boshiamy/","datePublished":"2023-08-31T00:00:00.000Z","dateModified":"2026-12-27T02:17:26.424Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"Fcitx 5 是 Debian 12 預先安裝好的中文輸入法，目前，無法在 Debian 12 上直接透過 apt install fcitx5-table-extra fcitx5-table-other 把其他的中文輸入法安裝進來。","image":"https://jute.im/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -347,14 +347,14 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>545</span>
+      <span>868</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
         <i class="far fa-clock"></i>
       </span>
       <span class="post-meta-item-text">所需閱讀時間 &asymp;</span>
-      <span>1 分鐘</span>
+      <span>2 分鐘</span>
     </span>
 </div>
 
@@ -368,29 +368,29 @@
     <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>Fcitx 5 是 Debian 12 預先安裝好的中文輸入法，目前，無法在 Debian 12 上直接透過 <code>apt install fcitx5-table-extra fcitx5-table-other</code> 把其他的中文輸入法安裝進來。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-01.webp" alt="Debian 12 的 LibreOffice Writer，以嘸蝦米輸入 wu 並顯示候選字"></p>
 <p>我在 pkgs.org 找到 Arch Linux 上已經編譯好的表格與圖示檔，詳可見：<a target="_blank" rel="noopener" href="https://pkgs.org/download/fcitx5-table-extra">Fcitx5-table-extra Download (RPM, TGZ, XBPS, XZ, ZST)</a>，觀察頁面說明的 Files 部分，判定可以直接取回服用。</p>
 <h2 id="服用的紀錄步驟"><a href="#服用的紀錄步驟" class="headerlink" title="服用的紀錄步驟"></a>服用的紀錄步驟</h2><ol>
-<li><p>在 Debian 12 上面，也可以選用 Fcitx 4 來完成嘸蝦米輸入法的安裝，但是，需要把預設安裝的 Fcitx 5 先處理掉，我左思右想後，認為直接下載 fcitx5-table-extra 後，將相對應的檔案放到正確的位置，再「重新啟動」Fcitx 5 應該是最快的安裝方式。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-02.webp"></p>
+<li><p>在 Debian 12 上面，也可以選用 Fcitx 4 來完成嘸蝦米輸入法的安裝，但是，需要把預設安裝的 Fcitx 5 先處理掉，我左思右想後，認為直接下載 fcitx5-table-extra 後，將相對應的檔案放到正確的位置，再「重新啟動」Fcitx 5 應該是最快的安裝方式。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-02.webp" alt="Debian 12 終端機搜尋套件，找得到 fcitx-table-boshiamy，但找不到 fcitx5-table-extra"></p>
 </li>
-<li><p>先在 Terminal 執行 im-config，發現預設的輸入法框架，預設的設定是「auto」。在 GNOME 桌面環境裡，我猜「auto」指的應該就是 iBus。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-03.webp"></p>
+<li><p>先在 Terminal 執行 im-config，發現預設的輸入法框架，預設的設定是「auto」。在 GNOME 桌面環境裡，我猜「auto」指的應該就是 iBus。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-03.webp" alt="執行 im-config 後，視窗顯示目前的輸入法設定，自動選擇結果為 ibus"></p>
 </li>
-<li><p>我們今天要直接服用 Fcitx 5，所以，需要指定輸入法框架為「fcitx5」。<br><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-04.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-05.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-06.webp"></p>
+<li><p>我們今天要直接服用 Fcitx 5，所以，需要指定輸入法框架為「fcitx5」。<br><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-04.webp" alt="im-config 詢問是否要指定系統預設值"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-05.webp" alt="im-config 的輸入法框架清單，選取 fcitx5"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-06.webp" alt="im-config 顯示已將系統預設值設為 fcitx5"></p>
 </li>
-<li><p>下載 fcitx5-table-extra。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-07.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-08.webp"></p>
+<li><p>下載 fcitx5-table-extra。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-07.webp" alt="Firefox 正在下載 fcitx5-table-extra-5.1.0-1-any.pkg.tar.zst"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-08.webp" alt="Firefox 顯示 fcitx5-table-extra 已下載完成，大小為 29.4 MB"></p>
 </li>
 <li><p>解壓縮並放到 <code>/usr/share/</code>。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">su //輸入密碼</span><br><span class="line">cd 下載</span><br><span class="line">tar xvf fcitx5-table-extra-5.1.0-1-any.pkg.tar.zst</span><br><span class="line">cp -r usr/share/ /usr/</span><br></pre></td></tr></table></figure>
-<p><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-09.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-10.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-11.webp"></p>
+<p><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-09.webp" alt="終端機切換到下載資料夾，以 tar xvf 解壓縮 fcitx5-table-extra"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-10.webp" alt="終端機輸入 cp -r usr&#x2F;share&#x2F; &#x2F;usr&#x2F;，準備複製解壓縮後的檔案"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-11.webp" alt="終端機執行完複製指令，沒有出現錯誤訊息"></p>
 </li>
-<li><p>開啟「Fcitx 5 設定」，重新啟動 Fcitx 5。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-12.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-13.webp"></p>
+<li><p>開啟「Fcitx 5 設定」，重新啟動 Fcitx 5。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-12.webp" alt="Debian 12 的應用程式清單，選取「Fcitx 5 設定」"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-13.webp" alt="Fcitx 設定視窗提示有新的安裝套件，可按「重新啟動」"></p>
 </li>
-<li><p>重新啟動 Fcitx 5 之後，在同一個視窗介面裡，找到「可用輸入法：」底下的搜尋框，打關鍵字「boshi」找出嘸蝦米，並加入到「目前輸入法：」裡面（通常打到 bosh，嘸蝦米就會現身）。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-14.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-15.webp"></p>
+<li><p>重新啟動 Fcitx 5 之後，在同一個視窗介面裡，找到「可用輸入法：」底下的搜尋框，打關鍵字「boshi」找出嘸蝦米，並加入到「目前輸入法：」裡面（通常打到 bosh，嘸蝦米就會現身）。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-14.webp" alt="Fcitx 設定視窗以 boshi 搜尋，可用輸入法中出現嘸蝦米"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-15.webp" alt="Fcitx 設定視窗的目前輸入法已加入嘸蝦米"></p>
 </li>
-<li><p>開個 LibreOffice Writer，看看能不能順利吃到「蝦」。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-16.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-01.webp" alt="Debian 12 的 LibreOffice Writer，以嘸蝦米輸入 wu 並顯示候選字"></p>
+<li><p>開個 LibreOffice Writer，看看能不能順利吃到「蝦」。<img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-16.webp" alt="Debian 12 的 LibreOffice Writer 空白文件，游標旁顯示嘸蝦米圖示"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-01.webp" alt="Debian 12 的 LibreOffice Writer，以嘸蝦米輸入 wu 並顯示候選字"></p>
 </li>
 </ol>
 <h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol>
 <li><p>本次安裝使用的 ISO 檔版本是 debian-12.0.0-amd64-netinst。</p>
 </li>
-<li><p>現在主要使用的 iBus，雖然有官方表格檔支持，但是，我目前發現，有幾個常用字在部分的 Linux Distro 的拆解不是很順手，例如：「只」、「致」…等等，即使尾碼加上「v」也無法正確選到字，或是仍然要用選字的方式入字，多少有點美中不足（以下附圖，點擊可放大）。<a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-17.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-17.webp"></a> <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-18.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-18.webp"></a> <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-19.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-19.webp"></a> <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-20.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-20.webp"></a></p>
+<li><p>現在主要使用的 iBus，雖然有官方表格檔支持，但是，我目前發現，有幾個常用字在部分的 Linux Distro 的拆解不是很順手，例如：「只」、「致」…等等，即使尾碼加上「v」也無法正確選到字，或是仍然要用選字的方式入字，多少有點美中不足（以下附圖，點擊可放大）。<a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-17.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-17.webp" alt="輸入 oba 後的候選字清單，「只」排在第 3 個"></a> <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-18.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-18.webp" alt="輸入 obav 後只出現「吥」，無法選到「只」"></a> <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-19.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-19.webp" alt="輸入 ppx 後的候選字清單，「致」排在第 2 個"></a> <a href="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-20.webp"><img src="/pics/boshiamy/2023-08-31-debian-12-and-boshiamy/debian-12-and-boshiamy-20.webp" alt="輸入 ppxv 後只出現「佊」，無法選到「致」"></a></p>
 </li>
 </ol>
 
@@ -493,14 +493,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">227k</span>
+    <span title="總字數">238k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">9:28</span>
+    <span title="所需總閱讀時間">9:54</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

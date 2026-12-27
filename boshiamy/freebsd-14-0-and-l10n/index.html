@@ -36,7 +36,7 @@
 <meta property="og:image" content="https://jute.im/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-07.webp">
 <meta property="og:image" content="https://jute.im/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-08.webp">
 <meta property="article:published_time" content="2023-11-15T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-27T01:21:13.742Z">
+<meta property="article:modified_time" content="2026-12-27T02:34:25.120Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="fcitx5">
 <meta property="article:tag" content="freebsd">
@@ -92,7 +92,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"FreeBSD 14.0 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5）","url":"https://jute.im/boshiamy/freebsd-14-0-and-l10n/","datePublished":"2023-11-15T00:00:00.000Z","dateModified":"2026-12-27T01:21:13.742Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"FreeBSD 14.0 的正式版似乎還沒有經過官方正式公佈，我是直接去 Index of /releases/amd64/amd64/ISO-IMAGES/14.0/ 找到檔案命名為 FreeBSD-14.0-RELEASE-amd64-dvd1.iso 的 ISO 檔載回來使⋯","image":"https://jute.im/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"FreeBSD 14.0 安裝與中文化（含安裝嘸蝦米、新酷音輸入法 feat. Fcitx 5）","url":"https://jute.im/boshiamy/freebsd-14-0-and-l10n/","datePublished":"2023-11-15T00:00:00.000Z","dateModified":"2026-12-27T02:34:25.120Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"FreeBSD 14.0 的正式版似乎還沒有經過官方正式公佈，我是直接去 Index of /releases/amd64/amd64/ISO-IMAGES/14.0/ 找到檔案命名為 FreeBSD-14.0-RELEASE-amd64-dvd1.iso 的 ISO 檔載回來使⋯","image":"https://jute.im/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -333,7 +333,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>675</span>
+      <span>816</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -378,7 +378,7 @@
 <li><p>安裝中文字體。</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pkg install zh-CJKUnifonts zh-kcfonts zh-taipeisanstc-b</span><br></pre></td></tr></table></figure>
 </li>
-<li><p>安裝中文輸入法框架。<br><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-02.webp"></p>
+<li><p>安裝中文輸入法框架。<br><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-02.webp" alt="FreeBSD 14.0 終端機以 pkg install 安裝 Fcitx 5 與中文輸入法套件"></p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">pkg install fcitx5 fcitx5-configtool zh-fcitx5-chinese-addons zh-fcitx5-table-extra zh-fcitx5-table-other zh-fcitx5-chewing</span><br><span class="line">mkdir ~/.config/autostart</span><br><span class="line">cp /usr/local/share/applications/org.fcitx.Fcitx5.desktop ~/.config/autostart/</span><br></pre></td></tr></table></figure>
 </li>
 <li><p>設定語系與中文輸入法框架：先處理 <code>~/.cshrc</code>。</p>
@@ -393,11 +393,11 @@
 </li>
 <li><p>重新啟動系統，讓中文語系與中文輸入法框架（即 Fcitx 5）生效。</p>
 </li>
-<li><p>新酷音輸入法在預設的輸入法裡面。<br><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-03.webp"></p>
+<li><p>新酷音輸入法在預設的輸入法裡面。<br><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-03.webp" alt="FreeBSD 14.0 桌面右上角的 Fcitx 選單，預設已有新酷音"></p>
 </li>
-<li><p>嘸蝦米輸入法則是要另外手動添加。<br><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-04.webp"></p>
+<li><p>嘸蝦米輸入法則是要另外手動添加。<br><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-04.webp" alt="FreeBSD 14.0 的 Fcitx 設定視窗，在可用輸入法中選取嘸蝦米"></p>
 </li>
-<li><p>先試試嘸蝦米輸入法，再來一波新酷音輸入法。<br><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-05.webp"><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-06.webp"><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-07.webp"><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-08.webp"></p>
+<li><p>先試試嘸蝦米輸入法，再來一波新酷音輸入法。<br><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-05.webp" alt="FreeBSD 14.0 的 Mousepad 編輯器，游標旁顯示嘸蝦米圖示"><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-06.webp" alt="FreeBSD 14.0 的 Mousepad 編輯器以嘸蝦米輸入 wu，候選字第 1 個為「法」"><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-07.webp" alt="Mousepad 編輯器已輸入「嘸蝦米輸入法」，接著切換到新酷音"><img src="/pics/bsd/2023-11-15-freebsd-14-0-and-l10n/freebsd-14-0-and-l10n-08.webp" alt="Mousepad 編輯器以新酷音輸入法輸入，組字區顯示「輸入」與注音"></p>
 </li>
 </ol>
 <h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol>
@@ -517,14 +517,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">227k</span>
+    <span title="總字數">238k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">9:28</span>
+    <span title="所需總閱讀時間">9:54</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動
