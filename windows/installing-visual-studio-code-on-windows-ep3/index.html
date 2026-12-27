@@ -38,7 +38,7 @@
 <meta property="og:image" content="https://jute.im/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-09.webp">
 <meta property="og:image" content="https://jute.im/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-01.webp">
 <meta property="article:published_time" content="2021-08-30T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-27T01:21:13.943Z">
+<meta property="article:modified_time" content="2026-12-27T08:44:51.695Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="software">
 <meta property="article:tag" content="vscode">
@@ -92,7 +92,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 Windows 10 上安裝 Visual Studio Code EP3","url":"https://jute.im/windows/installing-visual-studio-code-on-windows-ep3/","datePublished":"2021-08-30T00:00:00.000Z","dateModified":"2026-12-27T01:21:13.943Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"寫程式，設定好 IDE，可以增加自己的效率，今天來紀錄一下安裝 Visual Studio Code（又稱 VSCode），設定 C++ 的程式設計環境。","image":"https://jute.im/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 Windows 10 上安裝 Visual Studio Code EP3","url":"https://jute.im/windows/installing-visual-studio-code-on-windows-ep3/","datePublished":"2021-08-30T00:00:00.000Z","dateModified":"2026-12-27T08:44:51.695Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"寫程式，設定好 IDE，可以增加自己的效率，今天來紀錄一下安裝 Visual Studio Code（又稱 VSCode），設定 C++ 的程式設計環境。","image":"https://jute.im/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -333,14 +333,14 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>595</span>
+      <span>757</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
         <i class="far fa-clock"></i>
       </span>
       <span class="post-meta-item-text">所需閱讀時間 &asymp;</span>
-      <span>1 分鐘</span>
+      <span>2 分鐘</span>
     </span>
 </div>
 
@@ -356,25 +356,25 @@
 <h2 id="設定程式設計專案路徑"><a href="#設定程式設計專案路徑" class="headerlink" title="設定程式設計專案路徑"></a>設定程式設計專案路徑</h2><ol>
 <li><p>建立一個新的專案，只要下幾道指令就可以搞定，我的經驗是路徑命名要用英文，不要用中文。</p>
 </li>
-<li><p>我要設定 C++ 的程式設計專案路徑，我下的指令如下。<br>（1）<code>mkdir cppP</code>：先開一個放所有專案的資料夾。<br>（2）<code>cd cppP</code>：進入剛才好開的資料夾（放所有專案）。<br>（3）<code>mkdir helloworld</code>：這個大家都懂，當然也可以命名為 test 之類的，高興就好。<br>（4）<code>cd helloworld</code>：進入 helloworld 這個資料夾。<br>（5）<code>code .</code>：啟動 VSCode。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-02.webp"></p>
+<li><p>我要設定 C++ 的程式設計專案路徑，我下的指令如下。<br>（1）<code>mkdir cppP</code>：先開一個放所有專案的資料夾。<br>（2）<code>cd cppP</code>：進入剛才好開的資料夾（放所有專案）。<br>（3）<code>mkdir helloworld</code>：這個大家都懂，當然也可以命名為 test 之類的，高興就好。<br>（4）<code>cd helloworld</code>：進入 helloworld 這個資料夾。<br>（5）<code>code .</code>：啟動 VSCode。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-02.webp" alt="命令提示字元建立 helloworld 資料夾，再輸入 code . 啟動 VSCode"></p>
 </li>
 </ol>
 <h2 id="安裝-Visual-Studio-Code-語言套件與-C-相關套件"><a href="#安裝-Visual-Studio-Code-語言套件與-C-相關套件" class="headerlink" title="安裝 Visual Studio Code 語言套件與 C++ 相關套件"></a>安裝 Visual Studio Code 語言套件與 C++ 相關套件</h2><ol>
-<li><p>下完 <code>code .</code> 這個指令後，就會跳出 VSCode 主程式，勾選「Trust the …」，點下「Yes, I trust…」那個按鈕。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-03.webp"></p>
+<li><p>下完 <code>code .</code> 這個指令後，就會跳出 VSCode 主程式，勾選「Trust the …」，點下「Yes, I trust…」那個按鈕。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-03.webp" alt="VSCode 詢問是否信任此資料夾的檔案作者，選取 Yes, I trust the authors"></p>
 </li>
-<li><p>一進入程式，程式的右下角就會出現「安裝語言套件…」，而且會對應到使用者的系統語言設定，可以不安裝，但如果對中文比較熟悉的人，倒是可以安裝並重新啟動 VSCode。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-04.webp"></p>
+<li><p>一進入程式，程式的右下角就會出現「安裝語言套件…」，而且會對應到使用者的系統語言設定，可以不安裝，但如果對中文比較熟悉的人，倒是可以安裝並重新啟動 VSCode。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-04.webp" alt="VSCode 右下角提示安裝中文（繁體）語言套件，按鈕為「安裝並重新啟動」"></p>
 </li>
-<li><p>找從程式介面左側，從上數下來的第 5 個圖示，在搜尋框打「C++」，把 C&#x2F;C++ for Visual Studio Code 的套件找出來安裝。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-05.webp"></p>
+<li><p>找從程式介面左側，從上數下來的第 5 個圖示，在搜尋框打「C++」，把 C&#x2F;C++ for Visual Studio Code 的套件找出來安裝。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-05.webp" alt="在 VSCode 延伸模組搜尋 C++，選取 Microsoft 的 C&#x2F;C++ 準備安裝"></p>
 </li>
 </ol>
 <h2 id="測試-VSCode"><a href="#測試-VSCode" class="headerlink" title="測試 VSCode"></a>測試 VSCode</h2><ol>
-<li><p>新增檔案，幾個方式可以達成：<br>（1）Ctrl+N。<br>（2）先在程式介面左邊「檔案總管」，找到一個文件上面有加號的圖示。<br>（3）「檔案」→「新增檔案」。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-06.webp"></p>
+<li><p>新增檔案，幾個方式可以達成：<br>（1）Ctrl+N。<br>（2）先在程式介面左邊「檔案總管」，找到一個文件上面有加號的圖示。<br>（3）「檔案」→「新增檔案」。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-06.webp" alt="VSCode 的檔案總管，HELLOWORLD 右側有新增檔案的圖示"></p>
 </li>
-<li><p>寫一段程式碼測試看看，這裡我是拿官方給的程式碼，複製貼上，再按「Ctrl+S」，接著再按「F5」，程式會請我們選取環境，我選「C++（GDB&#x2F;LLDB）」。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-07.webp"></p>
+<li><p>寫一段程式碼測試看看，這裡我是拿官方給的程式碼，複製貼上，再按「Ctrl+S」，接著再按「F5」，程式會請我們選取環境，我選「C++（GDB&#x2F;LLDB）」。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-07.webp" alt="VSCode 的「選取環境」選單，選取 C++ (GDB&#x2F;LLDB)"></p>
 </li>
-<li><p>再選「g++.exe…」。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-08.webp"></p>
+<li><p>再選「g++.exe…」。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-08.webp" alt="VSCode 的「選取組態」選單，選取「g++.exe - 建置及偵錯使用中的檔案」"></p>
 </li>
-<li><p>執行後，先跳出這個訊息。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-09.webp"></p>
+<li><p>執行後，先跳出這個訊息。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-09.webp" alt="VSCode 終端機顯示「已成功完成建置」，並提示按任意鍵關閉"></p>
 </li>
 <li><p>再按一次[Enter]，走到這裡應該就是沒有問題了。<img src="/pics/windows/2021-08-30-installing-visual-studio-code-on-windows-ep3/installing-visual-studio-code-on-windows-ep3-01.webp" alt="Windows 10 的 VSCode 執行 helloworld.cpp，終端機輸出 Hello C++ World"></p>
 </li>
@@ -477,14 +477,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">260k</span>
+    <span title="總字數">263k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">10:49</span>
+    <span title="所需總閱讀時間">10:56</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

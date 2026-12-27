@@ -36,7 +36,7 @@
 <meta property="og:image" content="https://jute.im/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-06.webp">
 <meta property="og:image" content="https://jute.im/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-07.webp">
 <meta property="article:published_time" content="2021-10-17T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-27T01:21:13.645Z">
+<meta property="article:modified_time" content="2026-12-27T08:44:51.668Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="windows">
 <meta name="twitter:card" content="summary">
@@ -88,7 +88,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 Windows 11（家用版）上安裝啟用本機群組原則編輯器（gpedit.msc）","url":"https://jute.im/windows/enable-group-policy-editor-gpedit-msc-on-windows-11-home/","datePublished":"2021-10-17T00:00:00.000Z","dateModified":"2026-12-27T01:21:13.645Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"我有需要在 Windows 11 家用版啟用 gpedit.msc，我決定製作一個啟用的批次檔（.bat），並將幾個步驟與程序筆記下來。 找一個純文字編輯器，可以使用 Windows 預設的「記事本」，我自己是使用 Notepad++（如下圖）。 把以下內容⋯","image":"https://jute.im/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"在 Windows 11（家用版）上安裝啟用本機群組原則編輯器（gpedit.msc）","url":"https://jute.im/windows/enable-group-policy-editor-gpedit-msc-on-windows-11-home/","datePublished":"2021-10-17T00:00:00.000Z","dateModified":"2026-12-27T08:44:51.668Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"我有需要在 Windows 11 家用版啟用 gpedit.msc，我決定製作一個啟用的批次檔（.bat），並將幾個步驟與程序筆記下來。 找一個純文字編輯器，可以使用 Windows 預設的「記事本」，我自己是使用 Notepad++（如下圖）。 把以下內容⋯","image":"https://jute.im/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -329,7 +329,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>346</span>
+      <span>441</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -350,20 +350,20 @@
     <div class="post-body" itemprop="articleBody"><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p><img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-01.webp" alt="「另存新檔」視窗，將檔案存成 gpeditmscEnabler 批次檔"></p>
 <p>我有需要在 Windows 11 家用版啟用 gpedit.msc，我決定製作一個啟用的批次檔（.bat），並將幾個步驟與程序筆記下來。</p>
 <h2 id="安裝啟用-gpedit-msc"><a href="#安裝啟用-gpedit-msc" class="headerlink" title="安裝啟用 gpedit.msc"></a>安裝啟用 gpedit.msc</h2><ol>
-<li><p>找一個純文字編輯器，可以使用 Windows 預設的「記事本」，我自己是使用 Notepad++（如下圖）。<img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-02.webp"></p>
+<li><p>找一個純文字編輯器，可以使用 Windows 預設的「記事本」，我自己是使用 Notepad++（如下圖）。<img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-02.webp" alt="以 Notepad++ 編輯 gpeditmscEnabler.bat 批次檔"></p>
 </li>
 <li><p>把以下內容，貼進全新空白的檔案：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br></pre></td><td class="code"><pre><span class="line">@echo off</span><br><span class="line"> </span><br><span class="line">&gt;nul 2&gt;&amp;1 &quot;%SYSTEMROOT%\system32\cacls.exe&quot; &quot;%SYSTEMROOT%\system32\config\system&quot;</span><br><span class="line">REM --&gt; If error flag set, we do not have admin.</span><br><span class="line">if &#x27;%errorlevel%&#x27; NEQ &#x27;0&#x27; (</span><br><span class="line">echo Requesting administrative privileges...</span><br><span class="line">goto UACPrompt</span><br><span class="line">) else ( goto gotAdmin )</span><br><span class="line">:UACPrompt</span><br><span class="line">echo Set UAC = CreateObject^(&quot;Shell.Application&quot;^) &gt; &quot;%temp%\getadmin.vbs&quot;</span><br><span class="line">echo UAC.ShellExecute &quot;%~s0&quot;, &quot;&quot;, &quot;&quot;, &quot;runas&quot;, 1 &gt;&gt; &quot;%temp%\getadmin.vbs&quot;</span><br><span class="line">&quot;%temp%\getadmin.vbs&quot;</span><br><span class="line">exit /B</span><br><span class="line">:gotAdmin</span><br><span class="line">if exist &quot;%temp%\getadmin.vbs&quot; ( del &quot;%temp%\getadmin.vbs&quot; )</span><br><span class="line">pushd &quot;%CD%&quot;</span><br><span class="line">CD /D &quot;%~dp0&quot;</span><br><span class="line"> </span><br><span class="line">pushd &quot;%~dp0&quot;</span><br><span class="line"></span><br><span class="line">dir /b %SystemRoot%\servicing\Packages\Microsoft-Windows-GroupPolicy-ClientExtensions-Package~3*.mum &gt;List.txt</span><br><span class="line">dir /b %SystemRoot%\servicing\Packages\Microsoft-Windows-GroupPolicy-ClientTools-Package~3*.mum &gt;&gt;List.txt</span><br><span class="line"> </span><br><span class="line">for /f %%i in (&#x27;findstr /i . List.txt 2^&gt;nul&#x27;) do dism /online /norestart /add-package:&quot;%SystemRoot%\servicing\Packages\%%i&quot;</span><br><span class="line">pause</span><br></pre></td></tr></table></figure>
 </li>
 <li><p>另存成一個批次檔（副檔名 .bat），例如：gpeditmscEnabler。<img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-01.webp" alt="「另存新檔」視窗，將檔案存成 gpeditmscEnabler 批次檔"></p>
 </li>
-<li><p>執行 gpeditmscEnabler。<img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-03.webp"></p>
+<li><p>執行 gpeditmscEnabler。<img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-03.webp" alt="gpeditmscEnabler 的右鍵選單，選取「以系統管理員身分執行」"></p>
 </li>
-<li><p>等候執行完成。<img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-04.webp"><img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-05.webp"></p>
+<li><p>等候執行完成。<img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-04.webp" alt="批次檔執行中，正在安裝 GroupPolicy 相關封裝，進度 70.1%"><img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-05.webp" alt="批次檔執行完成，各封裝皆顯示「操作順利完成」"></p>
 </li>
 </ol>
 <h2 id="後記"><a href="#後記" class="headerlink" title="後記"></a>後記</h2><ol>
-<li><p>執行這個批次檔之後，在同一個路徑底下，會生出一個 List.txt 的檔案，點開來其就是紀錄執行批次檔時，所安裝元件有哪幾支。<img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-06.webp"><img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-07.webp"></p>
+<li><p>執行這個批次檔之後，在同一個路徑底下，會生出一個 List.txt 的檔案，點開來其就是紀錄執行批次檔時，所安裝元件有哪幾支。<img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-06.webp" alt="檔案總管裡，gpeditmscEnabler 旁多出 List 文字文件"><img src="/pics/windows/2021-10-17-enable-group-policy-editor-gpedit-msc-on-windows-11-home/enable-group-policy-editor-gpedit-msc-on-windows-11-home-07.webp" alt="以記事本開啟 List，列出 6 個 GroupPolicy 封裝的 .mum 檔名"></p>
 </li>
 <li><p>gpedit.msc 是什麼的呢？這個部分，可參閱：<a target="_blank" rel="noopener" href="https://zh.wikipedia.org/wiki/%E7%BB%84%E7%AD%96%E7%95%A5">群組原則 - 維基百科，自由的百科全書</a>。</p>
 </li>
@@ -463,14 +463,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">260k</span>
+    <span title="總字數">263k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">10:49</span>
+    <span title="所需總閱讀時間">10:56</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

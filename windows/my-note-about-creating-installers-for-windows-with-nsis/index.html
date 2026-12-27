@@ -35,7 +35,7 @@
 <meta property="og:image" content="https://jute.im/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-06.webp">
 <meta property="og:image" content="https://jute.im/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-07.webp">
 <meta property="article:published_time" content="2021-07-29T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-27T01:21:14.137Z">
+<meta property="article:modified_time" content="2026-12-27T08:44:51.715Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="software">
 <meta property="article:tag" content="windows">
@@ -88,7 +88,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"筆記我使用 NSIS 製作 Windows 安裝檔的過程","url":"https://jute.im/windows/my-note-about-creating-installers-for-windows-with-nsis/","datePublished":"2021-07-29T00:00:00.000Z","dateModified":"2026-12-27T01:21:14.137Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"NSIS (Nullsoft Scriptable Install System)\") 是一個建立安裝檔非常好用且免費的軟體。 有鑑於資訊的發展日新月異，在進入主題之前，我先註明一下本次筆記內所使用的軟硬體概況： iMac Retina 4K，21.5 英寸，2017⋯","image":"https://jute.im/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"筆記我使用 NSIS 製作 Windows 安裝檔的過程","url":"https://jute.im/windows/my-note-about-creating-installers-for-windows-with-nsis/","datePublished":"2021-07-29T00:00:00.000Z","dateModified":"2026-12-27T08:44:51.715Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"NSIS (Nullsoft Scriptable Install System)\") 是一個建立安裝檔非常好用且免費的軟體。 有鑑於資訊的發展日新月異，在進入主題之前，我先註明一下本次筆記內所使用的軟硬體概況： iMac Retina 4K，21.5 英寸，2017⋯","image":"https://jute.im/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -329,14 +329,14 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>951</span>
+      <span>1k</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
         <i class="far fa-clock"></i>
       </span>
       <span class="post-meta-item-text">所需閱讀時間 &asymp;</span>
-      <span>2 分鐘</span>
+      <span>3 分鐘</span>
     </span>
 </div>
 
@@ -359,17 +359,17 @@
 </ol>
 <h2 id="安裝流程"><a href="#安裝流程" class="headerlink" title="安裝流程"></a>安裝流程</h2><p>使用前我試著翻閱中英文的說明，不得不說，這些說明反而讓人望之卻步，正當我苦惱之際，在軟體的介面上，看到「Example scripts」幾個字，順勢點進去之後，我分別開啟 example1 與 example2 這 2 個檔案，觀察一下之後，就直接拿 example2 來改，原因是 example2 把 Uninstaller 的寫法直接放進來，而這正是我需要的，服用的方式，也算容易，用 Notepad++ 打開後，我就用取代的方式，把關鍵字「Example2」換成我要安裝的應用程式名稱，除此之外，還走過下面幾個步驟：</p>
 <ol>
-<li><p>因為要打包的程式，在執行上的需求，我也就把 <a target="_blank" rel="noopener" href="https://nsis.sourceforge.io/AccessControl_plug-in" title="AccessControl plug-in">AccessControl plug-in</a> 安裝進來。<img src="/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-02.webp"></p>
+<li><p>因為要打包的程式，在執行上的需求，我也就把 <a target="_blank" rel="noopener" href="https://nsis.sourceforge.io/AccessControl_plug-in" title="AccessControl plug-in">AccessControl plug-in</a> 安裝進來。<img src="/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-02.webp" alt="以 7-Zip 開啟 AccessControl.zip，內有 Plugins、Docs、Contrib 資料夾"></p>
 </li>
-<li><p>本以為，直接解壓到 NSIS 的安裝目錄就可以，結果…，因為編譯錯誤的關係，我發現要自己去把「i386-ansi」與「i386-unicode」裡面的 AccessControl.dll 分別移到「x86-ansi」與「x86-unicode」（這支 AccessControl.dll 在兩個夾子的名字都一樣，因此，移動的時候，要特別注意別搞錯）。<img src="/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-03.webp"></p>
+<li><p>本以為，直接解壓到 NSIS 的安裝目錄就可以，結果…，因為編譯錯誤的關係，我發現要自己去把「i386-ansi」與「i386-unicode」裡面的 AccessControl.dll 分別移到「x86-ansi」與「x86-unicode」（這支 AccessControl.dll 在兩個夾子的名字都一樣，因此，移動的時候，要特別注意別搞錯）。<img src="/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-03.webp" alt="NSIS 的 Plugins 資料夾，內有 x86-ansi 與 x86-unicode 等資料夾"></p>
 </li>
-<li><p>再經過幾次調校後，就成功打包起來。<img src="/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-04.webp"></p>
+<li><p>再經過幾次調校後，就成功打包起來。<img src="/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-04.webp" alt="MakeNSISW 編譯成功，產生 DNWInstaller.exe"></p>
 </li>
-<li><p>可以安裝是一定要的。<img src="/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-05.webp"></p>
+<li><p>可以安裝是一定要的。<img src="/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-05.webp" alt="DNW 安裝程式的元件選擇畫面，可勾選開始功能表與桌面捷徑"></p>
 </li>
-<li><p>然後，可以全權讀取與寫入，所以，程式的執行上，也沒有什麼問題。<img src="/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-06.webp"></p>
+<li><p>然後，可以全權讀取與寫入，所以，程式的執行上，也沒有什麼問題。<img src="/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-06.webp" alt="安裝後順利執行 DNW，顯示 New game 與 Load game 選項"></p>
 </li>
-<li><p>最後，跑一下 Uninstaller，確認可以移除檔案、資料夾與捷徑。<img src="/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-07.webp"></p>
+<li><p>最後，跑一下 Uninstaller，確認可以移除檔案、資料夾與捷徑。<img src="/pics/windows/2021-07-29-my-note-about-creating-installers-for-windows-with-nsis/my-note-about-creating-installers-for-windows-with-nsis-07.webp" alt="移除後 OneDrive 提示已刪除 DNW.lnk 捷徑"></p>
 </li>
 </ol>
 <p>最後，考慮到安全性的問題，我就不提供 .nsi 的 Scripts 檔下載，直接貼出來給大家參考，如果剛好符合您大致上的需求，也可以直接複製去服用。</p>
@@ -471,14 +471,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">260k</span>
+    <span title="總字數">263k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">10:49</span>
+    <span title="所需總閱讀時間">10:56</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動

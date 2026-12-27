@@ -34,7 +34,7 @@
 <meta property="og:image" content="https://jute.im/pics/windows/2024-04-01-winlibs/winlibs-05.webp">
 <meta property="og:image" content="https://jute.im/pics/windows/2024-04-01-winlibs/winlibs-06.webp">
 <meta property="article:published_time" content="2024-04-01T00:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-27T01:21:14.486Z">
+<meta property="article:modified_time" content="2026-12-27T08:44:51.752Z">
 <meta property="article:author" content="contact＠jute.im">
 <meta property="article:tag" content="software">
 <meta property="article:tag" content="vscode">
@@ -88,7 +88,7 @@
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 <link rel="alternate" href="/atom.xml" title="存記" type="application/atom+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"WinLibs：Windows 上免費、好設定的 Compiler","url":"https://jute.im/windows/winlibs/","datePublished":"2024-04-01T00:00:00.000Z","dateModified":"2026-12-27T01:21:14.486Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"之前，在撰寫安裝過程紀錄時，我曾說。 我在整理自己的紀錄時，發現「安裝 MSYS2 與 MinGW」是相對比較麻煩的，未來如有參考需要時，我可能會先從這一個部分開始安裝與設定。 今天要紀錄的 WinLibs，算是另外一個在 Windows 上設定 Compiler 時⋯","image":"https://jute.im/pics/windows/2024-04-01-winlibs/winlibs-01.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"WinLibs：Windows 上免費、好設定的 Compiler","url":"https://jute.im/windows/winlibs/","datePublished":"2024-04-01T00:00:00.000Z","dateModified":"2026-12-27T08:44:51.752Z","author":{"@type":"Person","name":"contact＠jute.im"},"publisher":{"@type":"Organization","name":"存記"},"description":"之前，在撰寫安裝過程紀錄時，我曾說。 我在整理自己的紀錄時，發現「安裝 MSYS2 與 MinGW」是相對比較麻煩的，未來如有參考需要時，我可能會先從這一個部分開始安裝與設定。 今天要紀錄的 WinLibs，算是另外一個在 Windows 上設定 Compiler 時⋯","image":"https://jute.im/pics/windows/2024-04-01-winlibs/winlibs-01.webp"}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -329,7 +329,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">文章字數：</span>
-      <span>506</span>
+      <span>586</span>
     </span>
     <span class="post-meta-item" title="所需閱讀時間">
       <span class="post-meta-item-icon">
@@ -366,15 +366,15 @@
 </li>
 <li><p>接著，要設定 Windows 的 PATH 環境變數。要快速地進入「系統內容」，可以開 Windows 的 Terminal（CMD）或是按住「Win+R」，執行 <code>systempropertiesadvanced</code>。<img src="/pics/windows/2024-04-01-winlibs/winlibs-02.webp" alt="Windows「執行」視窗，輸入 systempropertiesadvanced"></p>
 </li>
-<li><p>點「環境變數」。<img src="/pics/windows/2024-04-01-winlibs/winlibs-03.webp"></p>
+<li><p>點「環境變數」。<img src="/pics/windows/2024-04-01-winlibs/winlibs-03.webp" alt="「系統內容」的「進階」頁籤，以紅框標示「環境變數」按鈕"></p>
 </li>
-<li><p>從「系統變數」欄位中，找到「Path」，點選後，再點「編輯」。<img src="/pics/windows/2024-04-01-winlibs/winlibs-04.webp"></p>
+<li><p>從「系統變數」欄位中，找到「Path」，點選後，再點「編輯」。<img src="/pics/windows/2024-04-01-winlibs/winlibs-04.webp" alt="「環境變數」視窗，以紅框 1、2 標示先選系統變數的 Path，再按「編輯」"></p>
 </li>
-<li><p>把「C:\mingw64\bin」這個路徑，新增進去吧！<img src="/pics/windows/2024-04-01-winlibs/winlibs-05.webp"></p>
+<li><p>把「C:\mingw64\bin」這個路徑，新增進去吧！<img src="/pics/windows/2024-04-01-winlibs/winlibs-05.webp" alt="「編輯環境變數」視窗，以橘框標示新增的 C:&#x2F;mingw64&#x2F;bin"></p>
 </li>
 <li><p>如果有已開啟的 Windows Termial（CMD）的話，關掉並重新啟動 Terminal，如果沒有，直接啟動一個新的，執行下列命令，確認安裝完成。</p>
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">g++ -v</span><br><span class="line">gcc -v</span><br><span class="line">clang -v</span><br><span class="line">gdb -v</span><br></pre></td></tr></table></figure>
-<p> <img src="/pics/windows/2024-04-01-winlibs/winlibs-06.webp"></p>
+<p> <img src="/pics/windows/2024-04-01-winlibs/winlibs-06.webp" alt="命令提示字元查詢版本，gcc 為 13.2.0，clang 為 17.0.6"></p>
 </li>
 <li><p>大致上，就可以拿個 Code 來測試有沒有成功。</p>
 </li>
@@ -482,14 +482,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>總字數：</span>
-    <span title="總字數">260k</span>
+    <span title="總字數">263k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>所需總閱讀時間 &asymp;</span>
-    <span title="所需總閱讀時間">10:49</span>
+    <span title="所需總閱讀時間">10:56</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 強力驅動
