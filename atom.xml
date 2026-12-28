@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <author>
-    <name>contact＠jute.im</name>
+    <name>存記叔叔</name>
   </author>
   <generator uri="https://hexo.io/">Hexo</generator>
   <id>https://jute.im/</id>
   <link href="https://jute.im/" rel="alternate"/>
   <link href="https://jute.im/atom.xml" rel="self"/>
-  <rights>All rights reserved 2026, contact＠jute.im</rights>
+  <rights>All rights reserved 2026, 存記叔叔</rights>
   <subtitle>存字．記事</subtitle>
   <title>存記</title>
   <updated>2026-12-28T04:41:38.622Z</updated>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="github" scheme="https://jute.im/categories/github/"/>
-    <category term="linux" scheme="https://jute.im/tags/linux/"/>
     <category term="windows" scheme="https://jute.im/tags/windows/"/>
+    <category term="linux" scheme="https://jute.im/tags/linux/"/>
     <category term="macos" scheme="https://jute.im/tags/macos/"/>
     <category term="software" scheme="https://jute.im/tags/software/"/>
     <category term="github" scheme="https://jute.im/tags/github/"/>
@@ -33,7 +33,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="github" scheme="https://jute.im/categories/github/"/>
     <category term="github" scheme="https://jute.im/tags/github/"/>
@@ -50,7 +50,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="lifestyle" scheme="https://jute.im/categories/lifestyle/"/>
     <category term="hardware" scheme="https://jute.im/tags/hardware/"/>
@@ -66,7 +66,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="github" scheme="https://jute.im/categories/github/"/>
     <category term="github" scheme="https://jute.im/tags/github/"/>
@@ -84,7 +84,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -103,7 +103,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -122,7 +122,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="github" scheme="https://jute.im/categories/github/"/>
     <category term="upgrade" scheme="https://jute.im/tags/upgrade/"/>
@@ -140,7 +140,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -158,7 +158,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -176,7 +176,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -195,7 +195,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -213,7 +213,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -231,7 +231,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -249,7 +249,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -267,7 +267,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -285,7 +285,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -303,7 +303,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -322,7 +322,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -340,7 +340,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
@@ -360,7 +360,7 @@
   </entry>
   <entry>
     <author>
-      <name>contact＠jute.im</name>
+      <name>存記叔叔</name>
     </author>
     <category term="boshiamy" scheme="https://jute.im/categories/boshiamy/"/>
     <category term="嘸蝦米" scheme="https://jute.im/tags/%E5%98%B8%E8%9D%A6%E7%B1%B3/"/>
