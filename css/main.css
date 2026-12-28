@@ -1447,7 +1447,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #bbe3c7;
+    background: #ff2405;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
